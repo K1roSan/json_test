@@ -6,7 +6,9 @@
     "author": "K1roSan Sample",
     "assetBaseUrl": "https://k1rosan.github.io/RPG-Engine/assets/",
     "portraitFallbackToSprite": true,
-    "allowProfileImport": true
+    "allowProfileImport": true,
+    "observeLearnMin": 30,
+    "observeLearnMax": 50
   },
   "assets": {
     "tilesets": {
@@ -326,6 +328,55 @@
           "poison",
           "paralysis"
         ]
+      },
+      "book_fire": {
+        "name": "炎の魔導書【ファイア】",
+        "type": "book",
+        "price": 90,
+        "teachesSkill": "fire",
+        "consumeOnRead": true
+      },
+      "book_heal": {
+        "name": "癒やしの魔導書【ヒール】",
+        "type": "book",
+        "price": 110,
+        "teachesSkill": "heal",
+        "consumeOnRead": true
+      },
+      "book_wind": {
+        "name": "翠風の魔導書【エアロストーム】",
+        "type": "book",
+        "price": 140,
+        "teachesSkill": "wind",
+        "consumeOnRead": true
+      },
+      "book_earth": {
+        "name": "大地の魔導書【クエイク】",
+        "type": "book",
+        "price": 150,
+        "teachesSkill": "earth",
+        "consumeOnRead": true
+      },
+      "book_water": {
+        "name": "蒼水の魔導書【アクアガイザー】",
+        "type": "book",
+        "price": 130,
+        "teachesSkill": "water",
+        "consumeOnRead": true
+      },
+      "book_thunder": {
+        "name": "迅雷の魔導書【サンダーボルト】",
+        "type": "book",
+        "price": 160,
+        "teachesSkill": "thunder",
+        "consumeOnRead": true
+      },
+      "book_slash": {
+        "name": "剣技の指南書【渾身斬り】",
+        "type": "book",
+        "price": 100,
+        "teachesSkill": "power_slash",
+        "consumeOnRead": true
       }
     },
     "skills": {
@@ -454,6 +505,18 @@
           "duration": 3
         },
         "se": "se_skill"
+      },
+      "power_slash": {
+        "name": "渾身斬り",
+        "category": "skill",
+        "mpCost": 4,
+        "target": "enemySingle",
+        "effectType": "damage",
+        "power": 24,
+        "scaling": {
+          "atk": 1.15
+        },
+        "se": "se_attack"
       }
     },
     "enemies": {
@@ -563,14 +626,7 @@
           "head": null,
           "shield": null
         },
-        "skills": [
-          "fire",
-          "heal",
-          "wind",
-          "earth",
-          "water",
-          "thunder"
-        ]
+        "skills": []
       },
       "ally_elf": {
         "id": "ally_elf",
@@ -626,7 +682,8 @@
         },
         "skills": [
           "earth",
-          "fire"
+          "fire",
+          "power_slash"
         ]
       },
       "ally_beast": {
@@ -654,7 +711,8 @@
         },
         "skills": [
           "thunder",
-          "water"
+          "water",
+          "power_slash"
         ]
       }
     }
@@ -676,6 +734,14 @@
       {
         "id": "panacea",
         "qty": 2
+      },
+      {
+        "id": "book_fire",
+        "qty": 1
+      },
+      {
+        "id": "book_heal",
+        "qty": 1
       }
     ],
     "initialFlags": {
@@ -958,6 +1024,10 @@
                   {
                     "id": "panacea",
                     "qty": 1
+                  },
+                  {
+                    "id": "book_slash",
+                    "qty": 1
                   }
                 ]
               }
@@ -1048,7 +1118,7 @@
                     {
                       "type": "dialog",
                       "expression": "smile",
-                      "text": "東の広場に騎士装備の宝箱も用意してある。傷ついたら戻ってくればいつでも回復してやるぞ！"
+                      "text": "荷物に『魔導書』を入れておいたぞ。どうぐから読むと魔法を覚え、使い込むほど習熟して強くなる！仲間が使う技を見続けても覚えられるぞ！"
                     },
                     {
                       "type": "healAll"
@@ -1237,6 +1307,10 @@
                   },
                   {
                     "id": "elf_bow",
+                    "qty": 1
+                  },
+                  {
+                    "id": "book_wind",
                     "qty": 1
                   }
                 ]
@@ -1491,6 +1565,10 @@
                   {
                     "id": "dwarf_shield",
                     "qty": 1
+                  },
+                  {
+                    "id": "book_earth",
+                    "qty": 1
                   }
                 ]
               }
@@ -1514,7 +1592,7 @@
               "events": [
                 {
                   "type": "shop",
-                  "text": "いらっしゃい！ドワーフ特製武具から他種族の装備までバッチリ鍛えて揃えてるよ！",
+                  "text": "いらっしゃい！種族の武具から魔導書・指南書まで揃えてるよ！",
                   "items": [
                     "dwarf_axe",
                     "dwarf_armor",
@@ -1522,7 +1600,11 @@
                     "elf_bow",
                     "beast_spear",
                     "hi_potion",
-                    "panacea"
+                    "panacea",
+                    "book_water",
+                    "book_fire",
+                    "book_heal",
+                    "book_slash"
                   ]
                 }
               ]
@@ -1750,6 +1832,10 @@
                   },
                   {
                     "id": "beast_spear",
+                    "qty": 1
+                  },
+                  {
+                    "id": "book_thunder",
                     "qty": 1
                   }
                 ]
