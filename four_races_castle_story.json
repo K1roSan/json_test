@@ -73,6 +73,34 @@
       "guard_bust": {
         "url": "portraits/guard_bust.png",
         "pixelArt": false
+      },
+      "portrait_elf_m": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/portrait_elf_m.png",
+        "pixelArt": false
+      },
+      "portrait_elf_f": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/portrait_elf_f.png",
+        "pixelArt": false
+      },
+      "portrait_dwarf_m": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/portrait_dwarf_m.png",
+        "pixelArt": false
+      },
+      "portrait_dwarf_f": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/portrait_dwarf_f.png",
+        "pixelArt": false
+      },
+      "portrait_beast_m": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/portrait_beast_m.png",
+        "pixelArt": false
+      },
+      "portrait_beast_f": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/portrait_beast_f.png",
+        "pixelArt": false
+      },
+      "portrait_boss": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/portrait_boss.png",
+        "pixelArt": false
       }
     },
     "effects": {
@@ -539,6 +567,7 @@
       "ally_elf": {
         "id": "ally_elf",
         "name": "エルフのリリア",
+        "portrait": "portrait_elf_f",
         "appearance": {
           "body": "body_elf_f"
         },
@@ -567,6 +596,7 @@
       "ally_dwarf": {
         "id": "ally_dwarf",
         "name": "ドワーフのガルド",
+        "portrait": "portrait_dwarf_m",
         "appearance": {
           "body": "body_dwarf_m"
         },
@@ -594,6 +624,7 @@
       "ally_beast": {
         "id": "ally_beast",
         "name": "獣人のルナ",
+        "portrait": "portrait_beast_f",
         "appearance": {
           "body": "body_beast_f"
         },
@@ -624,8 +655,8 @@
     "actorId": "hero",
     "startMapId": "town_human",
     "startPos": {
-      "x": 6,
-      "y": 8
+      "x": 12,
+      "y": 16
     },
     "initialGold": 250,
     "initialSp": 15,
@@ -698,22 +729,34 @@
       }
     },
     "grid": [
-      "~~~~~~~~~~~~~~~~~~~",
-      "~^^^....===....^^^~",
-      "~^TT....===....TT^~",
-      "~^T...=======...T^~",
-      "~T....=..=..=....T~",
-      "~TT======.======TT~",
-      "~T..=....=....=..T~",
-      "~...=....=....=...~",
-      "~..====..=..====..~",
-      "~........=........~",
-      "~^T......=......T^~",
-      "~^^TT.........TT^^~",
-      "~~~~~~~~~~~~~~~~~~~"
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~^^^^^^^.........=====.........^^^^^^^~",
+      "~^^^^TTT.........==.==.........TTT^^^^~",
+      "~^^^TT.........T..===..T.........TT^^^~",
+      "~^^TT.....^^^.....===.....^^^.....TT^^~",
+      "~^TT.....^^TT.....===.....TT^^.....TT^~",
+      "~^TTT....^T..TT...===.....~~T^......T^~",
+      "~TTTT========T....===.....========..TT~",
+      "~TTTT=......=.....===.....=......=..TT~",
+      "~^TTT=......=.....===.....=......=..T^~",
+      "~^TTT===....=======.=======....===..T^~",
+      "~^TT...=..........===..........=...TT^~",
+      "~^^T...=..TT.=============..^^.=...T^^~",
+      "~^^T...=.....=....===....=..^..=...T^^~",
+      "~^TT...=.....=....===...T=.....=..^TT^~",
+      "~^TTT..=======....===....=======...^T^~",
+      "~TTTT===...~~.....===..........===.^TT~",
+      "~TTTT=.....~~.....===............=..TT~",
+      "~^TTT======.......===.......======.^T^~",
+      "~^TTT.....===================.....^TT^~",
+      "~^^TT..........T..===..T..........TT^^~",
+      "~^^^TTT...........===...........TTT^^^~",
+      "~^^^^TTT.........=====.........TTT^^^^~",
+      "~^^^^^^TTT...................TTT^^^^^^~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
     ],
     "encounters": {
-      "rate": 0.16,
+      "rate": 0.09,
       "groups": [
         {
           "enemies": [
@@ -740,8 +783,8 @@
       {
         "id": "wp_world_center",
         "name": "大陸中央の十字路",
-        "x": 9,
-        "y": 5,
+        "x": 19,
+        "y": 12,
         "tile": [
           3,
           1
@@ -752,8 +795,8 @@
     "children": [
       {
         "entryOnParent": {
-          "x": 9,
-          "y": 10,
+          "x": 19,
+          "y": 21,
           "tile": [
             1,
             1
@@ -761,8 +804,8 @@
           "label": "人の王都"
         },
         "returnToParent": {
-          "x": 9,
-          "y": 9,
+          "x": 19,
+          "y": 20,
           "dir": "up"
         },
         "map": {
@@ -771,18 +814,22 @@
           "bgm": "bgm_town",
           "tileset": "town",
           "spawnFromParent": {
-            "x": 6,
-            "y": 9,
+            "x": 12,
+            "y": 19,
             "dir": "up"
           },
           "exitTiles": [
             {
-              "x": 6,
-              "y": 10
+              "x": 11,
+              "y": 20
             },
             {
-              "x": 7,
-              "y": 10
+              "x": 12,
+              "y": 20
+            },
+            {
+              "x": 13,
+              "y": 20
             }
           ],
           "tileLegend": {
@@ -823,24 +870,34 @@
             }
           },
           "grid": [
-            "#############",
-            "#,,_______,,#",
-            "#,,_______,,#",
-            "#,,___.___,,#",
-            "#...........#",
-            "#...........#",
-            "#...........#",
-            "#...........#",
-            "#...........#",
-            "#,,,,,.,,,,,#",
-            "######EE#####"
+            "#########################",
+            "#,,,_________________,,,#",
+            "#,,,_________________,,,#",
+            "#,,,_________________,,,#",
+            "#,,,_________________,,,#",
+            "#,,,_______..._______,,,#",
+            "#,,,....#.......#....,,,#",
+            "#.......................#",
+            "#.._____........._____..#",
+            "#.._____........._____..#",
+            "#.._____........._____..#",
+            "#..__.__.........__.__..#",
+            "#.......................#",
+            "#.......................#",
+            "#..,,,,...........,,,,..#",
+            "#..,,,,...........,,,,..#",
+            "#.......................#",
+            "#.......................#",
+            "#,,,,,,,.........,,,,,,,#",
+            "#,,,,,,,...EEE...,,,,,,,#",
+            "###########EEE###########"
           ],
           "waypoints": [
             {
               "id": "wp_human",
               "name": "人の王都・転送陣",
-              "x": 2,
-              "y": 7,
+              "x": 4,
+              "y": 14,
               "tile": [
                 3,
                 1
@@ -852,8 +909,8 @@
             {
               "id": "human_chest",
               "type": "chest",
-              "x": 10,
-              "y": 5,
+              "x": 19,
+              "y": 9,
               "tile": [
                 1,
                 1
@@ -872,14 +929,38 @@
                   }
                 ]
               }
+            },
+            {
+              "id": "human_supply_chest",
+              "type": "chest",
+              "x": 20,
+              "y": 15,
+              "tile": [
+                1,
+                1
+              ],
+              "passable": false,
+              "reward": {
+                "gold": 80,
+                "items": [
+                  {
+                    "id": "potion",
+                    "qty": 2
+                  },
+                  {
+                    "id": "panacea",
+                    "qty": 1
+                  }
+                ]
+              }
             }
           ],
           "npcs": [
             {
               "id": "npc_guild_master",
               "name": "ギルド長アラン",
-              "x": 6,
-              "y": 2,
+              "x": 12,
+              "y": 3,
               "dir": "down",
               "defaultState": {
                 "appearance": {
@@ -954,12 +1035,12 @@
                     {
                       "type": "dialog",
                       "expression": "normal",
-                      "text": "一人では危険だ。まずは西の【エルフの里】、東の【ドワーフの砦】、北西の【獣人の村】を巡り、3人の仲間を集めてきてくれ！（現在 {{vars.allies_count}} / 3 名）"
+                      "text": "一人では危険だ。まずは南西の【エルフの里】、南東の【ドワーフの砦】、北西の【獣人の村】を巡り、3人の仲間を集めてきてくれ！（現在 {{vars.allies_count}} / 3 名）"
                     },
                     {
                       "type": "dialog",
                       "expression": "smile",
-                      "text": "右の宝箱に騎士装備も用意してある。傷ついたら戻ってくればいつでも回復してやるぞ！"
+                      "text": "東の広場に騎士装備の宝箱も用意してある。傷ついたら戻ってくればいつでも回復してやるぞ！"
                     },
                     {
                       "type": "healAll"
@@ -971,8 +1052,8 @@
             {
               "id": "npc_human_guard",
               "name": "王都の門番",
-              "x": 8,
-              "y": 7,
+              "x": 15,
+              "y": 16,
               "dir": "left",
               "defaultState": {
                 "appearance": {
@@ -987,15 +1068,15 @@
                 {
                   "type": "dialog",
                   "portraitSide": "right",
-                  "text": "南の出口から大陸へ出られるぞ！西にエルフの里、東にドワーフの砦、北西に獣人の村、そして真北が悪魔城だ！"
+                  "text": "南の出口から広大な大陸へ出られるぞ！街道を辿れば、南西にエルフの里、南東にドワーフの砦、北西に獣人の村、そして真北に悪魔城がある！"
                 }
               ]
             },
             {
               "id": "npc_human_inn",
               "name": "宿屋の娘",
-              "x": 3,
-              "y": 5,
+              "x": 5,
+              "y": 9,
               "dir": "right",
               "defaultState": {
                 "appearance": {
@@ -1017,8 +1098,8 @@
       },
       {
         "entryOnParent": {
-          "x": 3,
-          "y": 8,
+          "x": 6,
+          "y": 17,
           "tile": [
             1,
             1
@@ -1026,8 +1107,8 @@
           "label": "エルフの里"
         },
         "returnToParent": {
-          "x": 4,
-          "y": 8,
+          "x": 7,
+          "y": 17,
           "dir": "right"
         },
         "map": {
@@ -1036,14 +1117,22 @@
           "bgm": "bgm_town",
           "tileset": "town",
           "spawnFromParent": {
-            "x": 5,
-            "y": 7,
+            "x": 10,
+            "y": 15,
             "dir": "up"
           },
           "exitTiles": [
             {
-              "x": 5,
-              "y": 8
+              "x": 9,
+              "y": 16
+            },
+            {
+              "x": 10,
+              "y": 16
+            },
+            {
+              "x": 11,
+              "y": 16
             }
           ],
           "tileLegend": {
@@ -1084,22 +1173,30 @@
             }
           },
           "grid": [
-            "###########",
-            "#,,_____,,#",
-            "#,,_____,,#",
-            "#,,,...,,,#",
-            "#,,.....,,#",
-            "#,,.....,,#",
-            "#,,,...,,,#",
-            "#,,,,E,,,,#",
-            "#####E#####"
+            "#####################",
+            "#,,,,___________,,,,#",
+            "#,,,,___________,,,,#",
+            "#,,,,___________,,,,#",
+            "#,,,,,___...___,,,,,#",
+            "#,,,.............,,,#",
+            "#,,..,,,.....,,,..,,#",
+            "#,,..,,,.....,,,..,,#",
+            "#,,...............,,#",
+            "#,,..___.....___..,,#",
+            "#,,..___.....___..,,#",
+            "#,,...............,,#",
+            "#,,,.............,,,#",
+            "#,,,,...........,,,,#",
+            "#,,,,,,.......,,,,,,#",
+            "#,,,,,,,,EEE,,,,,,,,#",
+            "#########EEE#########"
           ],
           "waypoints": [
             {
               "id": "wp_elf",
               "name": "エルフの里・転送陣",
-              "x": 2,
-              "y": 5,
+              "x": 4,
+              "y": 10,
               "tile": [
                 3,
                 1
@@ -1112,7 +1209,7 @@
             {
               "id": "elf_chest",
               "type": "chest",
-              "x": 8,
+              "x": 14,
               "y": 2,
               "tile": [
                 1,
@@ -1142,8 +1239,8 @@
             {
               "id": "npc_elf_scout",
               "name": "エルフの哨兵エルド",
-              "x": 3,
-              "y": 2,
+              "x": 6,
+              "y": 3,
               "dir": "down",
               "defaultState": {
                 "appearance": {
@@ -1151,19 +1248,28 @@
                   "armor": "armor_elf",
                   "head": "head_elf",
                   "weapon": "weapon_bow"
-                }
+                },
+                "portrait": "portrait_elf_m"
               },
               "events": [
                 {
                   "type": "dialog",
-                  "text": "森へようこそ、人間の旅人よ。悪魔城の異変はこの森にも届いている。中央にいる弓使いリリアに話しかけてくれ。"
+                  "portrait": "portrait_elf_m",
+                  "portraitSide": "left",
+                  "text": "翠風の森へようこそ、人間の旅人よ。北の悪魔城から漂う瘴気は、この森の精霊たちも騒がせている。"
+                },
+                {
+                  "type": "dialog",
+                  "portrait": "portrait_elf_m",
+                  "portraitSide": "left",
+                  "text": "中央の壇上にいる弓使いリリアが君を待っている。彼女なら力になってくれるはずだ。"
                 }
               ]
             },
             {
               "id": "npc_ally_elf",
               "name": "エルフのリリア",
-              "x": 5,
+              "x": 10,
               "y": 3,
               "dir": "down",
               "defaultState": {
@@ -1172,7 +1278,8 @@
                   "armor": "armor_elf",
                   "head": "head_elf",
                   "weapon": "weapon_bow"
-                }
+                },
+                "portrait": "portrait_elf_f"
               },
               "states": [
                 {
@@ -1189,10 +1296,22 @@
                   "events": [
                     {
                       "type": "dialog",
+                      "portrait": "portrait_elf_f",
+                      "portraitSide": "right",
                       "text": "悪魔城のミノタウロスを倒しに行くのですね！私の風魔法『エアロストーム』と回復魔法でお力になります！"
                     },
                     {
+                      "type": "dialog",
+                      "speaker": "人間の勇者",
+                      "portrait": "hero_bust",
+                      "portraitSide": "left",
+                      "keepOpposite": true,
+                      "text": "ありがとう、リリア！力を合わせて大陸を守ろう！"
+                    },
+                    {
                       "type": "choice",
+                      "portrait": "portrait_elf_f",
+                      "portraitSide": "right",
                       "options": [
                         {
                           "label": "リリアを仲間に迎える",
@@ -1217,6 +1336,9 @@
                             },
                             {
                               "type": "dialog",
+                              "portrait": "portrait_elf_f",
+                              "portraitSide": "right",
+                              "keepOpposite": true,
                               "text": "エルフのリリアが仲間になった！奥の宝箱のエルフ装備も自由に試着してね！"
                             }
                           ]
@@ -1236,8 +1358,8 @@
       },
       {
         "entryOnParent": {
-          "x": 15,
-          "y": 8,
+          "x": 32,
+          "y": 17,
           "tile": [
             1,
             1
@@ -1245,8 +1367,8 @@
           "label": "ドワーフの砦"
         },
         "returnToParent": {
-          "x": 14,
-          "y": 8,
+          "x": 31,
+          "y": 17,
           "dir": "left"
         },
         "map": {
@@ -1255,14 +1377,22 @@
           "bgm": "bgm_town",
           "tileset": "town",
           "spawnFromParent": {
-            "x": 5,
-            "y": 7,
+            "x": 10,
+            "y": 15,
             "dir": "up"
           },
           "exitTiles": [
             {
-              "x": 5,
-              "y": 8
+              "x": 9,
+              "y": 16
+            },
+            {
+              "x": 10,
+              "y": 16
+            },
+            {
+              "x": 11,
+              "y": 16
             }
           ],
           "tileLegend": {
@@ -1296,22 +1426,30 @@
             }
           },
           "grid": [
-            "###########",
-            "#___...___#",
-            "#___...___#",
-            "#.........#",
-            "#.........#",
-            "#.........#",
-            "#.........#",
-            "#....E....#",
-            "#####E#####"
+            "#####################",
+            "#_____........._____#",
+            "#_____........._____#",
+            "#_____...___..._____#",
+            "#........___........#",
+            "#..#.............#..#",
+            "#...................#",
+            "#...#...........#...#",
+            "#...................#",
+            "#..___.........___..#",
+            "#..___.........___..#",
+            "#...................#",
+            "#..#.............#..#",
+            "#...................#",
+            "#...................#",
+            "#........EEE........#",
+            "#########EEE#########"
           ],
           "waypoints": [
             {
               "id": "wp_dwarf",
               "name": "ドワーフの砦・転送陣",
-              "x": 8,
-              "y": 6,
+              "x": 16,
+              "y": 10,
               "tile": [
                 3,
                 1
@@ -1324,8 +1462,8 @@
             {
               "id": "dwarf_chest",
               "type": "chest",
-              "x": 2,
-              "y": 6,
+              "x": 4,
+              "y": 10,
               "tile": [
                 1,
                 1
@@ -1354,20 +1492,21 @@
             {
               "id": "npc_dwarf_smith",
               "name": "鍛冶屋バルダ",
-              "x": 8,
-              "y": 3,
+              "x": 16,
+              "y": 6,
               "dir": "left",
               "defaultState": {
                 "appearance": {
                   "body": "body_dwarf_f",
                   "armor": "armor_dwarf",
                   "weapon": "weapon_ax"
-                }
+                },
+                "portrait": "portrait_dwarf_f"
               },
               "events": [
                 {
                   "type": "shop",
-                  "text": "いらっしゃい！ドワーフ特製武具から他種族の装備まで揃えてるよ！",
+                  "text": "いらっしゃい！ドワーフ特製武具から他種族の装備までバッチリ鍛えて揃えてるよ！",
                   "items": [
                     "dwarf_axe",
                     "dwarf_armor",
@@ -1383,7 +1522,7 @@
             {
               "id": "npc_ally_dwarf",
               "name": "ドワーフのガルド",
-              "x": 4,
+              "x": 10,
               "y": 3,
               "dir": "down",
               "defaultState": {
@@ -1392,7 +1531,8 @@
                   "armor": "armor_dwarf",
                   "weapon": "weapon_ax",
                   "shield": "shield_dwarf"
-                }
+                },
+                "portrait": "portrait_dwarf_m"
               },
               "states": [
                 {
@@ -1409,10 +1549,22 @@
                   "events": [
                     {
                       "type": "dialog",
+                      "portrait": "portrait_dwarf_m",
+                      "portraitSide": "right",
                       "text": "ガハハ！悪魔城の牛頭魔将だと？そいつは俺の戦斧と土魔法『クエイク』の試し斬りにぴったりだ！"
                     },
                     {
+                      "type": "dialog",
+                      "speaker": "人間の勇者",
+                      "portrait": "hero_bust",
+                      "portraitSide": "left",
+                      "keepOpposite": true,
+                      "text": "頼もしいな、ガルド！前衛を任せてもいいか？"
+                    },
+                    {
                       "type": "choice",
+                      "portrait": "portrait_dwarf_m",
+                      "portraitSide": "right",
                       "options": [
                         {
                           "label": "ガルドを仲間に迎える",
@@ -1437,7 +1589,10 @@
                             },
                             {
                               "type": "dialog",
-                              "text": "ドワーフのガルドが仲間になった！左下の宝箱に予備のドワーフ装備もあるぜ！"
+                              "portrait": "portrait_dwarf_m",
+                              "portraitSide": "right",
+                              "keepOpposite": true,
+                              "text": "ドワーフのガルドが仲間になった！西の宝箱に予備のドワーフ装備もあるぜ！"
                             }
                           ]
                         },
@@ -1456,8 +1611,8 @@
       },
       {
         "entryOnParent": {
-          "x": 3,
-          "y": 5,
+          "x": 6,
+          "y": 8,
           "tile": [
             1,
             1
@@ -1465,8 +1620,8 @@
           "label": "獣人の村"
         },
         "returnToParent": {
-          "x": 4,
-          "y": 5,
+          "x": 7,
+          "y": 8,
           "dir": "right"
         },
         "map": {
@@ -1475,14 +1630,22 @@
           "bgm": "bgm_town",
           "tileset": "town",
           "spawnFromParent": {
-            "x": 5,
-            "y": 7,
+            "x": 10,
+            "y": 15,
             "dir": "up"
           },
           "exitTiles": [
             {
-              "x": 5,
-              "y": 8
+              "x": 9,
+              "y": 16
+            },
+            {
+              "x": 10,
+              "y": 16
+            },
+            {
+              "x": 11,
+              "y": 16
             }
           ],
           "tileLegend": {
@@ -1523,22 +1686,30 @@
             }
           },
           "grid": [
-            "###########",
-            "#,,_____,,#",
-            "#,,_____,,#",
-            "#,,.....,,#",
-            "#,,.....,,#",
-            "#,,.....,,#",
-            "#,,.....,,#",
-            "#,,,,E,,,,#",
-            "#####E#####"
+            "#####################",
+            "#,,,_____________,,,#",
+            "#,,,_____________,,,#",
+            "#,,,_____________,,,#",
+            "#,,,...._____....,,,#",
+            "#,,...............,,#",
+            "#,,..,,,.....,,,..,,#",
+            "#,,..,,,.....,,,..,,#",
+            "#,,...............,,#",
+            "#,,..___.....___..,,#",
+            "#,,..___.....___..,,#",
+            "#,,...............,,#",
+            "#,,,.............,,,#",
+            "#,,,,...........,,,,#",
+            "#,,,,,,.......,,,,,,#",
+            "#,,,,,,,,EEE,,,,,,,,#",
+            "#########EEE#########"
           ],
           "waypoints": [
             {
               "id": "wp_beast",
               "name": "獣人の村・転送陣",
-              "x": 8,
-              "y": 6,
+              "x": 16,
+              "y": 10,
               "tile": [
                 3,
                 1
@@ -1551,7 +1722,7 @@
             {
               "id": "beast_chest",
               "type": "chest",
-              "x": 2,
+              "x": 5,
               "y": 2,
               "tile": [
                 1,
@@ -1581,7 +1752,7 @@
             {
               "id": "npc_beast_chief",
               "name": "獣人の長ガルム",
-              "x": 7,
+              "x": 13,
               "y": 2,
               "dir": "down",
               "defaultState": {
@@ -1590,11 +1761,14 @@
                   "armor": "armor_beast",
                   "head": "head_beast",
                   "weapon": "weapon_spear"
-                }
+                },
+                "portrait": "portrait_beast_m"
               },
               "events": [
                 {
                   "type": "dialog",
+                  "portrait": "portrait_beast_m",
+                  "portraitSide": "left",
                   "text": "よくぞ来た！悪魔城へ挑むなら、まずは体力を整えていけ。わが部族の秘薬で癒やしてやろう！"
                 },
                 {
@@ -1605,8 +1779,8 @@
             {
               "id": "npc_ally_beast",
               "name": "獣人のルナ",
-              "x": 5,
-              "y": 4,
+              "x": 10,
+              "y": 7,
               "dir": "down",
               "defaultState": {
                 "appearance": {
@@ -1614,7 +1788,8 @@
                   "armor": "armor_beast",
                   "head": "head_beast",
                   "weapon": "weapon_spear"
-                }
+                },
+                "portrait": "portrait_beast_f"
               },
               "states": [
                 {
@@ -1631,10 +1806,22 @@
                   "events": [
                     {
                       "type": "dialog",
+                      "portrait": "portrait_beast_f",
+                      "portraitSide": "right",
                       "text": "狩りの時間ね！私の狩猟槍と、水魔法『アクアガイザー』＆電撃『サンダーボルト』で援護するよ！"
                     },
                     {
+                      "type": "dialog",
+                      "speaker": "人間の勇者",
+                      "portrait": "hero_bust",
+                      "portraitSide": "left",
+                      "keepOpposite": true,
+                      "text": "心強いよ、ルナ！一緒に悪魔城へ乗り込もう！"
+                    },
+                    {
                       "type": "choice",
+                      "portrait": "portrait_beast_f",
+                      "portraitSide": "right",
                       "options": [
                         {
                           "label": "ルナを仲間に迎える",
@@ -1659,7 +1846,10 @@
                             },
                             {
                               "type": "dialog",
-                              "text": "獣人のルナが仲間になった！左上の宝箱の獣人装備も持っていっていいよ！"
+                              "portrait": "portrait_beast_f",
+                              "portraitSide": "right",
+                              "keepOpposite": true,
+                              "text": "獣人のルナが仲間になった！北西の宝箱の獣人装備も持っていっていいよ！"
                             }
                           ]
                         },
@@ -1678,8 +1868,8 @@
       },
       {
         "entryOnParent": {
-          "x": 9,
-          "y": 1,
+          "x": 19,
+          "y": 2,
           "tile": [
             2,
             1
@@ -1687,8 +1877,8 @@
           "label": "悪魔城"
         },
         "returnToParent": {
-          "x": 9,
-          "y": 2,
+          "x": 19,
+          "y": 3,
           "dir": "down"
         },
         "map": {
@@ -1699,14 +1889,22 @@
           "battleBg": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/boss_back.jpeg",
           "tileset": "evil_castle",
           "spawnFromParent": {
-            "x": 6,
-            "y": 9,
+            "x": 12,
+            "y": 19,
             "dir": "up"
           },
           "exitTiles": [
             {
-              "x": 6,
-              "y": 10
+              "x": 11,
+              "y": 20
+            },
+            {
+              "x": 12,
+              "y": 20
+            },
+            {
+              "x": 13,
+              "y": 20
             }
           ],
           "tileLegend": {
@@ -1747,20 +1945,30 @@
             }
           },
           "grid": [
-            "#############",
-            "#~~_______~~#",
-            "#~~___.___~~#",
-            "#~~___.___~~#",
-            "###..._...###",
-            "#~.........~#",
-            "#~..#...#..~#",
-            "#~.........~#",
-            "#~~~.....~~~#",
-            "#~~~~~E~~~~~#",
-            "######E######"
+            "#########################",
+            "#~~~_________________~~~#",
+            "#~~~________E________~~~#",
+            "#~~~________E________~~~#",
+            "#~~~___#....E....#___~~~#",
+            "#~~~___.....E.....___~~~#",
+            "#~~~~~~.....E.....~~~~~~#",
+            "#~~~~~~~....E....~~~~~~~#",
+            "############_############",
+            "#~~~........E........~~~#",
+            "#~~.........E.........~~#",
+            "#~~...#.....E.....#...~~#",
+            "#~..........E..........~#",
+            "#~...~~.....E.....~~...~#",
+            "#~...~~.....E.....~~...~#",
+            "#~..........E..........~#",
+            "#~~...#.....E.....#...~~#",
+            "#~~~........E........~~~#",
+            "#~~~~~~.....E.....~~~~~~#",
+            "#~~~~~~~~~~EEE~~~~~~~~~~#",
+            "###########EEE###########"
           ],
           "encounters": {
-            "rate": 0.18,
+            "rate": 0.11,
             "groups": [
               {
                 "enemies": [
@@ -1781,8 +1989,8 @@
             {
               "id": "wp_castle",
               "name": "悪魔城・入口の魔方陣",
-              "x": 4,
-              "y": 8,
+              "x": 7,
+              "y": 17,
               "tile": [
                 3,
                 1
@@ -1795,8 +2003,8 @@
             {
               "id": "castle_chest_1",
               "type": "chest",
-              "x": 2,
-              "y": 5,
+              "x": 3,
+              "y": 12,
               "tile": [
                 1,
                 1
@@ -1817,10 +2025,34 @@
               }
             },
             {
+              "id": "castle_chest_2",
+              "type": "chest",
+              "x": 21,
+              "y": 12,
+              "tile": [
+                1,
+                1
+              ],
+              "passable": false,
+              "reward": {
+                "gold": 300,
+                "items": [
+                  {
+                    "id": "hi_potion",
+                    "qty": 2
+                  },
+                  {
+                    "id": "dwarf_shield",
+                    "qty": 1
+                  }
+                ]
+              }
+            },
+            {
               "id": "castle_seal_gate",
               "type": "prop",
-              "x": 6,
-              "y": 4,
+              "x": 12,
+              "y": 8,
               "tile": [
                 2,
                 1
@@ -1836,8 +2068,8 @@
           "tileEvents": [
             {
               "id": "castle_gate_hint",
-              "x": 6,
-              "y": 5,
+              "x": 12,
+              "y": 9,
               "trigger": "onStep",
               "once": false,
               "when": {
@@ -1856,8 +2088,8 @@
           "children": [
             {
               "entryOnParent": {
-                "x": 6,
-                "y": 1,
+                "x": 12,
+                "y": 2,
                 "tile": [
                   3,
                   1
@@ -1865,8 +2097,8 @@
                 "label": "玉座の間へ"
               },
               "returnToParent": {
-                "x": 6,
-                "y": 2,
+                "x": 12,
+                "y": 3,
                 "dir": "down"
               },
               "map": {
@@ -1877,14 +2109,22 @@
                 "battleBg": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/boss_back.jpeg",
                 "tileset": "evil_castle",
                 "spawnFromParent": {
-                  "x": 5,
-                  "y": 7,
+                  "x": 10,
+                  "y": 15,
                   "dir": "up"
                 },
                 "exitTiles": [
                   {
-                    "x": 5,
-                    "y": 8
+                    "x": 9,
+                    "y": 16
+                  },
+                  {
+                    "x": 10,
+                    "y": 16
+                  },
+                  {
+                    "x": 11,
+                    "y": 16
                   }
                 ],
                 "tileLegend": {
@@ -1925,28 +2165,36 @@
                   }
                 },
                 "grid": [
-                  "###########",
-                  "#~_______~#",
-                  "#~___E___~#",
-                  "#~___E___~#",
-                  "#~...E...~#",
-                  "#~...E...~#",
-                  "#~...E...~#",
-                  "#~~~.E.~~~#",
-                  "#####E#####"
+                  "#####################",
+                  "#~~_______________~~#",
+                  "#~~_______E_______~~#",
+                  "#~~_______E_______~~#",
+                  "#~~___#...E...#___~~#",
+                  "#~~___....E....___~~#",
+                  "#~~~~~~~~~E~~~~~~~~~#",
+                  "#~~~..#...E...#..~~~#",
+                  "#~~~......E......~~~#",
+                  "#~~~..#...E...#..~~~#",
+                  "#~~~......E......~~~#",
+                  "#~~~~.#...E...#.~~~~#",
+                  "#~~~~.....E.....~~~~#",
+                  "#~~~~~....E....~~~~~#",
+                  "#~~~~~~...E...~~~~~~#",
+                  "#~~~~~~~~EEE~~~~~~~~#",
+                  "#########EEE#########"
                 ],
                 "warps": [
                   {
                     "id": "warp_victory_home",
-                    "x": 5,
-                    "y": 1,
+                    "x": 10,
+                    "y": 2,
                     "tile": [
                       3,
                       1
                     ],
                     "targetMapId": "town_human",
-                    "targetX": 6,
-                    "targetY": 5,
+                    "targetX": 12,
+                    "targetY": 10,
                     "targetDir": "up",
                     "se": "se_magic",
                     "when": {
@@ -1960,8 +2208,8 @@
                 "tileEvents": [
                   {
                     "id": "boss_minotaur_battle",
-                    "x": 5,
-                    "y": 3,
+                    "x": 10,
+                    "y": 6,
                     "trigger": "onStep",
                     "once": true,
                     "when": {
@@ -1973,9 +2221,17 @@
                       {
                         "type": "dialog",
                         "speaker": "牛頭魔将ミノタウロス",
-                        "portrait": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/boss.png",
+                        "portrait": "portrait_boss",
                         "portraitSide": "right",
                         "text": "グオオオッ！人間、エルフ、ドワーフ、獣人だと！？四種族が揃おうと、我が大斧と雷土の魔力の前に塵となれ！"
+                      },
+                      {
+                        "type": "dialog",
+                        "speaker": "人間の勇者",
+                        "portrait": "hero_bust",
+                        "portraitSide": "left",
+                        "keepOpposite": true,
+                        "text": "みんな、行くぞ！四種族の力で悪魔城に終止符を打つ！"
                       },
                       {
                         "type": "battle",
@@ -1996,15 +2252,40 @@
                           {
                             "type": "dialog",
                             "speaker": "牛頭魔将ミノタウロス",
-                            "portrait": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/boss.png",
+                            "portrait": "portrait_boss",
                             "portraitSide": "right",
                             "text": "バカな…四種族の連携に、この俺が敗れるとは…！グアアアッ！"
                           },
                           {
                             "type": "dialog",
+                            "speaker": "エルフのリリア",
+                            "portrait": "portrait_elf_f",
+                            "portraitSide": "left",
+                            "keepOpposite": false,
+                            "text": "やりましたね！悪魔城の呪いが晴れていきます！"
+                          },
+                          {
+                            "type": "dialog",
+                            "speaker": "ドワーフのガルド",
+                            "portrait": "portrait_dwarf_m",
+                            "portraitSide": "right",
+                            "keepOpposite": true,
+                            "text": "ガハハ！最高の戦いだったぜ！王都へ戻って祝杯だ！"
+                          },
+                          {
+                            "type": "dialog",
+                            "speaker": "獣人のルナ",
+                            "portrait": "portrait_beast_f",
+                            "portraitSide": "left",
+                            "keepOpposite": true,
+                            "text": "奥の魔方陣が光ってるよ！さあ、王都へ帰ろう！"
+                          },
+                          {
+                            "type": "dialog",
                             "speaker": "システム",
                             "portrait": null,
-                            "text": "悪魔城を制圧した！奥（座標5,1）の魔方陣から人の王都へ凱旋しよう！"
+                            "keepOpposite": false,
+                            "text": "悪魔城を制圧した！奥（座標10,2）の魔方陣から人の王都へ凱旋しよう！"
                           }
                         ]
                       }
