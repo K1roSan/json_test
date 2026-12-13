@@ -47,7 +47,11 @@
       "shield_dwarf": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/shield_dwarf.png",
       "armor_beast": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/armor_beast.png",
       "head_beast": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/head_beast.png",
-      "weapon_spear": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/weapon_spear.png"
+      "weapon_spear": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/weapon_spear.png",
+      "body_human_old_m": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/body_human_old_m.png",
+      "cloth_guild": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/cloth_guild.png",
+      "cloth_girl": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/cloth_girl.png",
+      "body_boss": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/body_boss.png"
     },
     "portraits": {
       "guild_master_sheet": {
@@ -968,8 +972,8 @@
               "dir": "down",
               "defaultState": {
                 "appearance": {
-                  "body": "body_human_m",
-                  "armor": "armor_traveler"
+                  "body": "body_human_old_m",
+                  "armor": "cloth_guild"
                 },
                 "portrait": "guild_master_sheet",
                 "expression": "normal"
@@ -982,7 +986,7 @@
                     }
                   },
                   "appearance": {
-                    "body": "body_human_m",
+                    "body": "body_human_old_m",
                     "armor": "armor_knight",
                     "head": "head_helm"
                   },
@@ -1085,7 +1089,7 @@
               "defaultState": {
                 "appearance": {
                   "body": "body_human_f",
-                  "armor": "armor_traveler"
+                  "armor": "cloth_girl"
                 },
                 "portrait": "portrait_human_f"
               },
@@ -2209,87 +2213,102 @@
                     "failMessage": "牛頭魔将ミノタウロスを倒すと凱旋の魔方陣が起動する"
                   }
                 ],
-                "tileEvents": [
+                "npcs": [
                   {
-                    "id": "boss_minotaur_battle",
+                    "id": "npc_boss_minotaur",
+                    "name": "牛頭魔将ミノタウロス",
                     "x": 10,
-                    "y": 6,
-                    "trigger": "onStep",
-                    "once": true,
-                    "when": {
-                      "flags": {
-                        "boss_defeated": false
-                      }
+                    "y": 4,
+                    "dir": "down",
+                    "defaultState": {
+                      "appearance": {
+                        "body": "body_boss"
+                      },
+                      "portrait": "portrait_boss"
                     },
-                    "events": [
+                    "states": [
                       {
-                        "type": "dialog",
-                        "speaker": "牛頭魔将ミノタウロス",
-                        "portrait": "portrait_boss",
-                        "portraitSide": "right",
-                        "text": "グオオオッ！人間、エルフ、ドワーフ、獣人だと！？四種族が揃おうと、我が大斧と雷土の魔力の前に塵となれ！"
+                        "when": {
+                          "flags": {
+                            "boss_defeated": true
+                          }
+                        },
+                        "visible": false,
+                        "events": []
                       },
                       {
-                        "type": "dialog",
-                        "speaker": "人間の勇者",
-                        "portrait": "hero_bust",
-                        "portraitSide": "left",
-                        "keepOpposite": true,
-                        "text": "みんな、行くぞ！四種族の力で悪魔城に終止符を打つ！"
-                      },
-                      {
-                        "type": "battle",
-                        "enemies": [
-                          "boss_minotaur"
-                        ],
-                        "canEscape": false,
-                        "onWin": [
-                          {
-                            "type": "setFlag",
-                            "flag": "boss_defeated",
-                            "value": true
-                          },
-                          {
-                            "type": "playSe",
-                            "se": "se_skill"
-                          },
+                        "when": {},
+                        "events": [
                           {
                             "type": "dialog",
                             "speaker": "牛頭魔将ミノタウロス",
                             "portrait": "portrait_boss",
                             "portraitSide": "right",
-                            "text": "バカな…四種族の連携に、この俺が敗れるとは…！グアアアッ！"
+                            "text": "グオオオッ！人間、エルフ、ドワーフ、獣人だと！？四種族が揃おうと、我が大斧と雷土の魔力の前に塵となれ！"
                           },
                           {
                             "type": "dialog",
-                            "speaker": "エルフのリリア",
-                            "portrait": "portrait_elf_f",
-                            "portraitSide": "left",
-                            "keepOpposite": false,
-                            "text": "やりましたね！悪魔城の呪いが晴れていきます！"
-                          },
-                          {
-                            "type": "dialog",
-                            "speaker": "ドワーフのガルド",
-                            "portrait": "portrait_dwarf_m",
-                            "portraitSide": "right",
-                            "keepOpposite": true,
-                            "text": "ガハハ！最高の戦いだったぜ！王都へ戻って祝杯だ！"
-                          },
-                          {
-                            "type": "dialog",
-                            "speaker": "獣人のルナ",
-                            "portrait": "portrait_beast_f",
+                            "speaker": "人間の勇者",
+                            "portrait": "hero_bust",
                             "portraitSide": "left",
                             "keepOpposite": true,
-                            "text": "奥の魔方陣が光ってるよ！さあ、王都へ帰ろう！"
+                            "text": "みんな、行くぞ！四種族の力で悪魔城に終止符を打つ！"
                           },
                           {
-                            "type": "dialog",
-                            "speaker": "システム",
-                            "portrait": null,
-                            "keepOpposite": false,
-                            "text": "悪魔城を制圧した！奥（座標10,2）の魔方陣から人の王都へ凱旋しよう！"
+                            "type": "battle",
+                            "enemies": [
+                              "boss_minotaur"
+                            ],
+                            "canEscape": false,
+                            "onWin": [
+                              {
+                                "type": "setFlag",
+                                "flag": "boss_defeated",
+                                "value": true
+                              },
+                              {
+                                "type": "playSe",
+                                "se": "se_skill"
+                              },
+                              {
+                                "type": "dialog",
+                                "speaker": "牛頭魔将ミノタウロス",
+                                "portrait": "portrait_boss",
+                                "portraitSide": "right",
+                                "text": "バカな…四種族の連携に、この俺が敗れるとは…！グアアアッ！"
+                              },
+                              {
+                                "type": "dialog",
+                                "speaker": "エルフのリリア",
+                                "portrait": "portrait_elf_f",
+                                "portraitSide": "left",
+                                "keepOpposite": false,
+                                "text": "やりましたね！悪魔城の呪いが晴れていきます！"
+                              },
+                              {
+                                "type": "dialog",
+                                "speaker": "ドワーフのガルド",
+                                "portrait": "portrait_dwarf_m",
+                                "portraitSide": "right",
+                                "keepOpposite": true,
+                                "text": "ガハハ！最高の戦いだったぜ！王都へ戻って祝杯だ！"
+                              },
+                              {
+                                "type": "dialog",
+                                "speaker": "獣人のルナ",
+                                "portrait": "portrait_beast_f",
+                                "portraitSide": "left",
+                                "keepOpposite": true,
+                                "text": "奥の魔方陣が光ってるよ！さあ、王都へ帰ろう！"
+                              },
+                              {
+                                "type": "dialog",
+                                "speaker": "システム",
+                                "portrait": null,
+                                "keepOpposite": false,
+                                "text": "悪魔城を制圧した！奥（座標10,2）の魔方陣から人の王都へ凱旋しよう！"
+                              }
+                            ]
                           }
                         ]
                       }
