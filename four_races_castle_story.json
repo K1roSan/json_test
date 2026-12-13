@@ -1175,6 +1175,52 @@
                   "text": "旅の疲れを癒やしませんか？一泊 20 G です。"
                 }
               ]
+            },
+            {
+              "id": "npc_human_traveler",
+              "name": "旅の冒険者",
+              "x": 9,
+              "y": 13,
+              "dir": "down",
+              "wander": true,
+              "wanderRadius": 4,
+              "defaultState": {
+                "appearance": {
+                  "body": "body_human_m",
+                  "armor": "armor_traveler",
+                  "weapon": "weapon_sword"
+                },
+                "portrait": null
+              },
+              "events": [
+                {
+                  "type": "dialog",
+                  "text": "覚えたての魔法は習熟Lv.1だとまだ弱いけど、使い込むほどぐんぐん威力が上がるぜ！Lv.5以上まで鍛えれば仲間も見取って覚えられるんだってさ。"
+                }
+              ]
+            },
+            {
+              "id": "npc_human_villager",
+              "name": "王都の町娘",
+              "x": 16,
+              "y": 12,
+              "dir": "left",
+              "wander": true,
+              "wanderRadius": 4,
+              "defaultState": {
+                "appearance": {
+                  "body": "body_human_f",
+                  "armor": "cloth_girl"
+                },
+                "portrait": "portrait_human_f"
+              },
+              "events": [
+                {
+                  "type": "dialog",
+                  "portraitSide": "right",
+                  "text": "エルフ・ドワーフ・獣人それぞれの里にも珍しい装備や魔導書の宝箱があるそうですよ。ぜひ巡ってみてくださいね！"
+                }
+              ]
             }
           ]
         }
@@ -1351,7 +1397,9 @@
                   "portraitSide": "left",
                   "text": "中央の壇上にいる弓使いリリアが君を待っている。彼女なら力になってくれるはずだ。"
                 }
-              ]
+              ],
+              "wander": true,
+              "wanderRadius": 3
             },
             {
               "id": "npc_ally_elf",
@@ -1438,7 +1486,9 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "wander": true,
+              "wanderRadius": 3
             }
           ]
         }
@@ -1699,7 +1749,9 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "wander": true,
+              "wanderRadius": 3
             }
           ]
         }
@@ -1960,7 +2012,9 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "wander": true,
+              "wanderRadius": 4
             }
           ]
         }
@@ -2524,7 +2578,11 @@
       "やりましたね！悪魔城の呪いが晴れていきます！": "We did it! The curse over Demon Castle is lifting!",
       "ガハハ！最高の戦いだったぜ！王都へ戻って祝杯だ！": "Gahaha! What a glorious fight! Let's head back to the Capital and celebrate!",
       "奥の魔方陣が光ってるよ！さあ、王都へ帰ろう！": "The magic circle ahead is glowing! Come on, let's return to the Capital!",
-      "悪魔城を制圧した！奥（座標10,2）の魔方陣から人の王都へ凱旋しよう！": "Demon Castle conquered! Step onto the magic circle ahead (10,2) to return triumphantly to the Human Capital!"
+      "悪魔城を制圧した！奥（座標10,2）の魔方陣から人の王都へ凱旋しよう！": "Demon Castle conquered! Step onto the magic circle ahead (10,2) to return triumphantly to the Human Capital!",
+      "旅の冒険者": "Traveling Adventurer",
+      "覚えたての魔法は習熟Lv.1だとまだ弱いけど、使い込むほどぐんぐん威力が上がるぜ！Lv.5以上まで鍛えれば仲間も見取って覚えられるんだってさ。": "Newly learned spells start weak at Mastery Lv.1, but they grow much stronger as you use them! Once you reach Lv.5 or higher, your allies can even learn them by watching!",
+      "王都の町娘": "Capital Townsfolk",
+      "エルフ・ドワーフ・獣人それぞれの里にも珍しい装備や魔導書の宝箱があるそうですよ。ぜひ巡ってみてくださいね！": "I heard the Elf, Dwarf, and Beastfolk settlements each have treasure chests with rare gear and Magic Tomes. Be sure to explore them all!"
     }
   }
 }
