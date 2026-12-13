@@ -809,8 +809,8 @@
         },
         "returnToParent": {
           "x": 19,
-          "y": 20,
-          "dir": "up"
+          "y": 21,
+          "dir": "down"
         },
         "map": {
           "id": "town_human",
@@ -1111,9 +1111,9 @@
           "label": "エルフの里"
         },
         "returnToParent": {
-          "x": 7,
+          "x": 6,
           "y": 17,
-          "dir": "right"
+          "dir": "down"
         },
         "map": {
           "id": "village_elf",
@@ -1371,9 +1371,9 @@
           "label": "ドワーフの砦"
         },
         "returnToParent": {
-          "x": 31,
+          "x": 32,
           "y": 17,
-          "dir": "left"
+          "dir": "down"
         },
         "map": {
           "id": "fort_dwarf",
@@ -1624,9 +1624,9 @@
           "label": "獣人の村"
         },
         "returnToParent": {
-          "x": 7,
+          "x": 6,
           "y": 8,
-          "dir": "right"
+          "dir": "down"
         },
         "map": {
           "id": "village_beast",
@@ -1882,7 +1882,7 @@
         },
         "returnToParent": {
           "x": 19,
-          "y": 3,
+          "y": 2,
           "dir": "down"
         },
         "map": {
@@ -2102,7 +2102,7 @@
               },
               "returnToParent": {
                 "x": 12,
-                "y": 3,
+                "y": 2,
                 "dir": "down"
               },
               "map": {
