@@ -31,6 +31,12 @@
         "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/tile_evel_castle.png",
         "tileSize": 48,
         "cols": 4
+      },
+      "town_ext": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/tile_town_ext.png",
+        "tileSize": 48,
+        "cols": 4,
+        "rows": 4
       }
     },
     "paperdoll": {
@@ -891,7 +897,7 @@
           "id": "town_human",
           "name": "人の王都・アストリア",
           "bgm": "bgm_town",
-          "tileset": "town",
+          "tileset": "town_ext",
           "spawnFromParent": {
             "x": 12,
             "y": 19,
@@ -912,19 +918,19 @@
             }
           ],
           "tileLegend": {
-            "#": {
-              "tile": [
-                1,
-                0
-              ],
-              "passable": false
-            },
             ".": {
               "tile": [
                 0,
                 0
               ],
               "passable": true
+            },
+            "#": {
+              "tile": [
+                1,
+                0
+              ],
+              "passable": false
             },
             "_": {
               "tile": [
@@ -946,27 +952,83 @@
                 1
               ],
               "passable": true
+            },
+            "R": {
+              "tile": [
+                0,
+                2
+              ],
+              "passable": false
+            },
+            "B": {
+              "tile": [
+                1,
+                2
+              ],
+              "passable": false
+            },
+            "W": {
+              "tile": [
+                2,
+                2
+              ],
+              "passable": false
+            },
+            "G": {
+              "tile": [
+                3,
+                2
+              ],
+              "passable": false
+            },
+            "D": {
+              "tile": [
+                0,
+                3
+              ],
+              "passable": true
+            },
+            "C": {
+              "tile": [
+                1,
+                3
+              ],
+              "passable": false
+            },
+            "F": {
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            "S": {
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false
             }
           },
           "grid": [
             "#########################",
-            "#,,,_________________,,,#",
-            "#,,,_________________,,,#",
-            "#,,,_________________,,,#",
-            "#,,,_________________,,,#",
-            "#,,,_______..._______,,,#",
-            "#,,,....#.......#....,,,#",
+            "#,,,BBBBBBBBBBBBBBBBB,,,#",
+            "#,,,BBBBBBBBBBBBBBBBB,,,#",
+            "#,,,WGWGGWGGDGGWGGWGW,,,#",
+            "#,,,....F.......F....,,,#",
             "#.......................#",
-            "#.._____........._____..#",
-            "#.._____........._____..#",
-            "#.._____........._____..#",
-            "#..__.__.........__.__..#",
+            "#..RRRRRRR.....RRRRRRR..#",
+            "#..RRRRRRR.....RRRRRRR..#",
+            "#..WGWDWGW.....WSSSSSW..#",
+            "#....F.........S_____S..#",
+            "#..............S_____S..#",
+            "#..............SS._.SS..#",
             "#.......................#",
             "#.......................#",
+            "#..,,,,F.........F,,,,..#",
             "#..,,,,...........,,,,..#",
-            "#..,,,,...........,,,,..#",
             "#.......................#",
-            "#.......................#",
+            "#.......F.......F.......#",
             "#,,,,,,,.........,,,,,,,#",
             "#,,,,,,,...EEE...,,,,,,,#",
             "###########EEE###########"
@@ -976,7 +1038,7 @@
               "id": "wp_human",
               "name": "人の王都・転送陣",
               "x": 4,
-              "y": 14,
+              "y": 15,
               "tile": [
                 3,
                 1
@@ -988,7 +1050,7 @@
             {
               "id": "human_chest",
               "type": "chest",
-              "x": 19,
+              "x": 18,
               "y": 9,
               "tile": [
                 1,
@@ -1040,99 +1102,6 @@
           ],
           "npcs": [
             {
-              "id": "npc_guild_master",
-              "name": "ギルド長アラン",
-              "x": 12,
-              "y": 3,
-              "dir": "down",
-              "defaultState": {
-                "appearance": {
-                  "body": "body_human_old_m",
-                  "armor": "cloth_guild"
-                },
-                "portrait": "guild_master_sheet",
-                "expression": "normal"
-              },
-              "states": [
-                {
-                  "when": {
-                    "flags": {
-                      "boss_defeated": true
-                    }
-                  },
-                  "appearance": {
-                    "body": "body_human_old_m",
-                    "armor": "armor_knight",
-                    "head": "head_helm"
-                  },
-                  "expression": "smile",
-                  "events": [
-                    {
-                      "type": "dialog",
-                      "expression": "smile",
-                      "text": "おお！悪魔城の牛頭魔将ミノタウロスを討伐したか！人間・エルフ・ドワーフ・獣人、四種族の絆の勝利だ！"
-                    },
-                    {
-                      "type": "dialog",
-                      "expression": "smile",
-                      "text": "育てたパーティはヘッダの「👤キャラ引継ぎ」で別の世界へも連れていけるぞ！ゆっくり休んでいけ！"
-                    },
-                    {
-                      "type": "healAll"
-                    }
-                  ]
-                },
-                {
-                  "when": {
-                    "flags": {
-                      "joined_elf": true,
-                      "joined_dwarf": true,
-                      "joined_beast": true
-                    }
-                  },
-                  "expression": "smile",
-                  "events": [
-                    {
-                      "type": "dialog",
-                      "expression": "smile",
-                      "text": "見事だ！エルフ・ドワーフ・獣人の3名が揃ったな！北の悪魔城の封印柵も開いたはずだ！"
-                    },
-                    {
-                      "type": "dialog",
-                      "expression": "normal",
-                      "text": "体力を回復しておこう。さあ、北の悪魔城へ乗り込み、牛頭魔将ミノタウロスを倒してきてくれ！"
-                    },
-                    {
-                      "type": "healAll"
-                    }
-                  ]
-                },
-                {
-                  "when": {},
-                  "events": [
-                    {
-                      "type": "dialog",
-                      "expression": "normal",
-                      "text": "よく来た、勇者よ！北の悪魔城に『牛頭魔将ミノタウロス』が現れ、大陸を脅かしている。"
-                    },
-                    {
-                      "type": "dialog",
-                      "expression": "normal",
-                      "text": "一人では危険だ。まずは南西の【エルフの里】、南東の【ドワーフの砦】、北西の【獣人の村】を巡り、3人の仲間を集めてきてくれ！（現在 {{vars.allies_count}} / 3 名）"
-                    },
-                    {
-                      "type": "dialog",
-                      "expression": "smile",
-                      "text": "荷物に『魔導書』を入れておいたぞ。どうぐから読むと魔法を覚え、使い込むほど習熟して強くなる！仲間が使う技を見続けても覚えられるぞ！"
-                    },
-                    {
-                      "type": "healAll"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "id": "npc_human_guard",
               "name": "王都の門番",
               "x": 15,
@@ -1156,31 +1125,10 @@
               ]
             },
             {
-              "id": "npc_human_inn",
-              "name": "宿屋の娘",
-              "x": 5,
-              "y": 9,
-              "dir": "right",
-              "defaultState": {
-                "appearance": {
-                  "body": "body_human_f",
-                  "armor": "cloth_girl"
-                },
-                "portrait": "portrait_human_f"
-              },
-              "events": [
-                {
-                  "type": "inn",
-                  "cost": 20,
-                  "text": "旅の疲れを癒やしませんか？一泊 20 G です。"
-                }
-              ]
-            },
-            {
               "id": "npc_human_traveler",
               "name": "旅の冒険者",
               "x": 9,
-              "y": 13,
+              "y": 12,
               "dir": "down",
               "wander": true,
               "wanderRadius": 4,
@@ -1202,8 +1150,8 @@
             {
               "id": "npc_human_villager",
               "name": "王都の町娘",
-              "x": 16,
-              "y": 12,
+              "x": 13,
+              "y": 13,
               "dir": "left",
               "wander": true,
               "wanderRadius": 4,
@@ -1221,6 +1169,417 @@
                   "text": "エルフ・ドワーフ・獣人それぞれの里にも珍しい装備や魔導書の宝箱があるそうですよ。ぜひ巡ってみてくださいね！"
                 }
               ]
+            }
+          ],
+          "children": [
+            {
+              "entryOnParent": {
+                "x": 12,
+                "y": 3,
+                "tile": [
+                  0,
+                  3
+                ],
+                "label": "冒険者ギルド"
+              },
+              "returnToParent": {
+                "x": 12,
+                "y": 3,
+                "dir": "down"
+              },
+              "map": {
+                "id": "town_human_guild",
+                "name": "王都・冒険者ギルド内部",
+                "bgm": "bgm_town",
+                "tileset": "town_ext",
+                "spawnFromParent": {
+                  "x": 6,
+                  "y": 8,
+                  "dir": "up"
+                },
+                "exitTiles": [
+                  {
+                    "x": 5,
+                    "y": 9
+                  },
+                  {
+                    "x": 6,
+                    "y": 9
+                  },
+                  {
+                    "x": 7,
+                    "y": 9
+                  }
+                ],
+                "tileLegend": {
+                  ".": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "#": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "passable": false
+                  },
+                  "_": {
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  ",": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "E": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true
+                  },
+                  "R": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "W": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "G": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "D": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": true
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "S": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false
+                  }
+                },
+                "grid": [
+                  "SSSSSSSSSSSSS",
+                  "S___________S",
+                  "S_CC_____CC_S",
+                  "S____EEE____S",
+                  "S____EEE____S",
+                  "S_____E_____S",
+                  "S_____E_____S",
+                  "S_____E_____S",
+                  "S____EEE____S",
+                  "SSSSSEEESSSSS"
+                ],
+                "npcs": [
+                  {
+                    "id": "npc_guild_master",
+                    "name": "ギルド長アラン",
+                    "x": 6,
+                    "y": 3,
+                    "dir": "down",
+                    "defaultState": {
+                      "appearance": {
+                        "body": "body_human_old_m",
+                        "armor": "cloth_guild"
+                      },
+                      "portrait": "guild_master_sheet",
+                      "expression": "normal"
+                    },
+                    "states": [
+                      {
+                        "when": {
+                          "flags": {
+                            "boss_defeated": true
+                          }
+                        },
+                        "appearance": {
+                          "body": "body_human_old_m",
+                          "armor": "armor_knight",
+                          "head": "head_helm"
+                        },
+                        "expression": "smile",
+                        "events": [
+                          {
+                            "type": "dialog",
+                            "expression": "smile",
+                            "text": "おお！悪魔城の牛頭魔将ミノタウロスを討伐したか！人間・エルフ・ドワーフ・獣人、四種族の絆の勝利だ！"
+                          },
+                          {
+                            "type": "dialog",
+                            "expression": "smile",
+                            "text": "育てたパーティはヘッダの「👤キャラ引継ぎ」で別の世界へも連れていけるぞ！ゆっくり休んでいけ！"
+                          },
+                          {
+                            "type": "healAll"
+                          }
+                        ]
+                      },
+                      {
+                        "when": {
+                          "flags": {
+                            "joined_elf": true,
+                            "joined_dwarf": true,
+                            "joined_beast": true
+                          }
+                        },
+                        "expression": "smile",
+                        "events": [
+                          {
+                            "type": "dialog",
+                            "expression": "smile",
+                            "text": "見事だ！エルフ・ドワーフ・獣人の3名が揃ったな！北の悪魔城の封印柵も開いたはずだ！"
+                          },
+                          {
+                            "type": "dialog",
+                            "expression": "normal",
+                            "text": "体力を回復しておこう。さあ、北の悪魔城へ乗り込み、牛頭魔将ミノタウロスを倒してきてくれ！"
+                          },
+                          {
+                            "type": "healAll"
+                          }
+                        ]
+                      },
+                      {
+                        "when": {},
+                        "events": [
+                          {
+                            "type": "dialog",
+                            "expression": "normal",
+                            "text": "よく来た、勇者よ！北の悪魔城に『牛頭魔将ミノタウロス』が現れ、大陸を脅かしている。"
+                          },
+                          {
+                            "type": "dialog",
+                            "expression": "normal",
+                            "text": "一人では危険だ。まずは南西の【エルフの里】、南東の【ドワーフの砦】、北西の【獣人の村】を巡り、3人の仲間を集めてきてくれ！（現在 {{vars.allies_count}} / 3 名）"
+                          },
+                          {
+                            "type": "dialog",
+                            "expression": "smile",
+                            "text": "荷物に『魔導書』を入れておいたぞ。どうぐから読むと魔法を覚え、使い込むほど習熟して強くなる！仲間が使う技を見続けても覚えられるぞ！"
+                          },
+                          {
+                            "type": "healAll"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "entryOnParent": {
+                "x": 6,
+                "y": 8,
+                "tile": [
+                  0,
+                  3
+                ],
+                "label": "宿屋"
+              },
+              "returnToParent": {
+                "x": 6,
+                "y": 8,
+                "dir": "down"
+              },
+              "map": {
+                "id": "town_human_inn",
+                "name": "王都の宿屋・内部",
+                "bgm": "bgm_town",
+                "tileset": "town_ext",
+                "spawnFromParent": {
+                  "x": 5,
+                  "y": 7,
+                  "dir": "up"
+                },
+                "exitTiles": [
+                  {
+                    "x": 4,
+                    "y": 8
+                  },
+                  {
+                    "x": 5,
+                    "y": 8
+                  },
+                  {
+                    "x": 6,
+                    "y": 8
+                  }
+                ],
+                "tileLegend": {
+                  ".": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "#": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "passable": false
+                  },
+                  "_": {
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  ",": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "E": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true
+                  },
+                  "R": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "W": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "G": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "D": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": true
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "S": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false
+                  }
+                },
+                "grid": [
+                  "SSSSSSSSSSS",
+                  "S_________S",
+                  "S_CC___CC_S",
+                  "S____E____S",
+                  "S____E____S",
+                  "S____E____S",
+                  "S_________S",
+                  "S___EEE___S",
+                  "SSSSEEESSSS"
+                ],
+                "npcs": [
+                  {
+                    "id": "npc_human_inn",
+                    "name": "宿屋の娘",
+                    "x": 5,
+                    "y": 3,
+                    "dir": "down",
+                    "defaultState": {
+                      "appearance": {
+                        "body": "body_human_f",
+                        "armor": "cloth_girl"
+                      },
+                      "portrait": "portrait_human_f"
+                    },
+                    "events": [
+                      {
+                        "type": "inn",
+                        "cost": 20,
+                        "text": "旅の疲れを癒やしませんか？一泊 20 G です。"
+                      }
+                    ]
+                  }
+                ]
+              }
             }
           ]
         }
@@ -1244,7 +1603,7 @@
           "id": "village_elf",
           "name": "エルフの里・翠風の森",
           "bgm": "bgm_town",
-          "tileset": "town",
+          "tileset": "town_ext",
           "spawnFromParent": {
             "x": 10,
             "y": 15,
@@ -1265,19 +1624,19 @@
             }
           ],
           "tileLegend": {
-            "#": {
-              "tile": [
-                1,
-                0
-              ],
-              "passable": false
-            },
             ".": {
               "tile": [
                 0,
                 0
               ],
               "passable": true
+            },
+            "#": {
+              "tile": [
+                1,
+                0
+              ],
+              "passable": false
             },
             "_": {
               "tile": [
@@ -1299,22 +1658,78 @@
                 1
               ],
               "passable": true
+            },
+            "R": {
+              "tile": [
+                0,
+                2
+              ],
+              "passable": false
+            },
+            "B": {
+              "tile": [
+                1,
+                2
+              ],
+              "passable": false
+            },
+            "W": {
+              "tile": [
+                2,
+                2
+              ],
+              "passable": false
+            },
+            "G": {
+              "tile": [
+                3,
+                2
+              ],
+              "passable": false
+            },
+            "D": {
+              "tile": [
+                0,
+                3
+              ],
+              "passable": true
+            },
+            "C": {
+              "tile": [
+                1,
+                3
+              ],
+              "passable": false
+            },
+            "F": {
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            "S": {
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false
             }
           },
           "grid": [
             "#####################",
-            "#,,,,___________,,,,#",
-            "#,,,,___________,,,,#",
-            "#,,,,___________,,,,#",
-            "#,,,,,___...___,,,,,#",
-            "#,,,.............,,,#",
-            "#,,..,,,.....,,,..,,#",
-            "#,,..,,,.....,,,..,,#",
+            "#,,,,BBBBBBBBBBB,,,,#",
+            "#,,,,S_________S,,,,#",
+            "#,,,,S_________S,,,,#",
+            "#,,,,SSSS...SSSS,,,,#",
+            "#,,,..F.......F..,,,#",
+            "#,,..RRR.....RRR..,,#",
+            "#,,..WGW.....WGW..,,#",
             "#,,...............,,#",
             "#,,..___.....___..,,#",
             "#,,..___.....___..,,#",
             "#,,...............,,#",
-            "#,,,.............,,,#",
+            "#,,,..F.......F..,,,#",
             "#,,,,...........,,,,#",
             "#,,,,,,.......,,,,,,#",
             "#,,,,,,,,EEE,,,,,,,,#",
@@ -1372,7 +1787,7 @@
             {
               "id": "npc_elf_scout",
               "name": "エルフの哨兵エルド",
-              "x": 6,
+              "x": 7,
               "y": 3,
               "dir": "down",
               "defaultState": {
@@ -1399,7 +1814,7 @@
                 }
               ],
               "wander": true,
-              "wanderRadius": 3
+              "wanderRadius": 2
             },
             {
               "id": "npc_ally_elf",
@@ -1488,7 +1903,7 @@
                 }
               ],
               "wander": true,
-              "wanderRadius": 3
+              "wanderRadius": 2
             }
           ]
         }
@@ -1512,7 +1927,7 @@
           "id": "fort_dwarf",
           "name": "ドワーフの砦・黒鉄の炉",
           "bgm": "bgm_town",
-          "tileset": "town",
+          "tileset": "town_ext",
           "spawnFromParent": {
             "x": 10,
             "y": 15,
@@ -1533,13 +1948,6 @@
             }
           ],
           "tileLegend": {
-            "#": {
-              "tile": [
-                1,
-                0
-              ],
-              "passable": false
-            },
             ".": {
               "tile": [
                 0,
@@ -1547,9 +1955,23 @@
               ],
               "passable": true
             },
+            "#": {
+              "tile": [
+                1,
+                0
+              ],
+              "passable": false
+            },
             "_": {
               "tile": [
                 2,
+                0
+              ],
+              "passable": true
+            },
+            ",": {
+              "tile": [
+                3,
                 0
               ],
               "passable": true
@@ -1560,22 +1982,78 @@
                 1
               ],
               "passable": true
+            },
+            "R": {
+              "tile": [
+                0,
+                2
+              ],
+              "passable": false
+            },
+            "B": {
+              "tile": [
+                1,
+                2
+              ],
+              "passable": false
+            },
+            "W": {
+              "tile": [
+                2,
+                2
+              ],
+              "passable": false
+            },
+            "G": {
+              "tile": [
+                3,
+                2
+              ],
+              "passable": false
+            },
+            "D": {
+              "tile": [
+                0,
+                3
+              ],
+              "passable": true
+            },
+            "C": {
+              "tile": [
+                1,
+                3
+              ],
+              "passable": false
+            },
+            "F": {
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            "S": {
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false
             }
           },
           "grid": [
             "#####################",
-            "#_____........._____#",
-            "#_____........._____#",
-            "#_____...___..._____#",
-            "#........___........#",
-            "#..#.............#..#",
+            "#RRRRR..BBBBB..RRRRR#",
+            "#WGWGW..S___S..WGWGW#",
+            "#S___S..S___S..S___S#",
+            "#SS.SS..SS.SS..S___S#",
+            "#..F.............C_S#",
+            "#...............___S#",
+            "#...#...........SS.S#",
             "#...................#",
-            "#...#...........#...#",
-            "#...................#",
-            "#..___.........___..#",
-            "#..___.........___..#",
-            "#...................#",
-            "#..#.............#..#",
+            "#..SSSSS.....SSSSS..#",
+            "#..S___S.....S___S..#",
+            "#..SS.SS.....SS.SS..#",
+            "#..F.............F..#",
             "#...................#",
             "#...................#",
             "#........EEE........#",
@@ -1751,7 +2229,7 @@
                 }
               ],
               "wander": true,
-              "wanderRadius": 3
+              "wanderRadius": 2
             }
           ]
         }
@@ -1775,7 +2253,7 @@
           "id": "village_beast",
           "name": "獣人の村・牙の集落",
           "bgm": "bgm_town",
-          "tileset": "town",
+          "tileset": "town_ext",
           "spawnFromParent": {
             "x": 10,
             "y": 15,
@@ -1796,19 +2274,19 @@
             }
           ],
           "tileLegend": {
-            "#": {
-              "tile": [
-                1,
-                0
-              ],
-              "passable": false
-            },
             ".": {
               "tile": [
                 0,
                 0
               ],
               "passable": true
+            },
+            "#": {
+              "tile": [
+                1,
+                0
+              ],
+              "passable": false
             },
             "_": {
               "tile": [
@@ -1830,22 +2308,78 @@
                 1
               ],
               "passable": true
+            },
+            "R": {
+              "tile": [
+                0,
+                2
+              ],
+              "passable": false
+            },
+            "B": {
+              "tile": [
+                1,
+                2
+              ],
+              "passable": false
+            },
+            "W": {
+              "tile": [
+                2,
+                2
+              ],
+              "passable": false
+            },
+            "G": {
+              "tile": [
+                3,
+                2
+              ],
+              "passable": false
+            },
+            "D": {
+              "tile": [
+                0,
+                3
+              ],
+              "passable": true
+            },
+            "C": {
+              "tile": [
+                1,
+                3
+              ],
+              "passable": false
+            },
+            "F": {
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            "S": {
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false
             }
           },
           "grid": [
             "#####################",
-            "#,,,_____________,,,#",
-            "#,,,_____________,,,#",
-            "#,,,_____________,,,#",
-            "#,,,...._____....,,,#",
+            "#,,,RRRRRRRRRRRRR,,,#",
+            "#,,,S___________S,,,#",
+            "#,,,S___________S,,,#",
+            "#,,,SSSSS...SSSSS,,,#",
+            "#,,..F.........F..,,#",
+            "#,,..RRR.....RRR..,,#",
+            "#,,..WGW.....WGW..,,#",
             "#,,...............,,#",
-            "#,,..,,,.....,,,..,,#",
-            "#,,..,,,.....,,,..,,#",
+            "#,,..SSSS...SSSS..,,#",
+            "#,,..S__.....__S..,,#",
             "#,,...............,,#",
-            "#,,..___.....___..,,#",
-            "#,,..___.....___..,,#",
-            "#,,...............,,#",
-            "#,,,.............,,,#",
+            "#,,,..F.......F..,,,#",
             "#,,,,...........,,,,#",
             "#,,,,,,.......,,,,,,#",
             "#,,,,,,,,EEE,,,,,,,,#",
@@ -2582,7 +3116,11 @@
       "旅の冒険者": "Traveling Adventurer",
       "覚えたての魔法は習熟Lv.1だとまだ弱いけど、使い込むほどぐんぐん威力が上がるぜ！Lv.5以上まで鍛えれば仲間も見取って覚えられるんだってさ。": "Newly learned spells start weak at Mastery Lv.1, but they grow much stronger as you use them! Once you reach Lv.5 or higher, your allies can even learn them by watching!",
       "王都の町娘": "Capital Townsfolk",
-      "エルフ・ドワーフ・獣人それぞれの里にも珍しい装備や魔導書の宝箱があるそうですよ。ぜひ巡ってみてくださいね！": "I heard the Elf, Dwarf, and Beastfolk settlements each have treasure chests with rare gear and Magic Tomes. Be sure to explore them all!"
+      "エルフ・ドワーフ・獣人それぞれの里にも珍しい装備や魔導書の宝箱があるそうですよ。ぜひ巡ってみてくださいね！": "I heard the Elf, Dwarf, and Beastfolk settlements each have treasure chests with rare gear and Magic Tomes. Be sure to explore them all!",
+      "冒険者ギルド": "Adventurers' Guild",
+      "王都・冒険者ギルド内部": "Astoria: Adventurers' Guild",
+      "宿屋": "Inn",
+      "王都の宿屋・内部": "Astoria: Inn"
     }
   }
 }
