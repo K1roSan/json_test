@@ -979,7 +979,13 @@
                 3,
                 2
               ],
-              "passable": false
+              "passable": false,
+              "light": {
+                "radius": 68,
+                "alpha": 0.12,
+                "color": "#ffd27d",
+                "flicker": false
+              }
             },
             "D": {
               "tile": [
@@ -994,20 +1000,6 @@
                 3
               ],
               "passable": false
-            },
-            "F": {
-              "tile": [
-                2,
-                3
-              ],
-              "passable": false
-            },
-            "S": {
-              "tile": [
-                3,
-                3
-              ],
-              "passable": false
             }
           },
           "grid": [
@@ -1015,12 +1007,12 @@
             "#,,,BBBBBBBBBBBBBBBBB,,,#",
             "#,,,BBBBBBBBBBBBBBBBB,,,#",
             "#,,,WGWGGWGGDGGWGGWGW,,,#",
-            "#,,,....F.......F....,,,#",
+            "#,,,.................,,,#",
             "#.......................#",
             "#..RRRRRRR.....RRRRRRR..#",
             "#..RRRRRRR.....RRRRRRR..#",
             "#..WGWDWGW.....WGWDWGW..#",
-            "#..F.....F.....F.....F..#",
+            "#.......................#",
             "#.......................#",
             "#.......................#",
             "#.......................#",
@@ -1028,7 +1020,7 @@
             "#..,,,,...........,,,,..#",
             "#..,,,,...........,,,,..#",
             "#.......................#",
-            "#.......F.......F.......#",
+            "#.......................#",
             "#,,,,,,,.........,,,,,,,#",
             "#,,,,,,,...EEE...,,,,,,,#",
             "###########EEE###########"
@@ -1073,6 +1065,154 @@
                     "qty": 1
                   }
                 ]
+              }
+            },
+            {
+              "id": "town_human_bush_1",
+              "type": "prop",
+              "x": 8,
+              "y": 4,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_2",
+              "type": "prop",
+              "x": 16,
+              "y": 4,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_3",
+              "type": "prop",
+              "x": 3,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_4",
+              "type": "prop",
+              "x": 9,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_5",
+              "type": "prop",
+              "x": 15,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_6",
+              "type": "prop",
+              "x": 21,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_7",
+              "type": "prop",
+              "x": 8,
+              "y": 17,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_8",
+              "type": "prop",
+              "x": 16,
+              "y": 17,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_9",
+              "type": "prop",
+              "x": 3,
+              "y": 14,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_bush_10",
+              "type": "prop",
+              "x": 21,
+              "y": 14,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "town_human_lantern_1",
+              "type": "prop",
+              "layer": "above",
+              "x": 10,
+              "y": 20,
+              "offsetY": -2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 110,
+                "alpha": 0.22,
+                "color": "#ffb84d",
+                "flicker": true
+              }
+            },
+            {
+              "id": "town_human_lantern_2",
+              "type": "prop",
+              "layer": "above",
+              "x": 14,
+              "y": 20,
+              "offsetY": -2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 110,
+                "alpha": 0.22,
+                "color": "#ffb84d",
+                "flicker": true
               }
             }
           ],
@@ -1249,7 +1389,13 @@
                       3,
                       2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 68,
+                      "alpha": 0.12,
+                      "color": "#ffd27d",
+                      "flicker": false
+                    }
                   },
                   "D": {
                     "tile": [
@@ -1264,24 +1410,10 @@
                       3
                     ],
                     "passable": false
-                  },
-                  "F": {
-                    "tile": [
-                      2,
-                      3
-                    ],
-                    "passable": false
-                  },
-                  "S": {
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
-                  "###S#####S###",
+                  "#############",
                   "#___________#",
                   "#_CC_____CC_#",
                   "#____EEE____#",
@@ -1385,6 +1517,47 @@
                         ]
                       }
                     ]
+                  }
+                ],
+                "ambientDarkness": 0.24,
+                "objects": [
+                  {
+                    "id": "town_human_guild_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 3,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "town_human_guild_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 9,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
                   }
                 ]
               }
@@ -1490,7 +1663,13 @@
                       3,
                       2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 68,
+                      "alpha": 0.12,
+                      "color": "#ffd27d",
+                      "flicker": false
+                    }
                   },
                   "D": {
                     "tile": [
@@ -1505,24 +1684,10 @@
                       3
                     ],
                     "passable": false
-                  },
-                  "F": {
-                    "tile": [
-                      2,
-                      3
-                    ],
-                    "passable": false
-                  },
-                  "S": {
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
-                  "##S#####S##",
+                  "###########",
                   "#_________#",
                   "#_CC___CC_#",
                   "#____E____#",
@@ -1553,6 +1718,47 @@
                         "text": "旅の疲れを癒やしませんか？一泊 20 G です。"
                       }
                     ]
+                  }
+                ],
+                "ambientDarkness": 0.24,
+                "objects": [
+                  {
+                    "id": "town_human_inn_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 2,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "town_human_inn_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 8,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
                   }
                 ]
               }
@@ -1658,7 +1864,13 @@
                       3,
                       2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 68,
+                      "alpha": 0.12,
+                      "color": "#ffd27d",
+                      "flicker": false
+                    }
                   },
                   "D": {
                     "tile": [
@@ -1673,24 +1885,10 @@
                       3
                     ],
                     "passable": false
-                  },
-                  "F": {
-                    "tile": [
-                      2,
-                      3
-                    ],
-                    "passable": false
-                  },
-                  "S": {
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
-                  "##S#####S##",
+                  "###########",
                   "#_________#",
                   "#___EEE___#",
                   "#___EEE___#",
@@ -1724,8 +1922,47 @@
                         }
                       ]
                     }
+                  },
+                  {
+                    "id": "town_human_armory_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 2,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "town_human_armory_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 8,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
                   }
-                ]
+                ],
+                "ambientDarkness": 0.24
               }
             }
           ]
@@ -1832,7 +2069,13 @@
                 3,
                 2
               ],
-              "passable": false
+              "passable": false,
+              "light": {
+                "radius": 68,
+                "alpha": 0.12,
+                "color": "#ffd27d",
+                "flicker": false
+              }
             },
             "D": {
               "tile": [
@@ -1847,20 +2090,6 @@
                 3
               ],
               "passable": false
-            },
-            "F": {
-              "tile": [
-                2,
-                3
-              ],
-              "passable": false
-            },
-            "S": {
-              "tile": [
-                3,
-                3
-              ],
-              "passable": false
             }
           },
           "grid": [
@@ -1868,7 +2097,7 @@
             "#,,,,BBBBBBBBBBB,,,,#",
             "#,,,,BBBBBBBBBBB,,,,#",
             "#,,,,WGWGGDGGWGW,,,,#",
-            "#,,,,...F...F...,,,,#",
+            "#,,,,...........,,,,#",
             "#,,,.............,,,#",
             "#,,..RRR.....RRR..,,#",
             "#,,..WGW.....WGW..,,#",
@@ -1876,7 +2105,7 @@
             "#,,..,,,.....,,,..,,#",
             "#,,..,,,.....,,,..,,#",
             "#,,...............,,#",
-            "#,,,..F.......F..,,,#",
+            "#,,,.............,,,#",
             "#,,,,...........,,,,#",
             "#,,,,,,.......,,,,,,#",
             "#,,,,,,,,EEE,,,,,,,,#",
@@ -1896,7 +2125,74 @@
               "unlockMessage": "転送ポイント「エルフの里」が解放された！"
             }
           ],
-          "objects": [],
+          "objects": [
+            {
+              "id": "village_elf_bush_1",
+              "type": "prop",
+              "x": 8,
+              "y": 4,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_elf_bush_2",
+              "type": "prop",
+              "x": 12,
+              "y": 4,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_elf_bush_3",
+              "type": "prop",
+              "x": 6,
+              "y": 12,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_elf_bush_4",
+              "type": "prop",
+              "x": 14,
+              "y": 12,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_elf_bush_5",
+              "type": "prop",
+              "x": 6,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_elf_bush_6",
+              "type": "prop",
+              "x": 14,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            }
+          ],
           "npcs": [
             {
               "id": "npc_elf_scout",
@@ -2033,7 +2329,13 @@
                       3,
                       2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 68,
+                      "alpha": 0.12,
+                      "color": "#ffd27d",
+                      "flicker": false
+                    }
                   },
                   "D": {
                     "tile": [
@@ -2048,24 +2350,10 @@
                       3
                     ],
                     "passable": false
-                  },
-                  "F": {
-                    "tile": [
-                      2,
-                      3
-                    ],
-                    "passable": false
-                  },
-                  "S": {
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
-                  "###S#####S###",
+                  "#############",
                   "#___________#",
                   "#____EEE____#",
                   "#____EEE____#",
@@ -2106,6 +2394,44 @@
                           "qty": 1
                         }
                       ]
+                    }
+                  },
+                  {
+                    "id": "village_elf_hall_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 3,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "village_elf_hall_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 9,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
                     }
                   }
                 ],
@@ -2199,7 +2525,8 @@
                     "wander": true,
                     "wanderRadius": 2
                   }
-                ]
+                ],
+                "ambientDarkness": 0.24
               }
             }
           ]
@@ -2306,7 +2633,13 @@
                 3,
                 2
               ],
-              "passable": false
+              "passable": false,
+              "light": {
+                "radius": 68,
+                "alpha": 0.12,
+                "color": "#ffd27d",
+                "flicker": false
+              }
             },
             "D": {
               "tile": [
@@ -2321,20 +2654,6 @@
                 3
               ],
               "passable": false
-            },
-            "F": {
-              "tile": [
-                2,
-                3
-              ],
-              "passable": false
-            },
-            "S": {
-              "tile": [
-                3,
-                3
-              ],
-              "passable": false
             }
           },
           "grid": [
@@ -2342,12 +2661,12 @@
             "#RRRRR..BBBBB..RRRRR#",
             "#RRRRR..BBBBB..RRRRR#",
             "#WWDWW..WGDGW..WWDWW#",
-            "#.....F.......F.....#",
+            "#...................#",
             "#...................#",
             "#...................#",
             "#...#...........#...#",
             "#...................#",
-            "#...F...........F...#",
+            "#...................#",
             "#...................#",
             "#...................#",
             "#...#...........#...#",
@@ -2370,7 +2689,128 @@
               "unlockMessage": "転送ポイント「ドワーフの砦」が解放された！"
             }
           ],
-          "objects": [],
+          "objects": [
+            {
+              "id": "fort_dwarf_bush_1",
+              "type": "prop",
+              "x": 6,
+              "y": 4,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "fort_dwarf_bush_2",
+              "type": "prop",
+              "x": 14,
+              "y": 4,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "fort_dwarf_bush_3",
+              "type": "prop",
+              "x": 4,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "fort_dwarf_bush_4",
+              "type": "prop",
+              "x": 16,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "fort_dwarf_lantern_1",
+              "type": "prop",
+              "layer": "above",
+              "x": 4,
+              "y": 7,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 125,
+                "alpha": 0.26,
+                "color": "#ff9f43",
+                "flicker": true
+              }
+            },
+            {
+              "id": "fort_dwarf_lantern_2",
+              "type": "prop",
+              "layer": "above",
+              "x": 16,
+              "y": 7,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 125,
+                "alpha": 0.26,
+                "color": "#ff9f43",
+                "flicker": true
+              }
+            },
+            {
+              "id": "fort_dwarf_lantern_3",
+              "type": "prop",
+              "layer": "above",
+              "x": 4,
+              "y": 12,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 125,
+                "alpha": 0.26,
+                "color": "#ff9f43",
+                "flicker": true
+              }
+            },
+            {
+              "id": "fort_dwarf_lantern_4",
+              "type": "prop",
+              "layer": "above",
+              "x": 16,
+              "y": 12,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 125,
+                "alpha": 0.26,
+                "color": "#ff9f43",
+                "flicker": true
+              }
+            }
+          ],
           "npcs": [],
           "children": [
             {
@@ -2474,7 +2914,13 @@
                       3,
                       2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 68,
+                      "alpha": 0.12,
+                      "color": "#ffd27d",
+                      "flicker": false
+                    }
                   },
                   "D": {
                     "tile": [
@@ -2489,24 +2935,10 @@
                       3
                     ],
                     "passable": false
-                  },
-                  "F": {
-                    "tile": [
-                      2,
-                      3
-                    ],
-                    "passable": false
-                  },
-                  "S": {
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
-                  "##S###S##",
+                  "#########",
                   "#_______#",
                   "#__EEE__#",
                   "#__EEE__#",
@@ -2547,8 +2979,47 @@
                         }
                       ]
                     }
+                  },
+                  {
+                    "id": "fort_dwarf_vault_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 2,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "fort_dwarf_vault_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 6,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
                   }
-                ]
+                ],
+                "ambientDarkness": 0.24
               }
             },
             {
@@ -2652,7 +3123,13 @@
                       3,
                       2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 68,
+                      "alpha": 0.12,
+                      "color": "#ffd27d",
+                      "flicker": false
+                    }
                   },
                   "D": {
                     "tile": [
@@ -2667,24 +3144,10 @@
                       3
                     ],
                     "passable": false
-                  },
-                  "F": {
-                    "tile": [
-                      2,
-                      3
-                    ],
-                    "passable": false
-                  },
-                  "S": {
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
-                  "##S#####S##",
+                  "###########",
                   "#_________#",
                   "#___EEE___#",
                   "#___EEE___#",
@@ -2783,6 +3246,47 @@
                     ],
                     "wander": true,
                     "wanderRadius": 2
+                  }
+                ],
+                "ambientDarkness": 0.24,
+                "objects": [
+                  {
+                    "id": "fort_dwarf_hall_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 2,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "fort_dwarf_hall_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 8,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
                   }
                 ]
               }
@@ -2888,7 +3392,13 @@
                       3,
                       2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 68,
+                      "alpha": 0.12,
+                      "color": "#ffd27d",
+                      "flicker": false
+                    }
                   },
                   "D": {
                     "tile": [
@@ -2903,24 +3413,10 @@
                       3
                     ],
                     "passable": false
-                  },
-                  "F": {
-                    "tile": [
-                      2,
-                      3
-                    ],
-                    "passable": false
-                  },
-                  "S": {
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
-                  "##S#####S##",
+                  "###########",
                   "#_________#",
                   "#_CC___CC_#",
                   "#____E____#",
@@ -2964,6 +3460,47 @@
                         ]
                       }
                     ]
+                  }
+                ],
+                "ambientDarkness": 0.24,
+                "objects": [
+                  {
+                    "id": "fort_dwarf_smithy_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 2,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "fort_dwarf_smithy_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 8,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
                   }
                 ]
               }
@@ -3072,7 +3609,13 @@
                 3,
                 2
               ],
-              "passable": false
+              "passable": false,
+              "light": {
+                "radius": 68,
+                "alpha": 0.12,
+                "color": "#ffd27d",
+                "flicker": false
+              }
             },
             "D": {
               "tile": [
@@ -3087,20 +3630,6 @@
                 3
               ],
               "passable": false
-            },
-            "F": {
-              "tile": [
-                2,
-                3
-              ],
-              "passable": false
-            },
-            "S": {
-              "tile": [
-                3,
-                3
-              ],
-              "passable": false
             }
           },
           "grid": [
@@ -3108,7 +3637,7 @@
             "#,,,RRRRRRRRRRRRR,,,#",
             "#,,,RRRRRRRRRRRRR,,,#",
             "#,,,WGWGWGDGWGWGW,,,#",
-            "#,,,...F.....F...,,,#",
+            "#,,,.............,,,#",
             "#,,...............,,#",
             "#,,..RRR.....RRR..,,#",
             "#,,..WGW.....WGW..,,#",
@@ -3116,7 +3645,7 @@
             "#,,..,,,.....,,,..,,#",
             "#,,..,,,.....,,,..,,#",
             "#,,...............,,#",
-            "#,,,..F.......F..,,,#",
+            "#,,,.............,,,#",
             "#,,,,...........,,,,#",
             "#,,,,,,.......,,,,,,#",
             "#,,,,,,,,EEE,,,,,,,,#",
@@ -3136,7 +3665,74 @@
               "unlockMessage": "転送ポイント「獣人の村」が解放された！"
             }
           ],
-          "objects": [],
+          "objects": [
+            {
+              "id": "village_beast_bush_1",
+              "type": "prop",
+              "x": 7,
+              "y": 4,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_beast_bush_2",
+              "type": "prop",
+              "x": 13,
+              "y": 4,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_beast_bush_3",
+              "type": "prop",
+              "x": 6,
+              "y": 12,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_beast_bush_4",
+              "type": "prop",
+              "x": 14,
+              "y": 12,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_beast_bush_5",
+              "type": "prop",
+              "x": 6,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            },
+            {
+              "id": "village_beast_bush_6",
+              "type": "prop",
+              "x": 14,
+              "y": 9,
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false
+            }
+          ],
           "npcs": [
             {
               "id": "npc_ally_beast",
@@ -3330,7 +3926,13 @@
                       3,
                       2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 68,
+                      "alpha": 0.12,
+                      "color": "#ffd27d",
+                      "flicker": false
+                    }
                   },
                   "D": {
                     "tile": [
@@ -3345,24 +3947,10 @@
                       3
                     ],
                     "passable": false
-                  },
-                  "F": {
-                    "tile": [
-                      2,
-                      3
-                    ],
-                    "passable": false
-                  },
-                  "S": {
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
-                  "###S#####S###",
+                  "#############",
                   "#___________#",
                   "#____EEE____#",
                   "#____EEE____#",
@@ -3404,6 +3992,44 @@
                         }
                       ]
                     }
+                  },
+                  {
+                    "id": "village_beast_lodge_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 3,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "village_beast_lodge_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 9,
+                    "y": 0,
+                    "offsetY": 3,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.36,
+                      "color": "#ffb84d",
+                      "flicker": true
+                    }
                   }
                 ],
                 "npcs": [
@@ -3434,7 +4060,8 @@
                       }
                     ]
                   }
-                ]
+                ],
+                "ambientDarkness": 0.24
               }
             }
           ]
@@ -3637,6 +4264,126 @@
                   "allies_count": 2
                 }
               }
+            },
+            {
+              "id": "evil_castle_hall_lantern_1",
+              "type": "prop",
+              "layer": "above",
+              "x": 7,
+              "y": 4,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 155,
+                "alpha": 0.36,
+                "color": "#ff8c42",
+                "flicker": true
+              },
+              "tileset": "town_ext"
+            },
+            {
+              "id": "evil_castle_hall_lantern_2",
+              "type": "prop",
+              "layer": "above",
+              "x": 17,
+              "y": 4,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 155,
+                "alpha": 0.36,
+                "color": "#ff8c42",
+                "flicker": true
+              },
+              "tileset": "town_ext"
+            },
+            {
+              "id": "evil_castle_hall_lantern_3",
+              "type": "prop",
+              "layer": "above",
+              "x": 6,
+              "y": 11,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 155,
+                "alpha": 0.36,
+                "color": "#ff8c42",
+                "flicker": true
+              },
+              "tileset": "town_ext"
+            },
+            {
+              "id": "evil_castle_hall_lantern_4",
+              "type": "prop",
+              "layer": "above",
+              "x": 18,
+              "y": 11,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 155,
+                "alpha": 0.36,
+                "color": "#ff8c42",
+                "flicker": true
+              },
+              "tileset": "town_ext"
+            },
+            {
+              "id": "evil_castle_hall_lantern_5",
+              "type": "prop",
+              "layer": "above",
+              "x": 6,
+              "y": 16,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 155,
+                "alpha": 0.36,
+                "color": "#ff8c42",
+                "flicker": true
+              },
+              "tileset": "town_ext"
+            },
+            {
+              "id": "evil_castle_hall_lantern_6",
+              "type": "prop",
+              "layer": "above",
+              "x": 18,
+              "y": 16,
+              "offsetY": 2,
+              "tile": [
+                3,
+                3
+              ],
+              "passable": false,
+              "light": {
+                "radius": 155,
+                "alpha": 0.36,
+                "color": "#ff8c42",
+                "flicker": true
+              },
+              "tileset": "town_ext"
             }
           ],
           "tileEvents": [
@@ -3880,10 +4627,94 @@
                       }
                     ]
                   }
+                ],
+                "ambientDarkness": 0.32,
+                "objects": [
+                  {
+                    "id": "evil_castle_throne_lantern_1",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 6,
+                    "y": 4,
+                    "offsetY": 2,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.38,
+                      "color": "#ff8c42",
+                      "flicker": true
+                    },
+                    "tileset": "town_ext"
+                  },
+                  {
+                    "id": "evil_castle_throne_lantern_2",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 14,
+                    "y": 4,
+                    "offsetY": 2,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.38,
+                      "color": "#ff8c42",
+                      "flicker": true
+                    },
+                    "tileset": "town_ext"
+                  },
+                  {
+                    "id": "evil_castle_throne_lantern_3",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 6,
+                    "y": 9,
+                    "offsetY": 2,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.38,
+                      "color": "#ff8c42",
+                      "flicker": true
+                    },
+                    "tileset": "town_ext"
+                  },
+                  {
+                    "id": "evil_castle_throne_lantern_4",
+                    "type": "prop",
+                    "layer": "above",
+                    "x": 14,
+                    "y": 9,
+                    "offsetY": 2,
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.38,
+                      "color": "#ff8c42",
+                      "flicker": true
+                    },
+                    "tileset": "town_ext"
+                  }
                 ]
               }
             }
-          ]
+          ],
+          "ambientDarkness": 0.34
         }
       }
     ]
