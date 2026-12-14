@@ -993,13 +993,6 @@
                 3
               ],
               "passable": true
-            },
-            "C": {
-              "tile": [
-                1,
-                3
-              ],
-              "passable": false
             }
           },
           "grid": [
@@ -1403,19 +1396,12 @@
                       3
                     ],
                     "passable": true
-                  },
-                  "C": {
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
                   "#############",
                   "#___________#",
-                  "#_CC_____CC_#",
+                  "#___________#",
                   "#____EEE____#",
                   "#____EEE____#",
                   "#_____E_____#",
@@ -1558,6 +1544,50 @@
                       "color": "#ffb84d",
                       "flicker": true
                     }
+                  },
+                  {
+                    "id": "town_human_guild_table_1",
+                    "type": "prop",
+                    "x": 2,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "town_human_guild_table_2",
+                    "type": "prop",
+                    "x": 3,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "town_human_guild_table_3",
+                    "type": "prop",
+                    "x": 9,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "town_human_guild_table_4",
+                    "type": "prop",
+                    "x": 10,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
                   }
                 ]
               }
@@ -1677,19 +1707,12 @@
                       3
                     ],
                     "passable": true
-                  },
-                  "C": {
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
                   "###########",
                   "#_________#",
-                  "#_CC___CC_#",
+                  "#_________#",
                   "#____E____#",
                   "#____E____#",
                   "#____E____#",
@@ -1759,6 +1782,50 @@
                       "color": "#ffb84d",
                       "flicker": true
                     }
+                  },
+                  {
+                    "id": "town_human_inn_table_1",
+                    "type": "prop",
+                    "x": 2,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "town_human_inn_table_2",
+                    "type": "prop",
+                    "x": 3,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "town_human_inn_table_3",
+                    "type": "prop",
+                    "x": 7,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "town_human_inn_table_4",
+                    "type": "prop",
+                    "x": 8,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
                   }
                 ]
               }
@@ -1878,13 +1945,6 @@
                       3
                     ],
                     "passable": true
-                  },
-                  "C": {
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
@@ -1893,7 +1953,7 @@
                   "#___EEE___#",
                   "#___EEE___#",
                   "#____E____#",
-                  "#_C__E__C_#",
+                  "#____E____#",
                   "#_________#",
                   "#___EEE___#",
                   "####EEE####"
@@ -1960,6 +2020,28 @@
                       "color": "#ffb84d",
                       "flicker": true
                     }
+                  },
+                  {
+                    "id": "town_human_armory_table_1",
+                    "type": "prop",
+                    "x": 2,
+                    "y": 5,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "town_human_armory_table_2",
+                    "type": "prop",
+                    "x": 8,
+                    "y": 5,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
                   }
                 ],
                 "ambientDarkness": 0.24
@@ -2083,13 +2165,6 @@
                 3
               ],
               "passable": true
-            },
-            "C": {
-              "tile": [
-                1,
-                3
-              ],
-              "passable": false
             }
           },
           "grid": [
@@ -2343,13 +2418,6 @@
                       3
                     ],
                     "passable": true
-                  },
-                  "C": {
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
@@ -2647,13 +2715,6 @@
                 3
               ],
               "passable": true
-            },
-            "C": {
-              "tile": [
-                1,
-                3
-              ],
-              "passable": false
             }
           },
           "grid": [
@@ -2928,13 +2989,6 @@
                       3
                     ],
                     "passable": true
-                  },
-                  "C": {
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
@@ -3137,13 +3191,6 @@
                       3
                     ],
                     "passable": true
-                  },
-                  "C": {
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
@@ -3406,19 +3453,12 @@
                       3
                     ],
                     "passable": true
-                  },
-                  "C": {
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
                   "###########",
                   "#_________#",
-                  "#_CC___CC_#",
+                  "#_________#",
                   "#____E____#",
                   "#____E____#",
                   "#____E____#",
@@ -3501,6 +3541,50 @@
                       "color": "#ffb84d",
                       "flicker": true
                     }
+                  },
+                  {
+                    "id": "fort_dwarf_smithy_table_1",
+                    "type": "prop",
+                    "x": 2,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "fort_dwarf_smithy_table_2",
+                    "type": "prop",
+                    "x": 3,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "fort_dwarf_smithy_table_3",
+                    "type": "prop",
+                    "x": 7,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  {
+                    "id": "fort_dwarf_smithy_table_4",
+                    "type": "prop",
+                    "x": 8,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
                   }
                 ]
               }
@@ -3623,13 +3707,6 @@
                 3
               ],
               "passable": true
-            },
-            "C": {
-              "tile": [
-                1,
-                3
-              ],
-              "passable": false
             }
           },
           "grid": [
@@ -3940,13 +4017,6 @@
                       3
                     ],
                     "passable": true
-                  },
-                  "C": {
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false
                   }
                 },
                 "grid": [
