@@ -1019,13 +1019,13 @@
             "#.......................#",
             "#..RRRRRRR.....RRRRRRR..#",
             "#..RRRRRRR.....RRRRRRR..#",
-            "#..WGWDWGW.....WSSSSSW..#",
-            "#....F.........S_____S..#",
-            "#..............S_____S..#",
-            "#..............SS._.SS..#",
+            "#..WGWDWGW.....WGWDWGW..#",
+            "#..F.....F.....F.....F..#",
             "#.......................#",
             "#.......................#",
-            "#..,,,,F.........F,,,,..#",
+            "#.......................#",
+            "#.......................#",
+            "#..,,,,...........,,,,..#",
             "#..,,,,...........,,,,..#",
             "#.......................#",
             "#.......F.......F.......#",
@@ -1047,30 +1047,6 @@
             }
           ],
           "objects": [
-            {
-              "id": "human_chest",
-              "type": "chest",
-              "x": 18,
-              "y": 9,
-              "tile": [
-                1,
-                1
-              ],
-              "passable": false,
-              "reward": {
-                "gold": 150,
-                "items": [
-                  {
-                    "id": "iron_mail",
-                    "qty": 1
-                  },
-                  {
-                    "id": "iron_helm",
-                    "qty": 1
-                  }
-                ]
-              }
-            },
             {
               "id": "human_supply_chest",
               "type": "chest",
@@ -1131,7 +1107,7 @@
               "y": 12,
               "dir": "down",
               "wander": true,
-              "wanderRadius": 4,
+              "wanderRadius": 3,
               "defaultState": {
                 "appearance": {
                   "body": "body_human_m",
@@ -1150,11 +1126,11 @@
             {
               "id": "npc_human_villager",
               "name": "王都の町娘",
-              "x": 13,
+              "x": 15,
               "y": 13,
               "dir": "left",
               "wander": true,
-              "wanderRadius": 4,
+              "wanderRadius": 3,
               "defaultState": {
                 "appearance": {
                   "body": "body_human_f",
@@ -1305,16 +1281,16 @@
                   }
                 },
                 "grid": [
-                  "SSSSSSSSSSSSS",
-                  "S___________S",
-                  "S_CC_____CC_S",
-                  "S____EEE____S",
-                  "S____EEE____S",
-                  "S_____E_____S",
-                  "S_____E_____S",
-                  "S_____E_____S",
-                  "S____EEE____S",
-                  "SSSSSEEESSSSS"
+                  "###S#####S###",
+                  "#___________#",
+                  "#_CC_____CC_#",
+                  "#____EEE____#",
+                  "#____EEE____#",
+                  "#_____E_____#",
+                  "#_____E_____#",
+                  "#_____E_____#",
+                  "#____EEE____#",
+                  "#####EEE#####"
                 ],
                 "npcs": [
                   {
@@ -1546,15 +1522,15 @@
                   }
                 },
                 "grid": [
-                  "SSSSSSSSSSS",
-                  "S_________S",
-                  "S_CC___CC_S",
-                  "S____E____S",
-                  "S____E____S",
-                  "S____E____S",
-                  "S_________S",
-                  "S___EEE___S",
-                  "SSSSEEESSSS"
+                  "##S#####S##",
+                  "#_________#",
+                  "#_CC___CC_#",
+                  "#____E____#",
+                  "#____E____#",
+                  "#____E____#",
+                  "#_________#",
+                  "#___EEE___#",
+                  "####EEE####"
                 ],
                 "npcs": [
                   {
@@ -1577,6 +1553,177 @@
                         "text": "旅の疲れを癒やしませんか？一泊 20 G です。"
                       }
                     ]
+                  }
+                ]
+              }
+            },
+            {
+              "entryOnParent": {
+                "x": 18,
+                "y": 8,
+                "tile": [
+                  0,
+                  3
+                ],
+                "label": "宝物庫"
+              },
+              "returnToParent": {
+                "x": 18,
+                "y": 8,
+                "dir": "down"
+              },
+              "map": {
+                "id": "town_human_armory",
+                "name": "王都の宝物庫・内部",
+                "bgm": "bgm_town",
+                "tileset": "town_ext",
+                "spawnFromParent": {
+                  "x": 5,
+                  "y": 7,
+                  "dir": "up"
+                },
+                "exitTiles": [
+                  {
+                    "x": 4,
+                    "y": 8
+                  },
+                  {
+                    "x": 5,
+                    "y": 8
+                  },
+                  {
+                    "x": 6,
+                    "y": 8
+                  }
+                ],
+                "tileLegend": {
+                  ".": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "#": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "passable": false
+                  },
+                  "_": {
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  ",": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "E": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true
+                  },
+                  "R": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "W": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "G": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "D": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": true
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "S": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false
+                  }
+                },
+                "grid": [
+                  "##S#####S##",
+                  "#_________#",
+                  "#___EEE___#",
+                  "#___EEE___#",
+                  "#____E____#",
+                  "#_C__E__C_#",
+                  "#_________#",
+                  "#___EEE___#",
+                  "####EEE####"
+                ],
+                "objects": [
+                  {
+                    "id": "human_chest",
+                    "type": "chest",
+                    "x": 5,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      1
+                    ],
+                    "passable": false,
+                    "reward": {
+                      "gold": 150,
+                      "items": [
+                        {
+                          "id": "iron_mail",
+                          "qty": 1
+                        },
+                        {
+                          "id": "iron_helm",
+                          "qty": 1
+                        }
+                      ]
+                    }
                   }
                 ]
               }
@@ -1719,15 +1866,15 @@
           "grid": [
             "#####################",
             "#,,,,BBBBBBBBBBB,,,,#",
-            "#,,,,S_________S,,,,#",
-            "#,,,,S_________S,,,,#",
-            "#,,,,SSSS...SSSS,,,,#",
-            "#,,,..F.......F..,,,#",
+            "#,,,,BBBBBBBBBBB,,,,#",
+            "#,,,,WGWGGDGGWGW,,,,#",
+            "#,,,,...F...F...,,,,#",
+            "#,,,.............,,,#",
             "#,,..RRR.....RRR..,,#",
             "#,,..WGW.....WGW..,,#",
             "#,,...............,,#",
-            "#,,..___.....___..,,#",
-            "#,,..___.....___..,,#",
+            "#,,..,,,.....,,,..,,#",
+            "#,,..,,,.....,,,..,,#",
             "#,,...............,,#",
             "#,,,..F.......F..,,,#",
             "#,,,,...........,,,,#",
@@ -1749,46 +1896,13 @@
               "unlockMessage": "転送ポイント「エルフの里」が解放された！"
             }
           ],
-          "objects": [
-            {
-              "id": "elf_chest",
-              "type": "chest",
-              "x": 14,
-              "y": 2,
-              "tile": [
-                1,
-                1
-              ],
-              "passable": false,
-              "reward": {
-                "gold": 100,
-                "items": [
-                  {
-                    "id": "elf_tunic",
-                    "qty": 1
-                  },
-                  {
-                    "id": "elf_hat",
-                    "qty": 1
-                  },
-                  {
-                    "id": "elf_bow",
-                    "qty": 1
-                  },
-                  {
-                    "id": "book_wind",
-                    "qty": 1
-                  }
-                ]
-              }
-            }
-          ],
+          "objects": [],
           "npcs": [
             {
               "id": "npc_elf_scout",
               "name": "エルフの哨兵エルド",
               "x": 7,
-              "y": 3,
+              "y": 5,
               "dir": "down",
               "defaultState": {
                 "appearance": {
@@ -1815,95 +1929,278 @@
               ],
               "wander": true,
               "wanderRadius": 2
-            },
+            }
+          ],
+          "children": [
             {
-              "id": "npc_ally_elf",
-              "name": "エルフのリリア",
-              "x": 10,
-              "y": 3,
-              "dir": "down",
-              "defaultState": {
-                "appearance": {
-                  "body": "body_elf_f",
-                  "armor": "armor_elf",
-                  "head": "head_elf",
-                  "weapon": "weapon_bow"
-                },
-                "portrait": "portrait_elf_f"
+              "entryOnParent": {
+                "x": 10,
+                "y": 3,
+                "tile": [
+                  0,
+                  3
+                ],
+                "label": "翠風の聖堂"
               },
-              "states": [
-                {
-                  "when": {
-                    "flags": {
-                      "joined_elf": true
-                    }
-                  },
-                  "visible": false,
-                  "events": []
+              "returnToParent": {
+                "x": 10,
+                "y": 3,
+                "dir": "down"
+              },
+              "map": {
+                "id": "village_elf_hall",
+                "name": "エルフの里・翠風の聖堂",
+                "bgm": "bgm_town",
+                "tileset": "town_ext",
+                "spawnFromParent": {
+                  "x": 6,
+                  "y": 7,
+                  "dir": "up"
                 },
-                {
-                  "when": {},
-                  "events": [
-                    {
-                      "type": "dialog",
-                      "portrait": "portrait_elf_f",
-                      "portraitSide": "right",
-                      "text": "悪魔城のミノタウロスを倒しに行くのですね！私の風魔法『エアロストーム』と回復魔法でお力になります！"
-                    },
-                    {
-                      "type": "dialog",
-                      "speaker": "人間の勇者",
-                      "portrait": "hero_bust",
-                      "portraitSide": "left",
-                      "keepOpposite": true,
-                      "text": "ありがとう、リリア！力を合わせて大陸を守ろう！"
-                    },
-                    {
-                      "type": "choice",
-                      "portrait": "portrait_elf_f",
-                      "portraitSide": "right",
-                      "options": [
+                "exitTiles": [
+                  {
+                    "x": 5,
+                    "y": 8
+                  },
+                  {
+                    "x": 6,
+                    "y": 8
+                  },
+                  {
+                    "x": 7,
+                    "y": 8
+                  }
+                ],
+                "tileLegend": {
+                  ".": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "#": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "passable": false
+                  },
+                  "_": {
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  ",": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "E": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true
+                  },
+                  "R": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "W": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "G": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "D": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": true
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "S": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false
+                  }
+                },
+                "grid": [
+                  "###S#####S###",
+                  "#___________#",
+                  "#____EEE____#",
+                  "#____EEE____#",
+                  "#_____E_____#",
+                  "#_____E_____#",
+                  "#___________#",
+                  "#____EEE____#",
+                  "#####EEE#####"
+                ],
+                "objects": [
+                  {
+                    "id": "elf_chest",
+                    "type": "chest",
+                    "x": 10,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      1
+                    ],
+                    "passable": false,
+                    "reward": {
+                      "gold": 100,
+                      "items": [
                         {
-                          "label": "リリアを仲間に迎える",
-                          "events": [
-                            {
-                              "type": "recruit",
-                              "actorId": "ally_elf"
-                            },
-                            {
-                              "type": "setFlag",
-                              "flag": "joined_elf",
-                              "value": true
-                            },
-                            {
-                              "type": "incVar",
-                              "var": "allies_count",
-                              "amount": 1
-                            },
-                            {
-                              "type": "playSe",
-                              "se": "se_skill"
-                            },
-                            {
-                              "type": "dialog",
-                              "portrait": "portrait_elf_f",
-                              "portraitSide": "right",
-                              "keepOpposite": true,
-                              "text": "エルフのリリアが仲間になった！奥の宝箱のエルフ装備も自由に試着してね！"
-                            }
-                          ]
+                          "id": "elf_tunic",
+                          "qty": 1
                         },
                         {
-                          "label": "あとでまた来る",
-                          "events": []
+                          "id": "elf_hat",
+                          "qty": 1
+                        },
+                        {
+                          "id": "elf_bow",
+                          "qty": 1
+                        },
+                        {
+                          "id": "book_wind",
+                          "qty": 1
                         }
                       ]
                     }
-                  ]
-                }
-              ],
-              "wander": true,
-              "wanderRadius": 2
+                  }
+                ],
+                "npcs": [
+                  {
+                    "id": "npc_ally_elf",
+                    "name": "エルフのリリア",
+                    "x": 6,
+                    "y": 3,
+                    "dir": "down",
+                    "defaultState": {
+                      "appearance": {
+                        "body": "body_elf_f",
+                        "armor": "armor_elf",
+                        "head": "head_elf",
+                        "weapon": "weapon_bow"
+                      },
+                      "portrait": "portrait_elf_f"
+                    },
+                    "states": [
+                      {
+                        "when": {
+                          "flags": {
+                            "joined_elf": true
+                          }
+                        },
+                        "visible": false,
+                        "events": []
+                      },
+                      {
+                        "when": {},
+                        "events": [
+                          {
+                            "type": "dialog",
+                            "portrait": "portrait_elf_f",
+                            "portraitSide": "right",
+                            "text": "悪魔城のミノタウロスを倒しに行くのですね！私の風魔法『エアロストーム』と回復魔法でお力になります！"
+                          },
+                          {
+                            "type": "dialog",
+                            "speaker": "人間の勇者",
+                            "portrait": "hero_bust",
+                            "portraitSide": "left",
+                            "keepOpposite": true,
+                            "text": "ありがとう、リリア！力を合わせて大陸を守ろう！"
+                          },
+                          {
+                            "type": "choice",
+                            "portrait": "portrait_elf_f",
+                            "portraitSide": "right",
+                            "options": [
+                              {
+                                "label": "リリアを仲間に迎える",
+                                "events": [
+                                  {
+                                    "type": "recruit",
+                                    "actorId": "ally_elf"
+                                  },
+                                  {
+                                    "type": "setFlag",
+                                    "flag": "joined_elf",
+                                    "value": true
+                                  },
+                                  {
+                                    "type": "incVar",
+                                    "var": "allies_count",
+                                    "amount": 1
+                                  },
+                                  {
+                                    "type": "playSe",
+                                    "se": "se_skill"
+                                  },
+                                  {
+                                    "type": "dialog",
+                                    "portrait": "portrait_elf_f",
+                                    "portraitSide": "right",
+                                    "keepOpposite": true,
+                                    "text": "エルフのリリアが仲間になった！奥の宝箱のエルフ装備も自由に試着してね！"
+                                  }
+                                ]
+                              },
+                              {
+                                "label": "あとでまた来る",
+                                "events": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "wander": true,
+                    "wanderRadius": 2
+                  }
+                ]
+              }
             }
           ]
         }
@@ -2043,17 +2340,17 @@
           "grid": [
             "#####################",
             "#RRRRR..BBBBB..RRRRR#",
-            "#WGWGW..S___S..WGWGW#",
-            "#S___S..S___S..S___S#",
-            "#SS.SS..SS.SS..S___S#",
-            "#..F.............C_S#",
-            "#...............___S#",
-            "#...#...........SS.S#",
+            "#RRRRR..BBBBB..RRRRR#",
+            "#WWDWW..WGDGW..WWDWW#",
+            "#.....F.......F.....#",
             "#...................#",
-            "#..SSSSS.....SSSSS..#",
-            "#..S___S.....S___S..#",
-            "#..SS.SS.....SS.SS..#",
-            "#..F.............F..#",
+            "#...................#",
+            "#...#...........#...#",
+            "#...................#",
+            "#...F...........F...#",
+            "#...................#",
+            "#...................#",
+            "#...#...........#...#",
             "#...................#",
             "#...................#",
             "#........EEE........#",
@@ -2073,163 +2370,603 @@
               "unlockMessage": "転送ポイント「ドワーフの砦」が解放された！"
             }
           ],
-          "objects": [
+          "objects": [],
+          "npcs": [],
+          "children": [
             {
-              "id": "dwarf_chest",
-              "type": "chest",
-              "x": 4,
-              "y": 10,
-              "tile": [
-                1,
-                1
-              ],
-              "passable": false,
-              "reward": {
-                "gold": 150,
-                "items": [
+              "entryOnParent": {
+                "x": 3,
+                "y": 3,
+                "tile": [
+                  0,
+                  3
+                ],
+                "label": "宝物庫"
+              },
+              "returnToParent": {
+                "x": 3,
+                "y": 3,
+                "dir": "down"
+              },
+              "map": {
+                "id": "fort_dwarf_vault",
+                "name": "ドワーフの宝物庫",
+                "bgm": "bgm_town",
+                "tileset": "town_ext",
+                "spawnFromParent": {
+                  "x": 4,
+                  "y": 6,
+                  "dir": "up"
+                },
+                "exitTiles": [
                   {
-                    "id": "dwarf_armor",
-                    "qty": 1
+                    "x": 3,
+                    "y": 7
                   },
                   {
-                    "id": "dwarf_axe",
-                    "qty": 1
+                    "x": 4,
+                    "y": 7
                   },
                   {
-                    "id": "dwarf_shield",
-                    "qty": 1
-                  },
-                  {
-                    "id": "book_earth",
-                    "qty": 1
+                    "x": 5,
+                    "y": 7
                   }
-                ]
-              }
-            }
-          ],
-          "npcs": [
-            {
-              "id": "npc_dwarf_smith",
-              "name": "鍛冶屋バルダ",
-              "x": 16,
-              "y": 6,
-              "dir": "left",
-              "defaultState": {
-                "appearance": {
-                  "body": "body_dwarf_f",
-                  "armor": "armor_dwarf",
-                  "weapon": "weapon_ax"
-                },
-                "portrait": "portrait_dwarf_f"
-              },
-              "events": [
-                {
-                  "type": "shop",
-                  "text": "いらっしゃい！種族の武具から魔導書・指南書まで揃えてるよ！",
-                  "items": [
-                    "dwarf_axe",
-                    "dwarf_armor",
-                    "dwarf_shield",
-                    "elf_bow",
-                    "beast_spear",
-                    "hi_potion",
-                    "panacea",
-                    "book_water",
-                    "book_fire",
-                    "book_heal",
-                    "book_slash"
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "npc_ally_dwarf",
-              "name": "ドワーフのガルド",
-              "x": 10,
-              "y": 3,
-              "dir": "down",
-              "defaultState": {
-                "appearance": {
-                  "body": "body_dwarf_m",
-                  "armor": "armor_dwarf",
-                  "weapon": "weapon_ax",
-                  "shield": "shield_dwarf"
-                },
-                "portrait": "portrait_dwarf_m"
-              },
-              "states": [
-                {
-                  "when": {
-                    "flags": {
-                      "joined_dwarf": true
-                    }
+                ],
+                "tileLegend": {
+                  ".": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "passable": true
                   },
-                  "visible": false,
-                  "events": []
+                  "#": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "passable": false
+                  },
+                  "_": {
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  ",": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "E": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true
+                  },
+                  "R": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "W": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "G": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "D": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": true
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "S": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false
+                  }
                 },
-                {
-                  "when": {},
-                  "events": [
-                    {
-                      "type": "dialog",
-                      "portrait": "portrait_dwarf_m",
-                      "portraitSide": "right",
-                      "text": "ガハハ！悪魔城の牛頭魔将だと？そいつは俺の戦斧と土魔法『クエイク』の試し斬りにぴったりだ！"
-                    },
-                    {
-                      "type": "dialog",
-                      "speaker": "人間の勇者",
-                      "portrait": "hero_bust",
-                      "portraitSide": "left",
-                      "keepOpposite": true,
-                      "text": "頼もしいな、ガルド！前衛を任せてもいいか？"
-                    },
-                    {
-                      "type": "choice",
-                      "portrait": "portrait_dwarf_m",
-                      "portraitSide": "right",
-                      "options": [
+                "grid": [
+                  "##S###S##",
+                  "#_______#",
+                  "#__EEE__#",
+                  "#__EEE__#",
+                  "#___E___#",
+                  "#_______#",
+                  "#__EEE__#",
+                  "###EEE###"
+                ],
+                "objects": [
+                  {
+                    "id": "dwarf_chest",
+                    "type": "chest",
+                    "x": 4,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      1
+                    ],
+                    "passable": false,
+                    "reward": {
+                      "gold": 150,
+                      "items": [
                         {
-                          "label": "ガルドを仲間に迎える",
-                          "events": [
-                            {
-                              "type": "recruit",
-                              "actorId": "ally_dwarf"
-                            },
-                            {
-                              "type": "setFlag",
-                              "flag": "joined_dwarf",
-                              "value": true
-                            },
-                            {
-                              "type": "incVar",
-                              "var": "allies_count",
-                              "amount": 1
-                            },
-                            {
-                              "type": "playSe",
-                              "se": "se_skill"
-                            },
-                            {
-                              "type": "dialog",
-                              "portrait": "portrait_dwarf_m",
-                              "portraitSide": "right",
-                              "keepOpposite": true,
-                              "text": "ドワーフのガルドが仲間になった！西の宝箱に予備のドワーフ装備もあるぜ！"
-                            }
-                          ]
+                          "id": "dwarf_armor",
+                          "qty": 1
                         },
                         {
-                          "label": "今は様子を見る",
-                          "events": []
+                          "id": "dwarf_axe",
+                          "qty": 1
+                        },
+                        {
+                          "id": "dwarf_shield",
+                          "qty": 1
+                        },
+                        {
+                          "id": "book_earth",
+                          "qty": 1
                         }
                       ]
                     }
-                  ]
-                }
-              ],
-              "wander": true,
-              "wanderRadius": 2
+                  }
+                ]
+              }
+            },
+            {
+              "entryOnParent": {
+                "x": 10,
+                "y": 3,
+                "tile": [
+                  0,
+                  3
+                ],
+                "label": "大広間"
+              },
+              "returnToParent": {
+                "x": 10,
+                "y": 3,
+                "dir": "down"
+              },
+              "map": {
+                "id": "fort_dwarf_hall",
+                "name": "ドワーフの砦・大広間",
+                "bgm": "bgm_town",
+                "tileset": "town_ext",
+                "spawnFromParent": {
+                  "x": 5,
+                  "y": 7,
+                  "dir": "up"
+                },
+                "exitTiles": [
+                  {
+                    "x": 4,
+                    "y": 8
+                  },
+                  {
+                    "x": 5,
+                    "y": 8
+                  },
+                  {
+                    "x": 6,
+                    "y": 8
+                  }
+                ],
+                "tileLegend": {
+                  ".": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "#": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "passable": false
+                  },
+                  "_": {
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  ",": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "E": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true
+                  },
+                  "R": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "W": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "G": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "D": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": true
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "S": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false
+                  }
+                },
+                "grid": [
+                  "##S#####S##",
+                  "#_________#",
+                  "#___EEE___#",
+                  "#___EEE___#",
+                  "#____E____#",
+                  "#____E____#",
+                  "#_________#",
+                  "#___EEE___#",
+                  "####EEE####"
+                ],
+                "npcs": [
+                  {
+                    "id": "npc_ally_dwarf",
+                    "name": "ドワーフのガルド",
+                    "x": 5,
+                    "y": 3,
+                    "dir": "down",
+                    "defaultState": {
+                      "appearance": {
+                        "body": "body_dwarf_m",
+                        "armor": "armor_dwarf",
+                        "weapon": "weapon_ax",
+                        "shield": "shield_dwarf"
+                      },
+                      "portrait": "portrait_dwarf_m"
+                    },
+                    "states": [
+                      {
+                        "when": {
+                          "flags": {
+                            "joined_dwarf": true
+                          }
+                        },
+                        "visible": false,
+                        "events": []
+                      },
+                      {
+                        "when": {},
+                        "events": [
+                          {
+                            "type": "dialog",
+                            "portrait": "portrait_dwarf_m",
+                            "portraitSide": "right",
+                            "text": "ガハハ！悪魔城の牛頭魔将だと？そいつは俺の戦斧と土魔法『クエイク』の試し斬りにぴったりだ！"
+                          },
+                          {
+                            "type": "dialog",
+                            "speaker": "人間の勇者",
+                            "portrait": "hero_bust",
+                            "portraitSide": "left",
+                            "keepOpposite": true,
+                            "text": "頼もしいな、ガルド！前衛を任せてもいいか？"
+                          },
+                          {
+                            "type": "choice",
+                            "portrait": "portrait_dwarf_m",
+                            "portraitSide": "right",
+                            "options": [
+                              {
+                                "label": "ガルドを仲間に迎える",
+                                "events": [
+                                  {
+                                    "type": "recruit",
+                                    "actorId": "ally_dwarf"
+                                  },
+                                  {
+                                    "type": "setFlag",
+                                    "flag": "joined_dwarf",
+                                    "value": true
+                                  },
+                                  {
+                                    "type": "incVar",
+                                    "var": "allies_count",
+                                    "amount": 1
+                                  },
+                                  {
+                                    "type": "playSe",
+                                    "se": "se_skill"
+                                  },
+                                  {
+                                    "type": "dialog",
+                                    "portrait": "portrait_dwarf_m",
+                                    "portraitSide": "right",
+                                    "keepOpposite": true,
+                                    "text": "ドワーフのガルドが仲間になった！西の宝箱に予備のドワーフ装備もあるぜ！"
+                                  }
+                                ]
+                              },
+                              {
+                                "label": "今は様子を見る",
+                                "events": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "wander": true,
+                    "wanderRadius": 2
+                  }
+                ]
+              }
+            },
+            {
+              "entryOnParent": {
+                "x": 17,
+                "y": 3,
+                "tile": [
+                  0,
+                  3
+                ],
+                "label": "鍛冶工房"
+              },
+              "returnToParent": {
+                "x": 17,
+                "y": 3,
+                "dir": "down"
+              },
+              "map": {
+                "id": "fort_dwarf_smithy",
+                "name": "バルダの鍛冶工房",
+                "bgm": "bgm_town",
+                "tileset": "town_ext",
+                "spawnFromParent": {
+                  "x": 5,
+                  "y": 7,
+                  "dir": "up"
+                },
+                "exitTiles": [
+                  {
+                    "x": 4,
+                    "y": 8
+                  },
+                  {
+                    "x": 5,
+                    "y": 8
+                  },
+                  {
+                    "x": 6,
+                    "y": 8
+                  }
+                ],
+                "tileLegend": {
+                  ".": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "#": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "passable": false
+                  },
+                  "_": {
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  ",": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "E": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true
+                  },
+                  "R": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "W": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "G": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "D": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": true
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "S": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false
+                  }
+                },
+                "grid": [
+                  "##S#####S##",
+                  "#_________#",
+                  "#_CC___CC_#",
+                  "#____E____#",
+                  "#____E____#",
+                  "#____E____#",
+                  "#_________#",
+                  "#___EEE___#",
+                  "####EEE####"
+                ],
+                "npcs": [
+                  {
+                    "id": "npc_dwarf_smith",
+                    "name": "鍛冶屋バルダ",
+                    "x": 5,
+                    "y": 3,
+                    "dir": "down",
+                    "defaultState": {
+                      "appearance": {
+                        "body": "body_dwarf_f",
+                        "armor": "armor_dwarf",
+                        "weapon": "weapon_ax"
+                      },
+                      "portrait": "portrait_dwarf_f"
+                    },
+                    "events": [
+                      {
+                        "type": "shop",
+                        "text": "いらっしゃい！種族の武具から魔導書・指南書まで揃えてるよ！",
+                        "items": [
+                          "dwarf_axe",
+                          "dwarf_armor",
+                          "dwarf_shield",
+                          "elf_bow",
+                          "beast_spear",
+                          "hi_potion",
+                          "panacea",
+                          "book_water",
+                          "book_fire",
+                          "book_heal",
+                          "book_slash"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
             }
           ]
         }
@@ -2369,15 +3106,15 @@
           "grid": [
             "#####################",
             "#,,,RRRRRRRRRRRRR,,,#",
-            "#,,,S___________S,,,#",
-            "#,,,S___________S,,,#",
-            "#,,,SSSSS...SSSSS,,,#",
-            "#,,..F.........F..,,#",
+            "#,,,RRRRRRRRRRRRR,,,#",
+            "#,,,WGWGWGDGWGWGW,,,#",
+            "#,,,...F.....F...,,,#",
+            "#,,...............,,#",
             "#,,..RRR.....RRR..,,#",
             "#,,..WGW.....WGW..,,#",
             "#,,...............,,#",
-            "#,,..SSSS...SSSS..,,#",
-            "#,,..S__.....__S..,,#",
+            "#,,..,,,.....,,,..,,#",
+            "#,,..,,,.....,,,..,,#",
             "#,,...............,,#",
             "#,,,..F.......F..,,,#",
             "#,,,,...........,,,,#",
@@ -2399,68 +3136,8 @@
               "unlockMessage": "転送ポイント「獣人の村」が解放された！"
             }
           ],
-          "objects": [
-            {
-              "id": "beast_chest",
-              "type": "chest",
-              "x": 5,
-              "y": 2,
-              "tile": [
-                1,
-                1
-              ],
-              "passable": false,
-              "reward": {
-                "gold": 120,
-                "items": [
-                  {
-                    "id": "beast_armor",
-                    "qty": 1
-                  },
-                  {
-                    "id": "beast_head",
-                    "qty": 1
-                  },
-                  {
-                    "id": "beast_spear",
-                    "qty": 1
-                  },
-                  {
-                    "id": "book_thunder",
-                    "qty": 1
-                  }
-                ]
-              }
-            }
-          ],
+          "objects": [],
           "npcs": [
-            {
-              "id": "npc_beast_chief",
-              "name": "獣人の長ガルム",
-              "x": 13,
-              "y": 2,
-              "dir": "down",
-              "defaultState": {
-                "appearance": {
-                  "body": "body_beast_m",
-                  "armor": "armor_beast",
-                  "head": "head_beast",
-                  "weapon": "weapon_spear"
-                },
-                "portrait": "portrait_beast_m"
-              },
-              "events": [
-                {
-                  "type": "dialog",
-                  "portrait": "portrait_beast_m",
-                  "portraitSide": "left",
-                  "text": "よくぞ来た！悪魔城へ挑むなら、まずは体力を整えていけ。わが部族の秘薬で癒やしてやろう！"
-                },
-                {
-                  "type": "healAll"
-                }
-              ]
-            },
             {
               "id": "npc_ally_beast",
               "name": "獣人のルナ",
@@ -2549,6 +3226,216 @@
               ],
               "wander": true,
               "wanderRadius": 4
+            }
+          ],
+          "children": [
+            {
+              "entryOnParent": {
+                "x": 10,
+                "y": 3,
+                "tile": [
+                  0,
+                  3
+                ],
+                "label": "長老の館"
+              },
+              "returnToParent": {
+                "x": 10,
+                "y": 3,
+                "dir": "down"
+              },
+              "map": {
+                "id": "village_beast_lodge",
+                "name": "獣人の村・長老の館",
+                "bgm": "bgm_town",
+                "tileset": "town_ext",
+                "spawnFromParent": {
+                  "x": 6,
+                  "y": 7,
+                  "dir": "up"
+                },
+                "exitTiles": [
+                  {
+                    "x": 5,
+                    "y": 8
+                  },
+                  {
+                    "x": 6,
+                    "y": 8
+                  },
+                  {
+                    "x": 7,
+                    "y": 8
+                  }
+                ],
+                "tileLegend": {
+                  ".": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "#": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "passable": false
+                  },
+                  "_": {
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  ",": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": true
+                  },
+                  "E": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true
+                  },
+                  "R": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "W": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "G": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": false
+                  },
+                  "D": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": true
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false
+                  },
+                  "S": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "passable": false
+                  }
+                },
+                "grid": [
+                  "###S#####S###",
+                  "#___________#",
+                  "#____EEE____#",
+                  "#____EEE____#",
+                  "#_____E_____#",
+                  "#_____E_____#",
+                  "#___________#",
+                  "#____EEE____#",
+                  "#####EEE#####"
+                ],
+                "objects": [
+                  {
+                    "id": "beast_chest",
+                    "type": "chest",
+                    "x": 2,
+                    "y": 2,
+                    "tile": [
+                      1,
+                      1
+                    ],
+                    "passable": false,
+                    "reward": {
+                      "gold": 120,
+                      "items": [
+                        {
+                          "id": "beast_armor",
+                          "qty": 1
+                        },
+                        {
+                          "id": "beast_head",
+                          "qty": 1
+                        },
+                        {
+                          "id": "beast_spear",
+                          "qty": 1
+                        },
+                        {
+                          "id": "book_thunder",
+                          "qty": 1
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "npcs": [
+                  {
+                    "id": "npc_beast_chief",
+                    "name": "獣人の長ガルム",
+                    "x": 6,
+                    "y": 2,
+                    "dir": "down",
+                    "defaultState": {
+                      "appearance": {
+                        "body": "body_beast_m",
+                        "armor": "armor_beast",
+                        "head": "head_beast",
+                        "weapon": "weapon_spear"
+                      },
+                      "portrait": "portrait_beast_m"
+                    },
+                    "events": [
+                      {
+                        "type": "dialog",
+                        "portrait": "portrait_beast_m",
+                        "portraitSide": "left",
+                        "text": "よくぞ来た！悪魔城へ挑むなら、まずは体力を整えていけ。わが部族の秘薬で癒やしてやろう！"
+                      },
+                      {
+                        "type": "healAll"
+                      }
+                    ]
+                  }
+                ]
+              }
             }
           ]
         }
@@ -3120,7 +4007,18 @@
       "冒険者ギルド": "Adventurers' Guild",
       "王都・冒険者ギルド内部": "Astoria: Adventurers' Guild",
       "宿屋": "Inn",
-      "王都の宿屋・内部": "Astoria: Inn"
+      "王都の宿屋・内部": "Astoria: Inn",
+      "宝物庫": "Treasury",
+      "王都の宝物庫・内部": "Astoria: Treasury",
+      "翠風の聖堂": "Emerald Sanctuary",
+      "エルフの里・翠風の聖堂": "Elf Village: Emerald Sanctuary",
+      "大広間": "Great Hall",
+      "ドワーフの砦・大広間": "Dwarf Fort: Great Hall",
+      "鍛冶工房": "Blacksmith",
+      "バルダの鍛冶工房": "Balda's Smithy",
+      "ドワーフの宝物庫": "Dwarf Fort: Treasury",
+      "長老の館": "Chief's Lodge",
+      "獣人の村・長老の館": "Beast Village: Chief's Lodge"
     }
   }
 }
