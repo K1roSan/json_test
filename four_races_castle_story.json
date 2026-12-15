@@ -73,6 +73,12 @@
         "tileSize": 48,
         "cols": 8,
         "rows": 6
+      },
+      "mine_decals": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/tile_mine_decals.png",
+        "tileSize": 48,
+        "cols": 4,
+        "rows": 4
       }
     },
     "paperdoll": {
@@ -3513,76 +3519,6 @@
               "passable": true,
               "biome": "cave"
             },
-            "S": {
-              "tile": [
-                2,
-                4
-              ],
-              "passable": true,
-              "biome": "cave"
-            },
-            "O": {
-              "tile": [
-                5,
-                3
-              ],
-              "connectGroup": "cliff",
-              "passable": false,
-              "biome": "wall",
-              "castShadow": true,
-              "light": {
-                "radius": 92,
-                "alpha": 0.16,
-                "color": "#fbbf24",
-                "flicker": false
-              }
-            },
-            "C": {
-              "tile": [
-                6,
-                3
-              ],
-              "connectGroup": "cliff",
-              "passable": false,
-              "biome": "wall",
-              "castShadow": true,
-              "light": {
-                "radius": 130,
-                "alpha": 0.28,
-                "color": "#55ddff",
-                "flicker": false
-              }
-            },
-            "D": {
-              "tile": [
-                7,
-                3
-              ],
-              "connectGroup": "cliff",
-              "passable": true,
-              "biome": "cave",
-              "light": {
-                "radius": 98,
-                "alpha": 0.22,
-                "color": "#ffaa52",
-                "flicker": true
-              }
-            },
-            "M": {
-              "tile": [
-                4,
-                4
-              ],
-              "connectGroup": "cliff",
-              "passable": true,
-              "biome": "cave",
-              "light": {
-                "radius": 130,
-                "alpha": 0.28,
-                "color": "#ffaa52",
-                "flicker": true
-              }
-            },
             "~": {
               "tile": [
                 2,
@@ -3635,19 +3571,19 @@
             "###########################################",
             "###########################################",
             "################WWWWWWWWWWW################",
-            "##############WWWDWCWOWWMWCWW##############",
-            "############WWWO..,,..,..,.WWWW############",
+            "##############WWWWWWWWWWWWWWW##############",
+            "############WWWW..,,..,..,.WWWW############",
             "############WW.,..,,..,..,,,.WWWWWW########",
             "############..............,,..,WWWWWWWW####",
-            "############,.,....,,.,.,,,......,,DWOWW###",
+            "############,.,....,,.,.,,,......,,WWWWW###",
             "#####WWWWWWW,......,...,.....,,,,.,...,W###",
-            "####WOCDWWWWW#........,.,,,........,...,###",
-            "####W.....,..W####S#####S#######...,.,..###",
-            "####,.,.,...,WW###S#WWW#S#######....,.,.###",
-            "####,...,....,.W##SWOCOWS##WWW#######S#####",
-            "####...,.###..,WWWSW.,,WSW#FFF#######S#####",
-            "####.....WWW.,,,WW,,....WW#FFFW#WWWWWSWW###",
-            "####.,...ODWW,.,..,.,....,W~~~WWOWDCWSWW###",
+            "####WWWWWWWWW#........,.,,,........,...,###",
+            "####W.....,..W####W#####W#######...,.,..###",
+            "####,.,.,...,WW###W#WWW#W#######....,.,.###",
+            "####,...,....,.W##WWWWWWW##WWW#######W#####",
+            "####...,.###..,WWW.W.,,W.W#FFF#######W#####",
+            "####.....WWW.,,,WW,,....WW#FFFW#WWWWWWWW###",
+            "####.,...WWWW,.,..,.,....,W~~~WWWWWWW.WW###",
             "####.....,.....,..,..,....W~~~~W.,.,..,.###",
             "####....,.,,...,.,.,,......~~~~.,,..,,,.###",
             "####.....,.,,.,.,,,..,.,...~~~~..,.,...,###",
@@ -4248,10 +4184,10 @@
                 "x": 17,
                 "y": 4,
                 "tile": [
-                  7,
-                  3
+                  2,
+                  0
                 ],
-                "tileset": "mine_autotile",
+                "tileset": "mine_decals",
                 "label": "ドワーフの大広間"
               },
               "returnToParent": {
@@ -4581,10 +4517,10 @@
                 "x": 24,
                 "y": 4,
                 "tile": [
-                  4,
-                  4
+                  3,
+                  0
                 ],
-                "tileset": "mine_autotile",
+                "tileset": "mine_decals",
                 "label": "坑山入口（ドワーフの鉱山へ）"
               },
               "returnToParent": {
@@ -4665,76 +4601,6 @@
                     "passable": true,
                     "biome": "cave"
                   },
-                  "S": {
-                    "tile": [
-                      2,
-                      4
-                    ],
-                    "passable": true,
-                    "biome": "cave"
-                  },
-                  "O": {
-                    "tile": [
-                      5,
-                      3
-                    ],
-                    "connectGroup": "cliff",
-                    "passable": false,
-                    "biome": "wall",
-                    "castShadow": true,
-                    "light": {
-                      "radius": 92,
-                      "alpha": 0.16,
-                      "color": "#fbbf24",
-                      "flicker": false
-                    }
-                  },
-                  "C": {
-                    "tile": [
-                      6,
-                      3
-                    ],
-                    "connectGroup": "cliff",
-                    "passable": false,
-                    "biome": "wall",
-                    "castShadow": true,
-                    "light": {
-                      "radius": 130,
-                      "alpha": 0.28,
-                      "color": "#55ddff",
-                      "flicker": false
-                    }
-                  },
-                  "D": {
-                    "tile": [
-                      7,
-                      3
-                    ],
-                    "connectGroup": "cliff",
-                    "passable": true,
-                    "biome": "cave",
-                    "light": {
-                      "radius": 98,
-                      "alpha": 0.22,
-                      "color": "#ffaa52",
-                      "flicker": true
-                    }
-                  },
-                  "M": {
-                    "tile": [
-                      4,
-                      4
-                    ],
-                    "connectGroup": "cliff",
-                    "passable": true,
-                    "biome": "cave",
-                    "light": {
-                      "radius": 130,
-                      "alpha": 0.28,
-                      "color": "#ffaa52",
-                      "flicker": true
-                    }
-                  },
                   "~": {
                     "tile": [
                       2,
@@ -4786,25 +4652,25 @@
                   "#############################################",
                   "#############################################",
                   "###################WWWWWWW###################",
-                  "##################WWCWCWCWW##################",
-                  "#################WC.,....,CW#################",
+                  "##################WWWWWWWWW##################",
+                  "#################WW.,....,WW#################",
                   "#################W.,..,,..,W#################",
                   "#################,,..,.,..,.#################",
                   "#################,..,..,,..,######WWWWWWW####",
-                  "######WWWWWWWWWW#,.........,#####WWOCWOCWW###",
-                  "#####WWOWWWOWOWW#..,.,.,.,.,##WWWW.,,..,.W###",
+                  "######WWWWWWWWWW#,.........,#####WWWWWWWWW###",
+                  "#####WWWWWWWWWWW#..,.,.,.,.,##WWWW.,,..,.W###",
                   "#####W...,,..,.,#.....,,....##FFF,...,,,,,###",
                   "#####.,,.....,..##.,,......###FFF.,.......###",
                   "#####.,..,,.,...###,...,,,#WWW~~~..,..,,..###",
-                  "####W.,,.,,.,..W###S#####S#WWW~~~..,..,,..###",
-                  "####W,,,,.##,...###S#####S#,,.~~~,.,.,.,..###",
-                  "####.,.,,,##.,..###S#####SW...~~~...,...,####",
-                  "####...,,.##.,,.###S#WWW#SW.,.~~~,....,..W###",
-                  "####,,,..###.,.,#WWSWOCOWS,,.,~~~.,,.,.,.W###",
-                  "####...,.###,.,,WWWSW.,.WS,,.,~~~..,...,..###",
+                  "####W.,,.,,.,..W###W#####W#WWW~~~..,..,,..###",
+                  "####W,,,,.##,...###W#####W#,,.~~~,.,.,.,..###",
+                  "####.,.,,,##.,..###W#####WW...~~~...,...,####",
+                  "####...,,.##.,,.###W#WWW#WW.,.~~~,....,..W###",
+                  "####,,,..###.,.,#WWWWWWWWW,,.,~~~.,,.,.,.W###",
+                  "####...,.###,.,,WWW.W.,.W.,,.,~~~..,...,..###",
                   "####.....###.,,.W,......,,,...~~~,.,...,..###",
                   "####.....WWW###W,,.,........,,~~~.,....,,.###",
-                  "####,.,..WOWWWW,,.....,,....,~~~~...,.,...###",
+                  "####,.,..WWWWWW,,.....,,....,~~~~...,.,...###",
                   "####,..,,...,,.,.,...,.,.....~~~~..,..,,,.###",
                   "####..,.,.,..,.,,,...,...,..,.~~~..,,,.,..###",
                   "#####.,......,...,.,.,....,.,,~~~....,,..,###",
@@ -5480,6 +5346,7 @@
                       4,
                       0
                     ],
+                    "tileset": "mine_autotile",
                     "autotile": "floor",
                     "passable": true,
                     "overlay": true
@@ -5489,57 +5356,8 @@
                       6,
                       0
                     ],
+                    "tileset": "mine_autotile",
                     "autotile": "floor",
-                    "passable": true,
-                    "overlay": true
-                  },
-                  "|": {
-                    "tile": [
-                      3,
-                      4
-                    ],
-                    "passable": true,
-                    "overlay": true
-                  },
-                  "-": {
-                    "tile": [
-                      4,
-                      3
-                    ],
-                    "passable": true,
-                    "overlay": true
-                  },
-                  "+": {
-                    "tile": [
-                      5,
-                      5
-                    ],
-                    "passable": true,
-                    "overlay": true
-                  },
-                  "b": {
-                    "tile": [
-                      5,
-                      4
-                    ],
-                    "passable": true,
-                    "overridePassable": true,
-                    "overlay": true
-                  },
-                  "B": {
-                    "tile": [
-                      6,
-                      4
-                    ],
-                    "passable": true,
-                    "overridePassable": true,
-                    "overlay": true
-                  },
-                  "g": {
-                    "tile": [
-                      2,
-                      5
-                    ],
                     "passable": true,
                     "overlay": true
                   },
@@ -5548,23 +5366,7 @@
                       3,
                       5
                     ],
-                    "passable": true,
-                    "overlay": true
-                  },
-                  "p": {
-                    "tile": [
-                      4,
-                      5
-                    ],
-                    "passable": true,
-                    "overlay": true,
-                    "animate": false
-                  },
-                  "v": {
-                    "tile": [
-                      6,
-                      5
-                    ],
+                    "tileset": "mine_autotile",
                     "passable": true,
                     "overlay": true
                   },
@@ -5573,6 +5375,7 @@
                       7,
                       5
                     ],
+                    "tileset": "mine_autotile",
                     "passable": true,
                     "overlay": true,
                     "light": {
@@ -5581,31 +5384,203 @@
                       "color": "#66ddff",
                       "flicker": true
                     }
+                  },
+                  "O": {
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": false,
+                    "overlay": true,
+                    "light": {
+                      "radius": 96,
+                      "alpha": 0.18,
+                      "color": "#fbbf24",
+                      "flicker": false
+                    }
+                  },
+                  "C": {
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": false,
+                    "overlay": true,
+                    "light": {
+                      "radius": 135,
+                      "alpha": 0.3,
+                      "color": "#55ddff",
+                      "flicker": false
+                    }
+                  },
+                  "d": {
+                    "overridePassable": true,
+                    "passable": true,
+                    "overlay": true,
+                    "light": {
+                      "radius": 105,
+                      "alpha": 0.24,
+                      "color": "#ffaa52",
+                      "flicker": true
+                    }
+                  },
+                  "M": {
+                    "overridePassable": true,
+                    "passable": true,
+                    "overlay": true,
+                    "light": {
+                      "radius": 135,
+                      "alpha": 0.3,
+                      "color": "#ffaa52",
+                      "flicker": true
+                    }
+                  },
+                  "T": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "tileset": "mine_decals",
+                    "overridePassable": true,
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "I": {
+                    "tile": [
+                      1,
+                      1
+                    ],
+                    "tileset": "mine_decals",
+                    "overridePassable": true,
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "U": {
+                    "tile": [
+                      2,
+                      1
+                    ],
+                    "tileset": "mine_decals",
+                    "overridePassable": true,
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "v": {
+                    "tile": [
+                      3,
+                      1
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "|": {
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "-": {
+                    "tile": [
+                      1,
+                      2
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "+": {
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "g": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "b": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "tileset": "mine_decals",
+                    "overridePassable": true,
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "B": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "tileset": "mine_decals",
+                    "overridePassable": true,
+                    "passable": true,
+                    "overlay": true
+                  },
+                  "u": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": true,
+                    "overlay": true,
+                    "light": {
+                      "radius": 78,
+                      "alpha": 0.18,
+                      "color": "#55ddff",
+                      "flicker": false
+                    }
+                  },
+                  "p": {
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "tileset": "mine_decals",
+                    "passable": true,
+                    "overlay": true,
+                    "animate": false
                   }
                 },
                 "overlayGrid": [
                   "                                             ",
                   "                                             ",
                   "                       v                     ",
-                  "                  v                          ",
-                  "                                             ",
+                  "                  v C C C                    ",
+                  "                  C       C                  ",
                   "                     ===                     ",
                   "                  m ===== mg                 ",
                   "                  m ===== m           vv     ",
-                  "      v v v   v  r =======       v           ",
-                  "                   =======                   ",
+                  "      v v v   v  r =======       v OC OC     ",
+                  "       O   O O     =======                   ",
                   "      r            =======                   ",
                   "       mm      r    ===== g                  ",
                   "      | m                    v   mm          ",
-                  "      |                          mm          ",
-                  "     r|  r                  mm               ",
-                  "      |     g                 bbb            ",
-                  "      |                     mg     p     v   ",
-                  "    g |          vv       g m    mm          ",
-                  "      | r                   m     m          ",
+                  "      |            T     T       mm          ",
+                  "     r|  r         I     I  mm               ",
+                  "      |     g      I     I    bbb            ",
+                  "      |            I     I  mg     p     v   ",
+                  "    g |          vvI OCO Ig m    mm          ",
+                  "      | r          U     U  m     m          ",
                   "      |       g       |      g    m          ",
                   "      |  v v        ==|==        mm          ",
-                  "      |            ===|===                   ",
+                  "      |   O        ===|===                   ",
                   "    r |  r         ===|======     ====       ",
                   "      +---------------+=======bbb ====       ",
                   "                   ===|=======    ====       ",
@@ -5629,10 +5604,10 @@
                 "x": 7,
                 "y": 10,
                 "tile": [
-                  7,
-                  3
+                  2,
+                  0
                 ],
-                "tileset": "mine_autotile",
+                "tileset": "mine_decals",
                 "label": "ドワーフの宝物庫"
               },
               "returnToParent": {
@@ -5810,10 +5785,10 @@
                 "x": 10,
                 "y": 16,
                 "tile": [
-                  7,
-                  3
+                  2,
+                  0
                 ],
-                "tileset": "mine_autotile",
+                "tileset": "mine_decals",
                 "label": "バルダの鍛冶工房"
               },
               "returnToParent": {
@@ -6038,10 +6013,10 @@
                 "x": 35,
                 "y": 8,
                 "tile": [
-                  7,
-                  3
+                  2,
+                  0
                 ],
-                "tileset": "mine_autotile",
+                "tileset": "mine_decals",
                 "label": "鉱夫の宿舎"
               },
               "returnToParent": {
@@ -6235,10 +6210,10 @@
                 "x": 34,
                 "y": 16,
                 "tile": [
-                  7,
-                  3
+                  2,
+                  0
                 ],
-                "tileset": "mine_autotile",
+                "tileset": "mine_decals",
                 "label": "地底酒場『黒鉄亭』"
               },
               "returnToParent": {
@@ -6512,6 +6487,7 @@
                 4,
                 0
               ],
+              "tileset": "mine_autotile",
               "autotile": "floor",
               "passable": true,
               "overlay": true
@@ -6521,57 +6497,8 @@
                 6,
                 0
               ],
+              "tileset": "mine_autotile",
               "autotile": "floor",
-              "passable": true,
-              "overlay": true
-            },
-            "|": {
-              "tile": [
-                3,
-                4
-              ],
-              "passable": true,
-              "overlay": true
-            },
-            "-": {
-              "tile": [
-                4,
-                3
-              ],
-              "passable": true,
-              "overlay": true
-            },
-            "+": {
-              "tile": [
-                5,
-                5
-              ],
-              "passable": true,
-              "overlay": true
-            },
-            "b": {
-              "tile": [
-                5,
-                4
-              ],
-              "passable": true,
-              "overridePassable": true,
-              "overlay": true
-            },
-            "B": {
-              "tile": [
-                6,
-                4
-              ],
-              "passable": true,
-              "overridePassable": true,
-              "overlay": true
-            },
-            "g": {
-              "tile": [
-                2,
-                5
-              ],
               "passable": true,
               "overlay": true
             },
@@ -6580,23 +6507,7 @@
                 3,
                 5
               ],
-              "passable": true,
-              "overlay": true
-            },
-            "p": {
-              "tile": [
-                4,
-                5
-              ],
-              "passable": true,
-              "overlay": true,
-              "animate": false
-            },
-            "v": {
-              "tile": [
-                6,
-                5
-              ],
+              "tileset": "mine_autotile",
               "passable": true,
               "overlay": true
             },
@@ -6605,6 +6516,7 @@
                 7,
                 5
               ],
+              "tileset": "mine_autotile",
               "passable": true,
               "overlay": true,
               "light": {
@@ -6613,6 +6525,178 @@
                 "color": "#66ddff",
                 "flicker": true
               }
+            },
+            "O": {
+              "tile": [
+                0,
+                0
+              ],
+              "tileset": "mine_decals",
+              "passable": false,
+              "overlay": true,
+              "light": {
+                "radius": 96,
+                "alpha": 0.18,
+                "color": "#fbbf24",
+                "flicker": false
+              }
+            },
+            "C": {
+              "tile": [
+                1,
+                0
+              ],
+              "tileset": "mine_decals",
+              "passable": false,
+              "overlay": true,
+              "light": {
+                "radius": 135,
+                "alpha": 0.3,
+                "color": "#55ddff",
+                "flicker": false
+              }
+            },
+            "d": {
+              "overridePassable": true,
+              "passable": true,
+              "overlay": true,
+              "light": {
+                "radius": 105,
+                "alpha": 0.24,
+                "color": "#ffaa52",
+                "flicker": true
+              }
+            },
+            "M": {
+              "overridePassable": true,
+              "passable": true,
+              "overlay": true,
+              "light": {
+                "radius": 135,
+                "alpha": 0.3,
+                "color": "#ffaa52",
+                "flicker": true
+              }
+            },
+            "T": {
+              "tile": [
+                0,
+                1
+              ],
+              "tileset": "mine_decals",
+              "overridePassable": true,
+              "passable": true,
+              "overlay": true
+            },
+            "I": {
+              "tile": [
+                1,
+                1
+              ],
+              "tileset": "mine_decals",
+              "overridePassable": true,
+              "passable": true,
+              "overlay": true
+            },
+            "U": {
+              "tile": [
+                2,
+                1
+              ],
+              "tileset": "mine_decals",
+              "overridePassable": true,
+              "passable": true,
+              "overlay": true
+            },
+            "v": {
+              "tile": [
+                3,
+                1
+              ],
+              "tileset": "mine_decals",
+              "passable": true,
+              "overlay": true
+            },
+            "|": {
+              "tile": [
+                0,
+                2
+              ],
+              "tileset": "mine_decals",
+              "passable": true,
+              "overlay": true
+            },
+            "-": {
+              "tile": [
+                1,
+                2
+              ],
+              "tileset": "mine_decals",
+              "passable": true,
+              "overlay": true
+            },
+            "+": {
+              "tile": [
+                2,
+                2
+              ],
+              "tileset": "mine_decals",
+              "passable": true,
+              "overlay": true
+            },
+            "g": {
+              "tile": [
+                3,
+                2
+              ],
+              "tileset": "mine_decals",
+              "passable": true,
+              "overlay": true
+            },
+            "b": {
+              "tile": [
+                0,
+                3
+              ],
+              "tileset": "mine_decals",
+              "overridePassable": true,
+              "passable": true,
+              "overlay": true
+            },
+            "B": {
+              "tile": [
+                1,
+                3
+              ],
+              "tileset": "mine_decals",
+              "overridePassable": true,
+              "passable": true,
+              "overlay": true
+            },
+            "u": {
+              "tile": [
+                2,
+                3
+              ],
+              "tileset": "mine_decals",
+              "passable": true,
+              "overlay": true,
+              "light": {
+                "radius": 78,
+                "alpha": 0.18,
+                "color": "#55ddff",
+                "flicker": false
+              }
+            },
+            "p": {
+              "tile": [
+                3,
+                3
+              ],
+              "tileset": "mine_decals",
+              "passable": true,
+              "overlay": true,
+              "animate": false
             }
           },
           "overlayGrid": [
@@ -6620,19 +6704,19 @@
             "                                           ",
             "                                           ",
             "                v      v v                 ",
-            "                           v               ",
-            "                                           ",
+            "                 d C O  M Cv               ",
+            "               O                           ",
             "                  =======        vv        ",
             "            r    =========   r     v       ",
-            "             mm  =========                 ",
+            "             mm  =========         d O     ",
             "      v      rm  =========                 ",
-            "    v              ======                  ",
-            "                                           ",
-            "                                           ",
-            "                                           ",
-            "            g                              ",
-            "                  gr |        v vv         ",
-            "                 r   |   mv                ",
+            "    vOCd           ======                  ",
+            "                  T     T                  ",
+            "                  I     I                  ",
+            "                  I OCO I            T     ",
+            "            g     U     U            I     ",
+            "                  gr |        v vv   I     ",
+            "         Od      r   |   mv     O dC U     ",
             "                  ===|=  m      m          ",
             "         ============|=== m    m ===       ",
             "         ====--------+====      =====      ",
