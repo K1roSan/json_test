@@ -61,6 +61,12 @@
         "tileSize": 48,
         "cols": 4,
         "rows": 4
+      },
+      "mine_props": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/tile_mine_props.png",
+        "tileSize": 48,
+        "cols": 4,
+        "rows": 4
       }
     },
     "paperdoll": {
@@ -3434,137 +3440,244 @@
           "name": "ドワーフのダンジョン町",
           "bgm": "bgm_town",
           "tileset": "mine_cave",
-          "ambientDarkness": 0.22,
+          "ambientDarkness": 0.28,
           "spawnFromParent": {
-            "x": 20,
-            "y": 30,
+            "x": 21,
+            "y": 32,
             "dir": "up"
           },
           "exitTiles": [
             {
-              "x": 18,
-              "y": 32
-            },
-            {
               "x": 19,
-              "y": 32
+              "y": 34
             },
             {
               "x": 20,
-              "y": 32
+              "y": 34
             },
             {
               "x": 21,
-              "y": 32
+              "y": 34
             },
             {
               "x": 22,
-              "y": 32
+              "y": 34
+            },
+            {
+              "x": 23,
+              "y": 34
             }
           ],
           "tileLegend": {
-            ".": {
+            "#": {
               "tile": [
                 0,
                 0
               ],
-              "passable": true
+              "passable": false,
+              "biome": "ceiling",
+              "castShadow": false
             },
-            "#": {
+            "^": {
               "tile": [
                 1,
                 0
               ],
-              "passable": false
+              "passable": false,
+              "biome": "wall",
+              "castShadow": false
             },
-            "=": {
+            "U": {
               "tile": [
                 2,
                 0
               ],
-              "passable": true
+              "passable": false,
+              "biome": "wall",
+              "castShadow": false
+            },
+            "W": {
+              "tile": [
+                3,
+                0
+              ],
+              "passable": false,
+              "biome": "wall",
+              "castShadow": true
+            },
+            ".": {
+              "tile": [
+                0,
+                1
+              ],
+              "passable": true,
+              "biome": "cave"
+            },
+            "=": {
+              "tile": [
+                1,
+                1
+              ],
+              "passable": true,
+              "biome": "cave"
+            },
+            "S": {
+              "tile": [
+                2,
+                1
+              ],
+              "passable": true,
+              "biome": "cave"
             },
             "-": {
               "tile": [
                 3,
-                0
+                1
               ],
-              "passable": true
+              "passable": true,
+              "biome": "cave"
             },
             "O": {
               "tile": [
                 0,
-                1
+                2
               ],
-              "passable": false
+              "passable": false,
+              "biome": "wall",
+              "castShadow": true,
+              "light": {
+                "radius": 90,
+                "alpha": 0.16,
+                "color": "#fbbf24",
+                "flicker": false
+              }
             },
             "C": {
               "tile": [
                 1,
-                1
+                2
               ],
               "passable": false,
+              "biome": "wall",
+              "castShadow": true,
               "light": {
-                "radius": 100,
-                "alpha": 0.22,
+                "radius": 125,
+                "alpha": 0.28,
                 "color": "#55ddff",
                 "flicker": false
               }
             },
-            "~": {
+            "D": {
               "tile": [
                 2,
-                1
+                2
               ],
-              "passable": false
+              "passable": true,
+              "biome": "cave",
+              "light": {
+                "radius": 95,
+                "alpha": 0.22,
+                "color": "#ffaa52",
+                "flicker": true
+              }
+            },
+            "M": {
+              "tile": [
+                3,
+                2
+              ],
+              "passable": true,
+              "biome": "cave",
+              "light": {
+                "radius": 125,
+                "alpha": 0.28,
+                "color": "#ffaa52",
+                "flicker": true
+              }
+            },
+            "~": {
+              "tile": [
+                0,
+                3
+              ],
+              "passable": false,
+              "biome": "water",
+              "castShadow": false
+            },
+            "L": {
+              "tile": [
+                1,
+                3
+              ],
+              "passable": false,
+              "biome": "water",
+              "castShadow": false
+            },
+            "F": {
+              "tile": [
+                2,
+                3
+              ],
+              "passable": false,
+              "biome": "water",
+              "castShadow": false,
+              "light": {
+                "radius": 115,
+                "alpha": 0.24,
+                "color": "#7dd3fc",
+                "flicker": true
+              }
             },
             "b": {
               "tile": [
                 3,
-                1
+                3
               ],
-              "passable": true
+              "passable": true,
+              "biome": "cave"
             }
           },
           "grid": [
-            "#########################################",
-            "#########################################",
-            "#########################################",
-            "###############C#########C###############",
-            "##############.............##############",
-            "#############O.............O#############",
-            "##############.......-.....#########C####",
-            "#############O.......-.....O.........####",
-            "##############.......-...............####",
-            "#####................-...............####",
-            "#####................-...............####",
-            "####O................-.....####......O###",
-            "#####..........#.....-...######......####",
-            "#####.....#....#.....-...######......####",
-            "#####.....#....#.....-...######......####",
-            "#####.....#....#.....-...............C###",
-            "#####................-...............####",
-            "#####................-...............####",
-            "####O................-...............####",
-            "#####................-...################",
-            "#####................-...###.........####",
-            "####......######.....-...###.........####",
-            "####......######.....-...............O###",
-            "####......######.....-...............####",
-            "####C.....######.....-...............####",
-            "####......######.....-...............####",
-            "####......########===-=#####.........####",
-            "####......C####O##===-=##O###############",
-            "##################===-=##################",
-            "##################=====##################",
-            "##################=====##################",
-            "##################=====##################",
-            "##################=====##################"
+            "###########################################",
+            "###########################################",
+            "###########################################",
+            "#############UUUUUUUUUUUUUUUUU#############",
+            "#############WCOWDWWWOWWMWWCCW#############",
+            "#############.................#############",
+            "#############...===========...^^^^^########",
+            "#############...===========...WWWWW^^^^####",
+            "#############...===========........DWOW####",
+            "####^^^^^^^^^...===========............####",
+            "####WOWDWWWWWWW###S#####S####..........####",
+            "####...........UUUSUUUUUSUU####........####",
+            "####...........WWWSCOCOCSWW####........####",
+            "####.......................##########S#####",
+            "####......###.....===-===..^^^#######S#####",
+            "####......^^^.....===-===..FFF^^^^^^^S^####",
+            "####......ODW.....===-===..~~~WOWDWCWSW####",
+            "####..............===-===..~~~.........####",
+            "####..==========..===-===..~~~.........####",
+            "####..==========..===-===..~~~=======..####",
+            "####..............===-===..bbb=======..####",
+            "####..............===-===..~~~=======..####",
+            "####......#####...===-===..~~~.........####",
+            "####......#####...===-===..~~~.........####",
+            "####......#####...===-===..~~~.........####",
+            "####......#####...===-===..~~~.........####",
+            "####......#####...===-===..~~~....LLLL.####",
+            "####......#####......-.....~~~....~~~~.####",
+            "####......#########.=-=.###~~~....~~~~.####",
+            "###################.=-=.###~~~#############",
+            "###################.=-=.###~~~#############",
+            "###################.=-=.###################",
+            "###################.=-=.###################",
+            "###################.===.###################",
+            "###################.===.###################"
           ],
           "waypoints": [
             {
               "id": "wp_dwarf",
-              "x": 20,
+              "x": 21,
               "y": 24,
               "tile": [
                 3,
@@ -3577,93 +3690,412 @@
           ],
           "objects": [
             {
-              "id": "dw_l1",
+              "id": "dw_pil_1",
               "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                0,
+                0
+              ],
+              "tileH": 2,
               "x": 17,
-              "y": 26,
-              "tile": [
-                1,
-                3
-              ],
+              "y": 14,
               "passable": false,
               "light": {
-                "radius": 150,
-                "alpha": 0.32,
-                "color": "#ffaa44",
-                "flicker": true
+                "radius": 110,
+                "alpha": 0.22,
+                "color": "#55ddff",
+                "flicker": false
               }
             },
             {
-              "id": "dw_l2",
+              "id": "dw_pil_2",
               "type": "prop",
-              "x": 23,
-              "y": 26,
+              "tileset": "mine_props",
               "tile": [
-                1,
-                3
+                0,
+                0
               ],
-              "passable": false,
-              "light": {
-                "radius": 150,
-                "alpha": 0.32,
-                "color": "#ffaa44",
-                "flicker": true
-              }
-            },
-            {
-              "id": "dw_l3",
-              "type": "prop",
-              "x": 15,
-              "y": 8,
-              "tile": [
-                1,
-                3
-              ],
-              "passable": false,
-              "light": {
-                "radius": 150,
-                "alpha": 0.32,
-                "color": "#ffaa44",
-                "flicker": true
-              }
-            },
-            {
-              "id": "dw_l4",
-              "type": "prop",
+              "tileH": 2,
               "x": 25,
-              "y": 8,
-              "tile": [
-                1,
-                3
-              ],
+              "y": 14,
               "passable": false,
               "light": {
-                "radius": 150,
+                "radius": 110,
+                "alpha": 0.22,
+                "color": "#55ddff",
+                "flicker": false
+              }
+            },
+            {
+              "id": "dw_pil_3",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                0,
+                0
+              ],
+              "tileH": 2,
+              "x": 15,
+              "y": 7,
+              "passable": false,
+              "light": {
+                "radius": 100,
+                "alpha": 0.2,
+                "color": "#55ddff",
+                "flicker": false
+              }
+            },
+            {
+              "id": "dw_pil_4",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                0,
+                0
+              ],
+              "tileH": 2,
+              "x": 27,
+              "y": 7,
+              "passable": false,
+              "light": {
+                "radius": 100,
+                "alpha": 0.2,
+                "color": "#55ddff",
+                "flicker": false
+              }
+            },
+            {
+              "id": "dw_post_1",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                1,
+                0
+              ],
+              "tileH": 2,
+              "x": 19,
+              "y": 29,
+              "passable": false,
+              "light": {
+                "radius": 170,
+                "alpha": 0.34,
+                "color": "#ffaa44",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_post_2",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                1,
+                0
+              ],
+              "tileH": 2,
+              "x": 23,
+              "y": 29,
+              "passable": false,
+              "light": {
+                "radius": 170,
+                "alpha": 0.34,
+                "color": "#ffaa44",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_post_3",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                1,
+                0
+              ],
+              "tileH": 2,
+              "x": 16,
+              "y": 21,
+              "passable": false,
+              "light": {
+                "radius": 160,
                 "alpha": 0.32,
                 "color": "#ffaa44",
                 "flicker": true
               }
+            },
+            {
+              "id": "dw_post_4",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                1,
+                0
+              ],
+              "tileH": 2,
+              "x": 25,
+              "y": 19,
+              "passable": false,
+              "light": {
+                "radius": 160,
+                "alpha": 0.32,
+                "color": "#ffaa44",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_post_5",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                1,
+                0
+              ],
+              "tileH": 2,
+              "x": 31,
+              "y": 19,
+              "passable": false,
+              "light": {
+                "radius": 165,
+                "alpha": 0.34,
+                "color": "#ffaa44",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_crys_1",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                2,
+                0
+              ],
+              "tileH": 2,
+              "x": 5,
+              "y": 25,
+              "passable": false,
+              "light": {
+                "radius": 160,
+                "alpha": 0.34,
+                "color": "#55ddff",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_crys_2",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                2,
+                0
+              ],
+              "tileH": 2,
+              "x": 37,
+              "y": 23,
+              "passable": false,
+              "light": {
+                "radius": 150,
+                "alpha": 0.32,
+                "color": "#55ddff",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_stal_1",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                3,
+                0
+              ],
+              "tileH": 2,
+              "x": 21,
+              "y": 14,
+              "passable": false
+            },
+            {
+              "id": "dw_stal_2",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                3,
+                0
+              ],
+              "tileH": 2,
+              "x": 31,
+              "y": 25,
+              "passable": false
             },
             {
               "id": "dw_cart",
               "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                0,
+                2
+              ],
               "x": 23,
-              "y": 14,
+              "y": 17,
+              "passable": false
+            },
+            {
+              "id": "dw_anvil_out",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                1,
+                2
+              ],
+              "x": 9,
+              "y": 18,
+              "passable": false,
+              "light": {
+                "radius": 115,
+                "alpha": 0.25,
+                "color": "#ff7733",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_crates_1",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                2,
+                2
+              ],
+              "x": 35,
+              "y": 18,
+              "passable": false
+            },
+            {
+              "id": "dw_crates_2",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                2,
+                2
+              ],
+              "x": 14,
+              "y": 9,
+              "passable": false
+            },
+            {
+              "id": "dw_braz_1",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                1,
+                3
+              ],
+              "x": 21,
+              "y": 6,
+              "passable": false,
+              "light": {
+                "radius": 150,
+                "alpha": 0.34,
+                "color": "#ff8833",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_braz_2",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                1,
+                3
+              ],
+              "x": 33,
+              "y": 11,
+              "passable": false,
+              "light": {
+                "radius": 140,
+                "alpha": 0.3,
+                "color": "#ff8833",
+                "flicker": true
+              }
+            },
+            {
+              "id": "dw_sign",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                3,
+                3
+              ],
+              "x": 25,
+              "y": 6,
+              "passable": false
+            },
+            {
+              "id": "dw_mush_1",
+              "type": "prop",
+              "tileset": "mine_props",
               "tile": [
                 0,
                 3
               ],
-              "passable": false
+              "x": 8,
+              "y": 27,
+              "passable": true,
+              "light": {
+                "radius": 85,
+                "alpha": 0.2,
+                "color": "#55ddff",
+                "flicker": false
+              }
             },
             {
-              "id": "dw_c1",
-              "type": "chest",
-              "x": 6,
-              "y": 25,
+              "id": "dw_mush_2",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                0,
+                3
+              ],
+              "x": 32,
+              "y": 24,
+              "passable": true,
+              "light": {
+                "radius": 85,
+                "alpha": 0.2,
+                "color": "#55ddff",
+                "flicker": false
+              }
+            },
+            {
+              "id": "dw_rub_1",
+              "type": "prop",
+              "tileset": "mine_props",
               "tile": [
                 2,
                 3
               ],
+              "x": 6,
+              "y": 13,
+              "passable": true
+            },
+            {
+              "id": "dw_rub_2",
+              "type": "prop",
+              "tileset": "mine_props",
+              "tile": [
+                2,
+                3
+              ],
+              "x": 25,
+              "y": 25,
+              "passable": true
+            },
+            {
+              "id": "dw_c1",
+              "type": "chest",
+              "tileset": "mine_props",
+              "tile": [
+                3,
+                2
+              ],
+              "x": 6,
+              "y": 27,
               "passable": false,
               "reward": {
                 "gold": 150,
@@ -3680,8 +4112,8 @@
             {
               "id": "npc_dw_gate",
               "name": "洞窟の門番ドワーフ",
-              "x": 18,
-              "y": 28,
+              "x": 20,
+              "y": 30,
               "dir": "right",
               "defaultState": {
                 "appearance": {
@@ -3704,7 +4136,7 @@
               "id": "npc_dw_guide",
               "name": "坑道の案内人",
               "x": 19,
-              "y": 17,
+              "y": 18,
               "dir": "down",
               "defaultState": {
                 "appearance": {
@@ -3726,7 +4158,7 @@
               "id": "npc_dw_miner1",
               "name": "腕利き鉱夫",
               "x": 23,
-              "y": 8,
+              "y": 7,
               "dir": "left",
               "defaultState": {
                 "appearance": {
@@ -3748,8 +4180,8 @@
             {
               "id": "npc_dw_smith_app",
               "name": "鍛冶見習い",
-              "x": 10,
-              "y": 18,
+              "x": 11,
+              "y": 19,
               "dir": "up",
               "defaultState": {
                 "appearance": {
@@ -3772,7 +4204,7 @@
               "id": "npc_dw_crystal",
               "name": "水晶鑑定士",
               "x": 33,
-              "y": 13,
+              "y": 21,
               "dir": "left",
               "defaultState": {
                 "appearance": {
@@ -3797,7 +4229,7 @@
                 "x": 17,
                 "y": 4,
                 "tile": [
-                  0,
+                  2,
                   2
                 ],
                 "label": "ドワーフの大広間"
@@ -3917,6 +4349,80 @@
                       "radius": 145,
                       "alpha": 0.32,
                       "color": "#ffaa52",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "dhall_pil_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 3,
+                    "y": 5,
+                    "passable": false,
+                    "light": {
+                      "radius": 100,
+                      "alpha": 0.2,
+                      "color": "#55ddff",
+                      "flicker": false
+                    }
+                  },
+                  {
+                    "id": "dhall_pil_2",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 7,
+                    "y": 5,
+                    "passable": false,
+                    "light": {
+                      "radius": 100,
+                      "alpha": 0.2,
+                      "color": "#55ddff",
+                      "flicker": false
+                    }
+                  },
+                  {
+                    "id": "dhall_braz_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "x": 2,
+                    "y": 6,
+                    "passable": false,
+                    "light": {
+                      "radius": 130,
+                      "alpha": 0.28,
+                      "color": "#ff8833",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "dhall_braz_2",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "x": 8,
+                    "y": 6,
+                    "passable": false,
+                    "light": {
+                      "radius": 130,
+                      "alpha": 0.28,
+                      "color": "#ff8833",
                       "flicker": true
                     }
                   }
@@ -4052,16 +4558,16 @@
             },
             {
               "entryOnParent": {
-                "x": 23,
+                "x": 24,
                 "y": 4,
                 "tile": [
-                  1,
+                  3,
                   2
                 ],
                 "label": "坑山入口（ドワーフの鉱山へ）"
               },
               "returnToParent": {
-                "x": 23,
+                "x": 24,
                 "y": 5,
                 "dir": "down"
               },
@@ -4071,54 +4577,91 @@
                 "bgm": "bgm_field",
                 "battleBiome": "cave",
                 "tileset": "mine_cave",
-                "ambientDarkness": 0.42,
+                "ambientDarkness": 0.4,
                 "spawnFromParent": {
                   "x": 22,
-                  "y": 32,
+                  "y": 34,
                   "dir": "up"
                 },
                 "exitTiles": [
                   {
                     "x": 20,
-                    "y": 34
+                    "y": 36
                   },
                   {
                     "x": 21,
-                    "y": 34
+                    "y": 36
                   },
                   {
                     "x": 22,
-                    "y": 34
+                    "y": 36
                   },
                   {
                     "x": 23,
-                    "y": 34
+                    "y": 36
                   },
                   {
                     "x": 24,
-                    "y": 34
+                    "y": 36
                   }
                 ],
                 "tileLegend": {
-                  ".": {
+                  "#": {
                     "tile": [
                       0,
                       0
                     ],
-                    "passable": true,
-                    "biome": "cave"
+                    "passable": false,
+                    "biome": "ceiling",
+                    "castShadow": false
                   },
-                  "#": {
+                  "^": {
                     "tile": [
                       1,
                       0
                     ],
-                    "passable": false
+                    "passable": false,
+                    "biome": "wall",
+                    "castShadow": false
                   },
-                  "=": {
+                  "U": {
                     "tile": [
                       2,
                       0
+                    ],
+                    "passable": false,
+                    "biome": "wall",
+                    "castShadow": false
+                  },
+                  "W": {
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "passable": false,
+                    "biome": "wall",
+                    "castShadow": true
+                  },
+                  ".": {
+                    "tile": [
+                      0,
+                      1
+                    ],
+                    "passable": true,
+                    "biome": "cave"
+                  },
+                  "=": {
+                    "tile": [
+                      1,
+                      1
+                    ],
+                    "passable": true,
+                    "biome": "cave"
+                  },
+                  "S": {
+                    "tile": [
+                      2,
+                      1
                     ],
                     "passable": true,
                     "biome": "cave"
@@ -4126,7 +4669,7 @@
                   "-": {
                     "tile": [
                       3,
-                      0
+                      1
                     ],
                     "passable": true,
                     "biome": "cave"
@@ -4134,34 +4677,98 @@
                   "O": {
                     "tile": [
                       0,
-                      1
+                      2
                     ],
-                    "passable": false
+                    "passable": false,
+                    "biome": "wall",
+                    "castShadow": true,
+                    "light": {
+                      "radius": 90,
+                      "alpha": 0.16,
+                      "color": "#fbbf24",
+                      "flicker": false
+                    }
                   },
                   "C": {
                     "tile": [
                       1,
-                      1
+                      2
                     ],
                     "passable": false,
+                    "biome": "wall",
+                    "castShadow": true,
                     "light": {
-                      "radius": 110,
-                      "alpha": 0.25,
+                      "radius": 125,
+                      "alpha": 0.28,
                       "color": "#55ddff",
                       "flicker": false
                     }
                   },
-                  "~": {
+                  "D": {
                     "tile": [
                       2,
-                      1
+                      2
                     ],
-                    "passable": false
+                    "passable": true,
+                    "biome": "cave",
+                    "light": {
+                      "radius": 95,
+                      "alpha": 0.22,
+                      "color": "#ffaa52",
+                      "flicker": true
+                    }
+                  },
+                  "M": {
+                    "tile": [
+                      3,
+                      2
+                    ],
+                    "passable": true,
+                    "biome": "cave",
+                    "light": {
+                      "radius": 125,
+                      "alpha": 0.28,
+                      "color": "#ffaa52",
+                      "flicker": true
+                    }
+                  },
+                  "~": {
+                    "tile": [
+                      0,
+                      3
+                    ],
+                    "passable": false,
+                    "biome": "water",
+                    "castShadow": false
+                  },
+                  "L": {
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "passable": false,
+                    "biome": "water",
+                    "castShadow": false
+                  },
+                  "F": {
+                    "tile": [
+                      2,
+                      3
+                    ],
+                    "passable": false,
+                    "biome": "water",
+                    "castShadow": false,
+                    "light": {
+                      "radius": 115,
+                      "alpha": 0.24,
+                      "color": "#7dd3fc",
+                      "flicker": true
+                    }
                   },
                   "b": {
                     "tile": [
                       3,
-                      1
+                      3
                     ],
                     "passable": true,
                     "biome": "cave"
@@ -4170,39 +4777,41 @@
                 "grid": [
                   "#############################################",
                   "#############################################",
-                  "####################C#C#C####################",
+                  "#################UUUUUUUUUUU#################",
+                  "#################WCWCWCWCWCW#################",
                   "#################...........#################",
-                  "################C...........C################",
-                  "#################...........#################",
-                  "#################...........#################",
-                  "####............C...........C............####",
-                  "####.....................................####",
-                  "####..................-..................####",
-                  "###O..................-..................O###",
-                  "####..................-..................####",
-                  "####.....###........=====........###.....####",
-                  "####.....O##.....###=====###.....###.....####",
-                  "####.....###.....###=====###.....###.....####",
-                  "####.....###.....###=====###.....##~~bbb~~###",
-                  "####.....###........=====........##~~bbb~~###",
-                  "####.....###..........-..........###.....####",
-                  "###O.....######.......-.......######.....####",
-                  "####.....#####O.......-.......O#####.....####",
-                  "####..................-..................####",
-                  "####..................-..................####",
-                  "####..---------------------------------..O###",
-                  "####..................-..................####",
-                  "###C..................-..................C###",
-                  "###############.......-.......###############",
-                  "###############.......-.......###############",
-                  "###############.......-.......###############",
-                  "################O##...-...##O################",
-                  "###################.......###################",
-                  "###################.......###################",
-                  "###################.......###################",
-                  "###################.......###################",
-                  "###################.......###################",
-                  "###################.=====.###################"
+                  "#################..=======..#################",
+                  "#################..=======..#################",
+                  "####^^^^^^^^^^^^^..=======..#####^^^^^^^^^###",
+                  "####WOWWWWOWWWOWW..=======..#####WOWCWCOWW###",
+                  "####...............=======..##^^^.........###",
+                  "####...............=======..##FFF.........###",
+                  "####...............=======..^^~~~.........###",
+                  "####..-............=======..WW~~~.........###",
+                  "####..-..###....###S#####S##..~~~.........###",
+                  "####..-..###....###S#####S##..bbb.........###",
+                  "####..-..###....###S#####S##..~~~.........###",
+                  "####..-..###....UUUSUUUUUSUU..~~~.........###",
+                  "####..-..###....WWWSCOCOCSWW..~~~.........###",
+                  "####..-..###..................~~~.........###",
+                  "####..-..######....===-===....~~~.........###",
+                  "####..-..^^^^^^....===-===....~~~.........###",
+                  "####..-..WOWWWW....===-===....~~~.........###",
+                  "####..-............===-===....~~~.........###",
+                  "####..-............===-===..==bbb======...###",
+                  "####...............===-===....~~~.........###",
+                  "####...............===-===....~~~.........###",
+                  "##########LLLL#....===-===....~~~.........###",
+                  "##########~~~~#....===-===....###############",
+                  "##########~~~~#....===-===....###############",
+                  "##########~~~~#.......-.......###############",
+                  "####################.=-=.####################",
+                  "####################.=-=.####################",
+                  "####################.=-=.####################",
+                  "####################.=-=.####################",
+                  "####################.===.####################",
+                  "####################.===.####################",
+                  "####################.===.####################"
                 ],
                 "encounters": {
                   "rate": 0.09,
@@ -4239,12 +4848,13 @@
                   {
                     "id": "mine_chest_nw",
                     "type": "chest",
-                    "x": 5,
-                    "y": 8,
+                    "tileset": "mine_props",
                     "tile": [
-                      2,
-                      3
+                      3,
+                      2
                     ],
+                    "x": 5,
+                    "y": 10,
                     "passable": false,
                     "reward": {
                       "gold": 180,
@@ -4263,12 +4873,13 @@
                   {
                     "id": "mine_chest_ne",
                     "type": "chest",
-                    "x": 39,
-                    "y": 8,
+                    "tileset": "mine_props",
                     "tile": [
-                      2,
-                      3
+                      3,
+                      2
                     ],
+                    "x": 39,
+                    "y": 10,
                     "passable": false,
                     "reward": {
                       "gold": 220,
@@ -4287,12 +4898,13 @@
                   {
                     "id": "mine_chest_boss",
                     "type": "chest",
-                    "x": 22,
-                    "y": 4,
+                    "tileset": "mine_props",
                     "tile": [
-                      2,
-                      3
+                      3,
+                      2
                     ],
+                    "x": 22,
+                    "y": 5,
                     "passable": false,
                     "reward": {
                       "gold": 400,
@@ -4313,136 +4925,472 @@
                     }
                   },
                   {
-                    "id": "mine_cart_1",
+                    "id": "m_post_1",
                     "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 20,
+                    "y": 31,
+                    "passable": false,
+                    "light": {
+                      "radius": 170,
+                      "alpha": 0.36,
+                      "color": "#ffaa44",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_post_2",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 24,
+                    "y": 31,
+                    "passable": false,
+                    "light": {
+                      "radius": 170,
+                      "alpha": 0.36,
+                      "color": "#ffaa44",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_post_3",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 18,
+                    "y": 20,
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.34,
+                      "color": "#ffaa44",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_post_4",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 26,
+                    "y": 20,
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.34,
+                      "color": "#ffaa44",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_post_5",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 8,
+                    "y": 23,
+                    "passable": false,
+                    "light": {
+                      "radius": 160,
+                      "alpha": 0.32,
+                      "color": "#ffaa44",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_post_6",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 34,
+                    "y": 22,
+                    "passable": false,
+                    "light": {
+                      "radius": 165,
+                      "alpha": 0.34,
+                      "color": "#ffaa44",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_crys_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 18,
+                    "y": 6,
+                    "passable": false,
+                    "light": {
+                      "radius": 175,
+                      "alpha": 0.36,
+                      "color": "#55ddff",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_crys_2",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 26,
+                    "y": 6,
+                    "passable": false,
+                    "light": {
+                      "radius": 175,
+                      "alpha": 0.36,
+                      "color": "#55ddff",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_crys_3",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 18,
+                    "y": 11,
+                    "passable": false,
+                    "light": {
+                      "radius": 150,
+                      "alpha": 0.3,
+                      "color": "#55ddff",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_crys_4",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 26,
+                    "y": 11,
+                    "passable": false,
+                    "light": {
+                      "radius": 150,
+                      "alpha": 0.3,
+                      "color": "#55ddff",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_crys_5",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 39,
+                    "y": 18,
+                    "passable": false,
+                    "light": {
+                      "radius": 160,
+                      "alpha": 0.34,
+                      "color": "#55ddff",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "m_stal_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "tileH": 2,
                     "x": 16,
-                    "y": 21,
+                    "y": 27,
+                    "passable": false
+                  },
+                  {
+                    "id": "m_stal_2",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 28,
+                    "y": 27,
+                    "passable": false
+                  },
+                  {
+                    "id": "m_stal_3",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      3,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 35,
+                    "y": 17,
+                    "passable": false
+                  },
+                  {
+                    "id": "m_pil_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
                     "tile": [
                       0,
-                      3
+                      0
                     ],
+                    "tileH": 2,
+                    "x": 21,
+                    "y": 19,
+                    "passable": false,
+                    "light": {
+                      "radius": 100,
+                      "alpha": 0.22,
+                      "color": "#55ddff",
+                      "flicker": false
+                    }
+                  },
+                  {
+                    "id": "m_pil_2",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      0,
+                      0
+                    ],
+                    "tileH": 2,
+                    "x": 23,
+                    "y": 19,
+                    "passable": false,
+                    "light": {
+                      "radius": 100,
+                      "alpha": 0.22,
+                      "color": "#55ddff",
+                      "flicker": false
+                    }
+                  },
+                  {
+                    "id": "mine_cart_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "x": 17,
+                    "y": 23,
                     "passable": false
                   },
                   {
                     "id": "mine_cart_2",
                     "type": "prop",
-                    "x": 28,
-                    "y": 21,
+                    "tileset": "mine_props",
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "x": 27,
+                    "y": 24,
+                    "passable": false
+                  },
+                  {
+                    "id": "mine_cart_3",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      0,
+                      2
+                    ],
+                    "x": 5,
+                    "y": 17,
+                    "passable": false
+                  },
+                  {
+                    "id": "mine_sign_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      3,
+                      3
+                    ],
+                    "x": 24,
+                    "y": 28,
+                    "passable": false
+                  },
+                  {
+                    "id": "mine_crate_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "x": 36,
+                    "y": 25,
+                    "passable": false
+                  },
+                  {
+                    "id": "mine_braz_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "x": 8,
+                    "y": 11,
+                    "passable": false,
+                    "light": {
+                      "radius": 140,
+                      "alpha": 0.3,
+                      "color": "#ff8833",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "mine_braz_2",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "x": 36,
+                    "y": 11,
+                    "passable": false,
+                    "light": {
+                      "radius": 140,
+                      "alpha": 0.3,
+                      "color": "#ff8833",
+                      "flicker": true
+                    }
+                  },
+                  {
+                    "id": "mine_mush_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
                     "tile": [
                       0,
                       3
                     ],
-                    "passable": false
-                  },
-                  {
-                    "id": "mine_lan_1",
-                    "type": "prop",
-                    "x": 19,
-                    "y": 28,
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false,
+                    "x": 14,
+                    "y": 24,
+                    "passable": true,
                     "light": {
-                      "radius": 160,
-                      "alpha": 0.35,
-                      "color": "#ffaa44",
-                      "flicker": true
+                      "radius": 85,
+                      "alpha": 0.2,
+                      "color": "#55ddff",
+                      "flicker": false
                     }
                   },
                   {
-                    "id": "mine_lan_2",
+                    "id": "mine_mush_2",
                     "type": "prop",
-                    "x": 25,
-                    "y": 28,
+                    "tileset": "mine_props",
                     "tile": [
-                      1,
+                      0,
                       3
                     ],
-                    "passable": false,
+                    "x": 34,
+                    "y": 19,
+                    "passable": true,
                     "light": {
-                      "radius": 160,
-                      "alpha": 0.35,
-                      "color": "#ffaa44",
-                      "flicker": true
+                      "radius": 85,
+                      "alpha": 0.2,
+                      "color": "#55ddff",
+                      "flicker": false
                     }
                   },
                   {
-                    "id": "mine_lan_3",
+                    "id": "mine_mush_3",
                     "type": "prop",
-                    "x": 18,
-                    "y": 17,
+                    "tileset": "mine_props",
                     "tile": [
-                      1,
+                      0,
                       3
                     ],
-                    "passable": false,
+                    "x": 20,
+                    "y": 8,
+                    "passable": true,
                     "light": {
-                      "radius": 150,
-                      "alpha": 0.32,
-                      "color": "#ffaa44",
-                      "flicker": true
+                      "radius": 85,
+                      "alpha": 0.2,
+                      "color": "#55ddff",
+                      "flicker": false
                     }
                   },
                   {
-                    "id": "mine_lan_4",
+                    "id": "mine_rub_1",
                     "type": "prop",
-                    "x": 26,
-                    "y": 17,
+                    "tileset": "mine_props",
                     "tile": [
-                      1,
+                      2,
                       3
                     ],
-                    "passable": false,
-                    "light": {
-                      "radius": 150,
-                      "alpha": 0.32,
-                      "color": "#ffaa44",
-                      "flicker": true
-                    }
+                    "x": 23,
+                    "y": 25,
+                    "passable": true
                   },
                   {
-                    "id": "mine_lan_5",
+                    "id": "mine_rub_2",
                     "type": "prop",
-                    "x": 18,
-                    "y": 6,
+                    "tileset": "mine_props",
                     "tile": [
-                      1,
+                      2,
                       3
                     ],
-                    "passable": false,
-                    "light": {
-                      "radius": 165,
-                      "alpha": 0.35,
-                      "color": "#66ddff",
-                      "flicker": true
-                    }
-                  },
-                  {
-                    "id": "mine_lan_6",
-                    "type": "prop",
-                    "x": 26,
-                    "y": 6,
-                    "tile": [
-                      1,
-                      3
-                    ],
-                    "passable": false,
-                    "light": {
-                      "radius": 165,
-                      "alpha": 0.35,
-                      "color": "#66ddff",
-                      "flicker": true
-                    }
+                    "x": 11,
+                    "y": 10,
+                    "passable": true
                   }
                 ],
                 "npcs": [
                   {
                     "id": "npc_mine_scout",
                     "name": "ドワーフの見張り坑夫",
-                    "x": 20,
-                    "y": 30,
+                    "x": 21,
+                    "y": 32,
                     "dir": "right",
                     "defaultState": {
                       "appearance": {
@@ -4464,7 +5412,7 @@
                   {
                     "id": "npc_mine_prospector",
                     "name": "水晶掘りドワーフ",
-                    "x": 38,
+                    "x": 37,
                     "y": 22,
                     "dir": "left",
                     "defaultState": {
@@ -4487,7 +5435,7 @@
                     "id": "npc_mine_guardian",
                     "name": "暴走クリスタルゴーレム",
                     "x": 22,
-                    "y": 7,
+                    "y": 8,
                     "dir": "down",
                     "defaultState": {
                       "appearance": {
@@ -4538,22 +5486,24 @@
                     ]
                   }
                 ],
-                "children": []
+                "children": [],
+                "autoShadows": true,
+                "autoBlend": true
               }
             },
             {
               "entryOnParent": {
                 "x": 7,
-                "y": 9,
+                "y": 10,
                 "tile": [
-                  0,
+                  2,
                   2
                 ],
                 "label": "ドワーフの宝物庫"
               },
               "returnToParent": {
                 "x": 7,
-                "y": 10,
+                "y": 11,
                 "dir": "down"
               },
               "map": {
@@ -4723,16 +5673,16 @@
             },
             {
               "entryOnParent": {
-                "x": 12,
+                "x": 11,
                 "y": 16,
                 "tile": [
-                  0,
+                  2,
                   2
                 ],
                 "label": "バルダの鍛冶工房"
               },
               "returnToParent": {
-                "x": 12,
+                "x": 11,
                 "y": 17,
                 "dir": "down"
               },
@@ -4812,14 +5762,20 @@
                   {
                     "id": "d_anvil",
                     "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      2
+                    ],
                     "x": 3,
                     "y": 4,
-                    "tile": [
-                      3,
-                      3
-                    ],
-                    "tileset": "mine_cave",
-                    "passable": false
+                    "passable": false,
+                    "light": {
+                      "radius": 115,
+                      "alpha": 0.26,
+                      "color": "#ff7733",
+                      "flicker": true
+                    }
                   },
                   {
                     "id": "d_desk",
@@ -4871,6 +5827,36 @@
                       "color": "#ffaa52",
                       "flicker": true
                     }
+                  },
+                  {
+                    "id": "d_smithy_crates",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "x": 8,
+                    "y": 4,
+                    "passable": false
+                  },
+                  {
+                    "id": "d_smithy_braz",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "x": 2,
+                    "y": 5,
+                    "passable": false,
+                    "light": {
+                      "radius": 130,
+                      "alpha": 0.28,
+                      "color": "#ff8833",
+                      "flicker": true
+                    }
                   }
                 ],
                 "npcs": [
@@ -4914,17 +5900,17 @@
             },
             {
               "entryOnParent": {
-                "x": 34,
-                "y": 7,
+                "x": 35,
+                "y": 8,
                 "tile": [
-                  0,
+                  2,
                   2
                 ],
                 "label": "鉱夫の宿舎"
               },
               "returnToParent": {
-                "x": 34,
-                "y": 8,
+                "x": 35,
+                "y": 9,
                 "dir": "down"
               },
               "map": {
@@ -5110,17 +6096,17 @@
             },
             {
               "entryOnParent": {
-                "x": 32,
-                "y": 20,
+                "x": 33,
+                "y": 16,
                 "tile": [
-                  0,
+                  2,
                   2
                 ],
                 "label": "地底酒場『黒鉄亭』"
               },
               "returnToParent": {
-                "x": 32,
-                "y": 21,
+                "x": 33,
+                "y": 17,
                 "dir": "down"
               },
               "map": {
@@ -5269,6 +6255,48 @@
                       "color": "#ffaa52",
                       "flicker": true
                     }
+                  },
+                  {
+                    "id": "dtav_crates_1",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "x": 2,
+                    "y": 4,
+                    "passable": false
+                  },
+                  {
+                    "id": "dtav_crates_2",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      2,
+                      2
+                    ],
+                    "x": 10,
+                    "y": 4,
+                    "passable": false
+                  },
+                  {
+                    "id": "dtav_braz",
+                    "type": "prop",
+                    "tileset": "mine_props",
+                    "tile": [
+                      1,
+                      3
+                    ],
+                    "x": 3,
+                    "y": 6,
+                    "passable": false,
+                    "light": {
+                      "radius": 130,
+                      "alpha": 0.28,
+                      "color": "#ff8833",
+                      "flicker": true
+                    }
                   }
                 ],
                 "npcs": [
@@ -5337,7 +6365,9 @@
                 "children": []
               }
             }
-          ]
+          ],
+          "autoShadows": true,
+          "autoBlend": true
         }
       },
       {
