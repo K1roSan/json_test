@@ -85,6 +85,12 @@
         "tileSize": 48,
         "cols": 4,
         "rows": 4
+      },
+      "overworld_autotile": {
+        "url": "https://raw.githubusercontent.com/K1roSan/json_test/main/sozai/tile_overworld_autotile.png",
+        "tileSize": 48,
+        "cols": 12,
+        "rows": 9
       }
     },
     "paperdoll": {
@@ -1001,94 +1007,432 @@
     "name": "四種族の大陸（広域マップ）",
     "bgm": "bgm_field",
     "battleBiome": "grass",
-    "tileset": "overworld_ext",
+    "tileset": "overworld_autotile",
     "tileLegend": {
       ".": {
         "tile": [
           0,
-          0
+          6
         ],
         "passable": true,
         "biome": "grass"
       },
       "~": {
         "tile": [
-          1,
-          0
-        ],
-        "passable": false,
-        "biome": "sea"
-      },
-      "^": {
-        "tile": [
-          2,
-          0
-        ],
-        "passable": false,
-        "biome": "mountain"
-      },
-      "T": {
-        "tile": [
-          3,
-          0
-        ],
-        "passable": true,
-        "biome": "forest"
-      },
-      "=": {
-        "tile": [
           0,
-          1
+          0
         ],
-        "passable": true,
-        "biome": "grass"
-      },
-      "d": {
-        "tile": [
-          0,
-          2
+        "autotile": "water",
+        "connectGroup": [
+          "sea",
+          "~"
         ],
-        "passable": true,
-        "biome": "desert"
-      },
-      "s": {
-        "tile": [
-          1,
-          2
+        "connectTo": [
+          "r",
+          "i",
+          "b",
+          "v",
+          "L"
         ],
-        "passable": true,
-        "biome": "sand"
+        "animate": "water",
+        "autoBlend": false,
+        "passable": false,
+        "biome": "sea",
+        "castShadow": false
       },
       "r": {
         "tile": [
           2,
-          2
+          0
         ],
+        "autotile": "water",
+        "underChar": ".",
+        "connectGroup": [
+          "river",
+          "r"
+        ],
+        "connectTo": [
+          "~",
+          "F",
+          "b",
+          "v"
+        ],
+        "animate": "water",
+        "autoBlend": false,
         "passable": false,
-        "biome": "river"
+        "biome": "river",
+        "castShadow": false
       },
-      "b": {
+      "=": {
         "tile": [
-          3,
-          2
+          4,
+          0
+        ],
+        "autotile": "floor",
+        "underChar": ".",
+        "connectGroup": [
+          "road",
+          "="
+        ],
+        "connectTo": [
+          "b",
+          "v",
+          "P",
+          "p"
         ],
         "passable": true,
         "biome": "grass"
       },
-      "i": {
+      "T": {
         "tile": [
-          3,
+          6,
+          0
+        ],
+        "autotile": "floor",
+        "underChar": ".",
+        "connectGroup": [
+          "forest",
+          "T"
+        ],
+        "passable": true,
+        "biome": "forest"
+      },
+      "s": {
+        "tile": [
+          8,
+          0
+        ],
+        "autotile": "floor",
+        "underChar": ".",
+        "connectGroup": [
+          "sand",
+          "s"
+        ],
+        "connectTo": [
+          "d",
+          "~"
+        ],
+        "passable": true,
+        "biome": "sand"
+      },
+      "d": {
+        "tile": [
+          10,
+          0
+        ],
+        "autotile": "floor",
+        "underTile": [
+          1,
+          6
+        ],
+        "connectGroup": [
+          "desert",
+          "d"
+        ],
+        "passable": true,
+        "biome": "desert"
+      },
+      "^": {
+        "tile": [
+          0,
           3
         ],
+        "autotile": "floor",
+        "underChar": ".",
+        "connectGroup": [
+          "mountain",
+          "^",
+          "m"
+        ],
+        "connectTo": [
+          "V",
+          "F",
+          "c",
+          "M",
+          "m"
+        ],
         "passable": false,
-        "biome": "sea"
+        "biome": "mountain",
+        "castShadow": true
       },
-      "F": {
+      "m": {
+        "tile": [
+          0,
+          3
+        ],
+        "autotile": "floor",
+        "underTile": [
+          2,
+          6
+        ],
+        "connectGroup": [
+          "mountain",
+          "^",
+          "m"
+        ],
+        "connectTo": [
+          "V",
+          "F",
+          "c",
+          "M",
+          "^"
+        ],
+        "passable": false,
+        "biome": "mountain",
+        "castShadow": true
+      },
+      "w": {
         "tile": [
           2,
           3
         ],
-        "tileset": "mine_autotile",
+        "autotile": "floor",
+        "underChar": ".",
+        "connectGroup": [
+          "wasteland",
+          "w"
+        ],
+        "connectTo": [
+          "a",
+          "P",
+          "p",
+          "R",
+          "k",
+          "g",
+          "L",
+          "V",
+          "m",
+          "H",
+          "B",
+          "o",
+          "c",
+          "M"
+        ],
+        "passable": true,
+        "biome": "wasteland"
+      },
+      "a": {
+        "tile": [
+          4,
+          3
+        ],
+        "autotile": "floor",
+        "underTile": [
+          2,
+          6
+        ],
+        "connectGroup": [
+          "ash",
+          "a"
+        ],
+        "connectTo": [
+          "P",
+          "p",
+          "g",
+          "L",
+          "V",
+          "H",
+          "B",
+          "o",
+          "c",
+          "M"
+        ],
+        "passable": true,
+        "biome": "volcano"
+      },
+      "V": {
+        "tile": [
+          6,
+          3
+        ],
+        "autotile": "floor",
+        "underTile": [
+          3,
+          6
+        ],
+        "connectGroup": [
+          "volc_mtn",
+          "V"
+        ],
+        "connectTo": [
+          "^",
+          "m",
+          "c",
+          "M"
+        ],
+        "passable": false,
+        "biome": "mountain",
+        "castShadow": true
+      },
+      "L": {
+        "tile": [
+          8,
+          3
+        ],
+        "autotile": "floor",
+        "underTile": [
+          3,
+          6
+        ],
+        "connectGroup": [
+          "lava",
+          "L"
+        ],
+        "connectTo": [
+          "c",
+          "M",
+          "H",
+          "B",
+          "~"
+        ],
+        "autoBlend": false,
+        "passable": false,
+        "biome": "volcano",
+        "castShadow": false,
+        "light": {
+          "radius": 88,
+          "alpha": 0.24,
+          "color": "#ff5522",
+          "flicker": true
+        }
+      },
+      "P": {
+        "tile": [
+          10,
+          3
+        ],
+        "autotile": "floor",
+        "underTile": [
+          3,
+          6
+        ],
+        "connectGroup": [
+          "trail",
+          "P",
+          "p"
+        ],
+        "connectTo": [
+          "=",
+          "H",
+          "B",
+          "p"
+        ],
+        "passable": true,
+        "biome": "volcano"
+      },
+      "p": {
+        "tile": [
+          10,
+          3
+        ],
+        "autotile": "floor",
+        "underTile": [
+          2,
+          6
+        ],
+        "connectGroup": [
+          "trail",
+          "P",
+          "p"
+        ],
+        "connectTo": [
+          "=",
+          "H",
+          "B",
+          "P"
+        ],
+        "passable": true,
+        "biome": "wasteland"
+      },
+      "b": {
+        "tile": [
+          6,
+          6
+        ],
+        "underTile": [
+          4,
+          6
+        ],
+        "connectGroup": [
+          "bridge_h",
+          "b"
+        ],
+        "connectTo": [
+          "=",
+          "r",
+          "~"
+        ],
+        "passable": true,
+        "biome": "grass"
+      },
+      "v": {
+        "tile": [
+          7,
+          6
+        ],
+        "underTile": [
+          4,
+          6
+        ],
+        "connectGroup": [
+          "bridge_v",
+          "v"
+        ],
+        "connectTo": [
+          "=",
+          "r",
+          "~"
+        ],
+        "passable": true,
+        "biome": "grass"
+      },
+      "H": {
+        "tile": [
+          8,
+          6
+        ],
+        "underTile": [
+          1,
+          8
+        ],
+        "connectGroup": [
+          "lava_bridge_v",
+          "H"
+        ],
+        "connectTo": [
+          "P",
+          "p",
+          "L"
+        ],
+        "passable": true,
+        "biome": "volcano"
+      },
+      "B": {
+        "tile": [
+          9,
+          6
+        ],
+        "underTile": [
+          1,
+          8
+        ],
+        "connectGroup": [
+          "lava_bridge_h",
+          "B"
+        ],
+        "connectTo": [
+          "P",
+          "p",
+          "L"
+        ],
+        "passable": true,
+        "biome": "volcano"
+      },
+      "F": {
+        "tile": [
+          10,
+          6
+        ],
         "autotile": "waterfall",
         "connectGroup": [
           "waterfall",
@@ -1101,42 +1445,15 @@
         "biome": "river",
         "castShadow": false
       },
-      "w": {
-        "tile": [
-          0,
-          0
-        ],
-        "tileset": "volcano_ext",
-        "passable": true,
-        "biome": "wasteland",
-        "autoBlend": false
-      },
-      "a": {
-        "tile": [
-          1,
-          0
-        ],
-        "tileset": "volcano_ext",
-        "passable": true,
-        "biome": "volcano",
-        "autoBlend": false
-      },
-      "V": {
-        "tile": [
-          2,
-          0
-        ],
-        "tileset": "volcano_ext",
-        "passable": false,
-        "biome": "mountain",
-        "castShadow": true
-      },
       "c": {
         "tile": [
-          3,
-          0
+          0,
+          7
         ],
-        "tileset": "volcano_ext",
+        "underTile": [
+          3,
+          6
+        ],
         "passable": false,
         "biome": "volcano",
         "castShadow": true,
@@ -1147,89 +1464,13 @@
           "flicker": true
         }
       },
-      "L": {
-        "tile": [
-          0,
-          1
-        ],
-        "tileset": "volcano_ext",
-        "passable": false,
-        "biome": "volcano",
-        "animate": "water",
-        "autoBlend": false,
-        "castShadow": false,
-        "light": {
-          "radius": 88,
-          "alpha": 0.24,
-          "color": "#ff5522",
-          "flicker": true
-        }
-      },
-      "P": {
-        "tile": [
-          1,
-          1
-        ],
-        "tileset": "volcano_ext",
-        "passable": true,
-        "biome": "wasteland",
-        "autoBlend": false
-      },
-      "B": {
-        "tile": [
-          2,
-          1
-        ],
-        "tileset": "volcano_ext",
-        "passable": true,
-        "biome": "volcano",
-        "autoBlend": false
-      },
-      "H": {
-        "tile": [
-          0,
-          3
-        ],
-        "tileset": "volcano_ext",
-        "passable": true,
-        "biome": "volcano",
-        "autoBlend": false
-      },
-      "k": {
-        "tile": [
-          3,
-          1
-        ],
-        "tileset": "volcano_ext",
-        "passable": true,
-        "biome": "wasteland",
-        "autoBlend": false
-      },
-      "g": {
-        "tile": [
-          0,
-          2
-        ],
-        "tileset": "volcano_ext",
-        "passable": true,
-        "biome": "volcano",
-        "autoBlend": false,
-        "light": {
-          "radius": 62,
-          "alpha": 0.16,
-          "color": "#ff6622",
-          "flicker": true
-        }
-      },
       "M": {
         "tile": [
           1,
-          2
+          7
         ],
-        "tileset": "volcano_ext",
         "passable": false,
         "biome": "volcano",
-        "animate": "water",
         "autoBlend": false,
         "castShadow": false,
         "light": {
@@ -1239,26 +1480,72 @@
           "flicker": true
         }
       },
-      "o": {
+      "g": {
         "tile": [
           2,
-          2
+          7
         ],
-        "tileset": "volcano_ext",
+        "passable": true,
+        "biome": "volcano",
+        "light": {
+          "radius": 62,
+          "alpha": 0.16,
+          "color": "#ff6622",
+          "flicker": true
+        }
+      },
+      "o": {
+        "tile": [
+          3,
+          7
+        ],
+        "underTile": [
+          3,
+          6
+        ],
         "passable": false,
         "biome": "volcano",
-        "autoBlend": false,
         "castShadow": false
       },
       "R": {
         "tile": [
-          3,
-          2
+          4,
+          7
         ],
-        "tileset": "volcano_ext",
         "passable": true,
-        "biome": "wasteland",
-        "autoBlend": false
+        "biome": "wasteland"
+      },
+      "k": {
+        "tile": [
+          5,
+          7
+        ],
+        "underTile": [
+          2,
+          6
+        ],
+        "passable": true,
+        "biome": "wasteland"
+      },
+      "i": {
+        "tile": [
+          6,
+          7
+        ],
+        "underTile": [
+          5,
+          6
+        ],
+        "connectGroup": [
+          "islet",
+          "i"
+        ],
+        "connectTo": [
+          "~"
+        ],
+        "passable": false,
+        "biome": "sea",
+        "castShadow": false
       }
     },
     "grid": [
@@ -1284,79 +1571,79 @@
       "~~~~~~~~~~~~~~~~~~~~~^^.....rrrrr^^^^^^^^^....^F^T^^^^^^^^^^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~.TTTTTTTTTTTTTTTTT..ss.sssssssssssssss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~~~~~~~^^^^.T...^F^^^^^^^^^^^^T..^F^....T^^^^^^^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~TTTTTTTTTTTTTTTTTTTTT..sssssssssssssssss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~~~~~^^^^^^^..T.^F^^^^^^^^^^^TT...r......TT^^^^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~TTTTTTTTTTTTTTTTTTTTTTTT.ssssssssssss.ssss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~~~~~^^^^^^^^^^.rr^^^^^^^^^...====b..=====T.T.T^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~s.TTTTTTTTTTTTTTTTTTTTTTTTTTT...sssssssssssssss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~~~^^^^^^^^^^TT.r^^^^^^^^^...==...rr......===.TT^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~.TTTTTTTTTTTTTTTTTTTTTTTTTTTT...s.sssssssssssssssssss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~^^^^^^^^^^.rr^^^^^^^^^...====b..======.T.T^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~s.TTTTTTTTTTTTTTTTTTTTTTTTTTT...sssssssssssssss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~^^^^^^^^^^TT.r^^^^^^^^^...==...rr.....====.TT^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~.TTTTTTTTTTTTTTTTTTTTTTTTTTTT...s.sssssssssssssssssss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~~~^^^^^^^^^....r^^^^^^^^^..==....TrrT......==.TT^^^^^^^^~~~~~~~~~~~~~~~~~~~~..TTTTTTTTTTTTTTTTTTTTTTTTTTTTT..sss.sssssssssssssssssss^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~~^^^^^^^^^^T=Trr^^^^^^^^^..=...^^^^rrr......==TTT^^^^^^^~~~~~~~~~~~~~~~~~~~..TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT....ssssssssssssssssssss^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~~^^^^^^^^TT.=.r^^^^^^^^^^^....T^^^^^^rr..r...==.TT^^^^^^~~~~~~~~~~~~~~~~i~~..TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT....ssssssssssssssssssss^VVVVVV~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~^^^^^^^^^TT=TTr^^^^^^^^^^^^^^^^^^^^^^^rrrrrr..==.T^^^^^^~~~~~~~~~~~~~~~ii~~....TTTTTTTTTTTTTTTTTTTTTTTTTTTTT...ssssssssssssssssssss^^VVVVVV~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~^^^^^^^^^^T=T^r^^^^^^^^^^^^^^^^^^^^^^^rrrrrr...=..^^^^^^~~~~~~~~~~~~~~~~i~~~....TTTTTTTTTTTTTTTTTTTTTTTTTTTT.s.ssss.ssssssssssssss^^^VVVVVVV~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~^^^^^^^^TT==.r^^^^^^^^^^^....T^^^^^^rr..r...==.TT^^^^^^~~~~~~~~~~~~~~~~i~~..TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT....ssssssssssssssssssss^VVVVVV~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~^^^^^^^^^TT==Tr^^^^^^^^^^^^^^^^^^^^^^^rrrrrr..==.T^^^^^^~~~~~~~~~~~~~~~ii~~....TTTTTTTTTTTTTTTTTTTTTTTTTTTTT...ssssssssssssssssssss^^VVVVVV~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~^^^^^^^^^^T=T^r^^^^^^^^^^^^^^^^^^^^^^^rrrrrr..==..^^^^^^~~~~~~~~~~~~~~~~i~~~....TTTTTTTTTTTTTTTTTTTTTTTTTTTT.s.ssss.ssssssssssssss^^^VVVVVVV~~~~~~~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~^^^^^^^^^^...Trr^^^^^^^^^^^^^^^^^^^^^^^rrrrr..==..^^^^^~~~~~~~~~~~~~~~~~~~~~.....^^TTTTTTTTTTTTTTTTTTTTTTTTTssssss..ssssssssssssss^^^VVVVVVVVV~~~~~VV~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~^^^^^^^^^TT...rrrr^^^^^^^^^^^^^^^^^^^^^^Frr......^^^^~~~~~~~~~~~~~~~~~~~~~~s.....^TTTTTTTTTTTTTTTTTTTTTTTT.ssssssssssssssssssss^^^^^^VVVVVVVVV~~~~~VV~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~^^^^^^^^T^T=.rrrrr^^^^^^^^^^^^^^^^^^^^^rF....===.^^^~~~~~~~~~~~~~~~~~~~~~~~~ssT.ss..TTTTTTTTTTTTTTTTTTT^T.ssssssssssssssssT...s^^^^VVVVVVVVVVVV~~~~VV~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~~~^^^^^^TTT.=rrrrr^^^^^^^^^^^^^^^^^^^^rrr...==.=.T.^~~~~~~~~~~~~~~~~~~~~~~~~~~~~ssss.TTTTTTTTT.TTTTTTTTT...sss.sssssssssss.....^^^^^VVVVVVVVVVVVV~~VV~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~^^^^^^^^^TT...rrrr^^^^^^^^^^^^^^^^^^^^^^Frr...==.^^^^~~~~~~~~~~~~~~~~~~~~~~s.....^TTTTTTTTTTTTTTTTTTTTTTTT.ssssssssssssssssssss^^^^^^VVVVVVVVV~~~~~VV~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~^^^^^^^^T^T==rrrrr^^^^^^^^^^^^^^^^^^^^^rF....===.^^^~~~~~~~~~~~~~~~~~~~~~~~~ssT.ss..TTTTTTTTTTTTTTTTTTT^T.ssssssssssssssssT...s^^^^VVVVVVVVVVVV~~~~VV~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~^^^^^^TTT==rrrrr^^^^^^^^^^^^^^^^^^^^rrr...====.T.^~~~~~~~~~~~~~~~~~~~~~~~~~~~~ssss.TTTTTTTTT.TTTTTTTTT...sss.sssssssssss.....^^^^^VVVVVVVVVVVVV~~VV~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~~~^^^^^^TT....rrrrr^^^^^^^^^^^^^^^^^^rrT^^^==......T~~~~~~~~~~~~~~~~~~~~~~~~~~~~~sss.TTTTTTTTT..TTTTTTTT..sssssssssssssss......^VV^^VVVVVVVVVVVVVVVVVV~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~~~^^^^^^^T........r^^^T^^^^^^^^^TTTT.r.T===..^....=T^^~~~~~~~~~~~~~~~~~~~~~~~~~~~sssTTTTTTTTTTT..TTTT........sssssss.s.sTTTTTT^VVV^^^VVVVVVVVVVVVVVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~i~~~~^^^^^.T.====...r.TT.T^^^^^TTTT..==b.==.TT^^.^TT..T^^~~~~~~~~~~~~~~~~~~~~~~~~~~~sss.....T.TT....TT...........ssss.ssTTTTTTTVVVVV^VVVVVVVVVVVVVVVVVVVVV~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~ii~~^^^^^^T===TT=.=.b==..TTTTTTTTT====Tr^^^^^^^^T.^.=.T^^~~~~~~~~~~~~~~~~~~~~~~~~~~~ssss=...............T..........sTTTTTTTTTTTTT^V^^VVVVVVVVVVcVVVVVVVVVVV~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~ii~TT.^^^T==^^^^^..Tr..==..T.TT.T==TTT^F^^^^^^^.T^^T=.T^^^~~~~~~~~~~~~~~~~~~~~~~~~~~ssss.....................T....TTTTTTTTTTTTTTT^^^VVVVVVVVVVVMVVVVVVVVVVVVV~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~TT=.^^^.=T^^^^^.T^F^TT==..T.....^^^^^F^^^^^^^^^^T..=TT^^~~~~~~~~~~~~~~~~~~~~~~~~~~ssss............^.............TTTTTTTTTTTTTVVVV^VV^VVVVVVVVLLVVaaaVVVVVVVV~~~~~~~~~~",
-      "~~~~~~~~~~~~~~^T=.T^T=TT^^^^^^^^F^TTT.====.==^^^^^rr^^^^^^^TTTTT.=.TT^~~~~~~~~~~~~~~~~~~~~~~~~~~sss..........^=.^..^^..^^.....TTTTTTTTTTTTVVVVVV^VV^VVVVVVVVVVaaaaaaaVVVVVV~~~~~~~~~",
-      "~~~~~~~~~~~~~^^T.=TTT==TTT^^^^^^rrr^TTTTTT..TT^T^^r^^^^^^^^TTT...=TT^^^~~~~~~~~~~~~~~~~~~~~~~~~~ss........^..^=........^^....TTTTTTTTTTTTV^^^^VVV^VVVVVVVVVaaggaaaaaaVVVVV~~~~~~~~~~",
-      "~~~~~~~~~~~~~^^^T..T..==TTT^^^^^^^rr^^TTTTTT.TTTT.r^^^^^^^^^TTT.T.TT^^^^~~~~~~~~~~~~~~~~~~~~~~~~ss........^^..==......^.......TTTTTTTTTTV^^^^^^V^^^VVVVVVVVaaagPPPPaaVVVVV^~~~~~~~~~",
-      "~~~~~~~~~~~~~^^^TT=..=.==TTTT^^^^^^rr^^^^^^TT...Trr^^^^^^^^^^TT.TTT^^^^^~~~~~~~~~~~~~~~~~~~~~~~sss......^....^.=......^..^....TTTTTTTTTTTT^^^^^V^^VVVVVVVVaaaPPPaaPaVVVVVV^~~~~~~~~~",
-      "~~~~~~~~~~~~^^^^^T.TT=..==TTTT^^^^^^rrr^^^TTT....r^^^^^^^^^^^TTTTT^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~ss.....^^^..^^.=....T.........TTTTTTTTTTTT^^^^^^^^VVVVVVVVaagPaaaagVVVVVVV~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~^^^^^^^T........r^^^T^^^^^^^^^TTTT.r.T====.^....=T^^~~~~~~~~~~~~~~~~~~~~~~~~~~~sssTTTTTTTTTTT..TTTT........sssssss.s.sTTTTTT^VVV^^^VVVVVVVVVVVVVVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~i~~~~^^^^^.T.====...r.TT.T^^^^^TTTT..==b===.TT^^.^TT=.T^^~~~~~~~~~~~~~~~~~~~~~~~~~~~sss.....T.TT....TT...........ssss.ssTTTTTTTVVVVV^VVVVVVVVVVVVVVVVVVVVV~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~ii~~^^^^^^T===TT====b===.TTTTTTTTT====Tr^^^^^^^^T.^.=.T^^~~~~~~~~~~~~~~~~~~~~~~~~~~~ssss................T..........sTTTTTTTTTTTTT^V^^VVVVVVVVVVcVVVVVVVVVVV~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~ii~TT.^^^T==^^^^^..Tr.===..T.TT.T==TTT^F^^^^^^^.T^^T==T^^^~~~~~~~~~~~~~~~~~~~~~~~~~~ssss.....................T....TTTTTTTTTTTTTTT^^^VVVVVVVVVVVMVVVVVVVVVVVVV~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~TT=.^^^==T^^^^^.T^F^TT===.T.....^^^^^F^^^^^^^^^^T.==TT^^~~~~~~~~~~~~~~~~~~~~~~~~~~ssss............^.............TTTTTTTTTTTTTVVVV^VV^VVVVVVVVLLVVaaaVVVVVVVV~~~~~~~~~~",
+      "~~~~~~~~~~~~~~^T==T^T==T^^^^^^^^F^TTT========^^^^^rr^^^^^^^TTTTT.=.TT^~~~~~~~~~~~~~~~~~~~~~~~~~~sss..........^=.^..^^..^^.....TTTTTTTTTTTTVVVVVV^VV^VVVVVVVVVVaaaaaaaVVVVVV~~~~~~~~~",
+      "~~~~~~~~~~~~~^^T==TTT==TTT^^^^^^rrr^TTTTTT..TT^T^^r^^^^^^^^TTT...=TT^^^~~~~~~~~~~~~~~~~~~~~~~~~~ss........^..^=........^^....TTTTTTTTTTTTV^^^^VVV^VVVVVVVVVaaggaaaaaaVVVVV~~~~~~~~~~",
+      "~~~~~~~~~~~~~^^^T..T.===TTT^^^^^^^rr^^TTTTTT.TTTT.r^^^^^^^^^TTT.T.TT^^^^~~~~~~~~~~~~~~~~~~~~~~~~ss........^^..==......^.......TTTTTTTTTTV^^^^^^V^^^VVVVVVVVaaagPPPPaaVVVVV^~~~~~~~~~",
+      "~~~~~~~~~~~~~^^^TT...====TTTT^^^^^^rr^^^^^^TT...Trr^^^^^^^^^^TT.TTT^^^^^~~~~~~~~~~~~~~~~~~~~~~~sss......^....^.=......^..^....TTTTTTTTTTTT^^^^^V^^VVVVVVVVaaaPPPaaPaVVVVVV^~~~~~~~~~",
+      "~~~~~~~~~~~~^^^^^T.TT=..==TTTT^^^^^^rrr^^^TTT....r^^^^^^^^^^^TTTTT^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~ss.....^^^..^^.=....T.........TTTTTTTTTTTT^^^^^^^^VVVVVVVVaagPPaaagVVVVVVV~~~~~~~~~~",
       "~~~~~~~~~~~~^^^^^TTTTTTTT==TTTT^^^^^^^rrrr^TT^^^^r^^^^^^^^^^TTTTT^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~ssss....^...^...==..............TTTTTTTTTT^^^^^^^VVVVVVVVcVVogPPaoaaVVVVVVV~~~~~~~~~~",
-      "~~~~~~~~~~~^^^^^^^^^^TTTTT=.TTTT^^^^^^^^^rrrr^^^rr^^^^^^^^^^^T^T^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~sssss....^........=........^.......TTTTTTT^^^^^^FVVVVVVVVVMVVVggPgaVVVVVVVV~~~~~~~~~~~",
-      "~~~~~~~~~~~TTTTT^T^^^^^^TTT=..TTTT^^^^^^^^^Trrrrrrr^^^^^^^^^^T^^^^^^=^^^^^~~~~~~~~~~~~~~~~~~~~~sss.......^....^.=.................TTTTTTT.^^^VF^VVVVVVVVMVVVaaPaaVVVVVVVV~~~~~~~~~~~",
-      "~~~~~~~~~~~TTTTTTTT^^^^^TTTT===TTT^^^^^^^^TTT..rrrrTTTTTT^^^^TT^^^^^TT^^^^^^~~~~~~~~~~~~~~~~~~~~ss.........T..^.=.....................^^.^V^rrrVVVVVVVVVLLVVLLHLLVVVVVVV~~~~~~~~~~~~",
-      "~~~~~~~~~~~TTTTTTTT^^^^^^^^TTT===TT^^^^^^^T^TT..rrTT^^^TT=^^TTTT^^^^^T^^^^s.s~~~~~~~~~~~~~~~~~~~~~r.......^^....==...........^.^.r....^^rrrrrrV^VVVVVVVVLLLLLaPaLLLVVVV~~~~~~~~~~~~~",
-      "~~~~~~~~~~~^TT.TT^T^^^TT^^^^^^TT=.=TT^^^T^TTT.TTTr^TT^^T^T^^TTT^^^^^TTT^^TT^.ss~~~~~~~~~~ssss~~~~~~~rrrrrrr......=...........rrrrrrrrrrrrrrVVVVVVVVVVVVVVaaaaaPaVVLLLL~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~^TTTTTTT^TTTT^^^^^^^TTT===TTTTTTTT...Tr^^TTTTTT^^TT^^^^^^TTTT^Ts.sssssssss~ssssssss.s~~~~~~~~rrrrrrrrrbrrrrrrrrrrrrrrrr.......VVVVVVVVVVVgaaaaaaaPPPaaaVVL~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~TTTTTTTTTTTTTTTTT^^TTTTTT====TTTTTTT.Tr^TTTTT.T^TTTTTTT^^^TT^TT.s.sssssssssssssss.....TT.TTT~~~~~~~~~rbrrrrrrrrrrrr..TTT..^VVVVVVVVVVVVVPPPPaaaPPPaaaVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~T...TTTTTTTTTTTTTT..^TT.^..^^T=.==......rr..TTTTTTTTTTT.^..^TTTTTT...sssssssssss.s..TTT...TT...~~~TT~~~^brrrrrrrr..T..TTT.TT^.VVVVVVVVVVVVgaaPPaPPaaaaaVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~.....TTTTTTTTTTTTTTT^TTT^TT..T^^^====...rr.=.TTTTTTTTTT.TT^TTTTTTTT.s.ssssssss..TTTTTTTTTTTTTT........T.=........TTTTTTTTT.....VVVVVVVVVVVVVgagPPaaaoaVVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~.......TTTTTTTTTTTTT^TTTTTTT.=.^^^^^====bb===.TT..TTTTTTTTTT.TTTTT..=..===s..sTTTTTTTTTTTTTTTTTT........=.......TTTTTTTTTTT..TVVVVVVVVVVVVVVVaaaPPaaaVVVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~........T.TTTTTTTTTTTTTTTTTT.=.^^^^==..==rr====T...TTTTTTTTTTTTTTT...====....TTTTTTTTTTTTTTTTTTT..TT...==...TT.TTTTTTTTTTTTT.^VVVVVVVVVVVVcVagagaPPaaaVVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~ss..T...TT..TTTTTTTTTT.........T^==......rr.==..=....T.TTTT.TTTT..TTT.==....TTTTTTTTTTTTTTTTTTTTT......==.......TTTTTT^TTTTTT^^^^^^V^VVVVVMVagagoaPaVVVVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~.^..TTT.....TTTTTTTT......=...=........rr...========...T...TTT..TTT.......TTTTTTTTTTTTTTTTTTTTTT.....==............TTTTTTTTT^^^^^^V^^VVVMVgaagaaPaVVVVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~s..........TTTTTT........====..........rr........T.........TTT.TT...T....TTTTTTTTTTTTTTTTTTTTTTT....==............TTTTTTTTT^^^^^^^VVVVVLLLgawaaPaaVVVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~.........TTTT.TTT........==..T..^...T.rr.......TTTT..==....TTT...........TTTTTTTTTTTTTTTTTTTTT....===............TTTTTTTT^^^^^^^V^VVggLLLLVVwLHLLLVVVVVV~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~..........TTT.....T...........T..T....rr........TTT....===.............TT.TTTTTTTTTTTTTTTTTTT....==.=.....TT......TTTTTTTT^^^^^^VVVaaPgLLLLLLLPRRLLLVLVV~~~~~i~~~~~~~~~",
-      "~~~~~~~~~~~~..^^........TT.....TT..T..........^....rr.........TT....=======..=.....TTTTTTTTTTTTTTTTTTTTTT...===.==.....TT........TTTT^^^^^^^VVVVaaPaVVVVVRRPwRRVLLLLL~~~~iii~~~~~~~~",
-      "~~~~~~~~~~~..TT^....^^.T......TTT..............^...rr............TTTT...=======....TTTT.TTTTTTTTTTTTTTT....=.TT.==......TT.......TTTTT^^^^^^VVVVaPwwVwoawwRRPwwVVVVV~~~~~iii~~~~~~~~",
-      "~~~~~~~~~T...TTT.^.^TT^.........T............T.....rrr..........TTTTTT...=========.......TTTTTTTTTTTT...=....===...............=.TTTT^^^^^^^^^VVwPaRawwawwPPPPR^VV^^~~~~iiiii~~~~~~~",
-      "~~~~~~~~T...TTT.TTTTTTT^T..........................rrr........TTTTTTTTTT..==....==========TTTTTTTT=.....=....=...TTTT...........TTTT^^^^^^^^^V^VRwPRPPPPPPPRwPwwVVVV~~~iiiiii~~~~~~~",
-      "~~~~~~~~^...TTTT.TTTTTT.....T.^^TT=...........^...^rrr........TTTT.TTTTT..=...=================.===.....====....TTTTTTTTTTTTTTTTTTTT^^^^^^^^^V^wwwPPPwRwwwwwRwPwwVVV~~~iiiiiii~~~~~~",
-      "~~~~~~~~^^...TTT..TTTTT..^..^^^TTT.=.........^TT...rrrTTTTTT.....TTT.TT..=.T===.TT..TTTTT======..=...........TT......TTTTTTTTTTTTTTT^^^^^^^^VVRRRPPRRRRRwRwRwRwPR^^V~~~iiiiiii~~~~~~",
-      "~~~~~~~~~s....T........T....TTTT.==.........^......rrrTTTTTTT.....^TT..==..=.TTT..TTTTTTTT...=..............TTT......TTTTTTTTTTTTTT^^^^^^^^^V^wwPPRRRwRV^RwwwwwPwVVV~~~~iiii~~~~~~~~",
-      "~~~~~~~~~~.............TT.TTTTT..=..........T....T.rrrTTTTTTTT..T^TTssddTT=T.TT...TTTTT.TTTT..s.dds..s.....TTTTTTs.ss.TTTTTTTT..TT^^^^^^^^^^VVwRPRRRR^V^VVwwwwwP~~~~~~~~~iii~~~~~~~~",
-      "~~~~~~~~~...................TT.===........^^T......rrr..TTTTTT..TTT.s.sds.TTT.....TT.TT..TTT..ss.dd.sss...sT.TT.ddd...TTTTTTTTTTTT^^^^^^^^^^VVVwPRRRRV^V^^V^w^wP~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~s..TT.................=.=.........^T......T.rr^..TTTTTT.....TTss..TTT..s..Ts...ss.TT.s.s.Tsdds.s.TTsTdddddd.TsssTTTTTTTTT^^^^^^^^^^^VVVRPPwRRR^V^^^^^^ww~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~s..TT..........................T............rrr...TTTT.....T.ssss..T.T..s.ssss..ddssss..s.s=ds....TTdddddddddddddTTTTTT..^^^^^^^^^^^^^^wRPwRRwwwwV^^^^V^^~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~ss.....................=..T.T.TTTTTTT....TT..rrr...........T=sdTT.....TTTsTTdddddddssssss..sd=ssTsssss.dddd^d^^ddssTTTT^.^^^^^^^^^^^^^VRRPPRwRwR^^^V^^^^^V~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~........................TTTTTTTTTTTTTT......^rr.^.......s.=TddT.......dddssdddddddddddddsssddss.sdds^^s.^^^^^ddddddsT^^^^^^^^^^F^^^^VVVRRPPPPwkV^^V^^^^V^^~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~sss.........TTT.......TTTTTTTTTTTTTTTT......rrr.....TTssssddss.....ssddddddddddddddddddddddddddddd^^^^^^^^^^^^sddd^^^^^^^^^^^^F^^^^V^^RRRwRPPP^^^^^^V^^^V^~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~s........T...TTT......TTTTTTTTTTTTTTTTT......rrr.....ssddd.ss....s...s.ddddddddddddddddddddddddd.s^^^^^^^^^^^^ddd.TT^^^^^^^^^^rV^^VV^^^V^RRwwPP^w^V^^V^^VV~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~sssss....^........=...TTTTTTTTTTTTTTTTTT......rrr...=ddd.ss.s.s.s..s...dddddddddddddddddddddddddddsss..^^^^^^^dsTTTT^^^^^^^^^rrVVVV^V^V^^V^V^^PPww^^V^^V^^~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~sssssTT.^^T.......=.TTTTTTTTTTTTTTTTTTTT......rrr====d.......s.ddddddsssddddddsdddddddddddddddddddddssss^^^^^d^T^^T^^^^^^^^^^rr^^^^^^^TTTTwwwwwPPwwwwwww^^~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~sssss..T...........TTTTTTTTTTTTTTT^TTTT.....==bbb^........s.ddddddddsdddddddddddddddddddddddddddddddddd.^^d^ddsTTT^^T^^^^^^rr^^^^^^^TwTTTTwwwwwPwwTwwww^~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~^^^^^^^^^^TTTTT==TTTT^^^^^^^^^rrrr^^^rr^^^^^^^^^^^T^T^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~sssss....^........=........^.......TTTTTTT^^^^^^FVVVVVVVVVMVVVggPgaVVVVVVVV~~~~~~~~~~~",
+      "~~~~~~~~~~~TTTTT^T^^^^^^TT===.TTTT^^^^^^^^^Trrrrrrr^^^^^^^^^^T^^^^^^T^^^^^~~~~~~~~~~~~~~~~~~~~~sss.......^....^.=.................TTTTTTT.^^^VF^VVVVVVVVMVVVaaPaaVVVVVVVV~~~~~~~~~~~",
+      "~~~~~~~~~~~TTTTTTTT^^^^^TTT====TTT^^^^^^^^TTT..rrrrTTTTTT^^^^TT^^^^^TT^^^^^^~~~~~~~~~~~~~~~~~~~~ss.........T..^.=.....................^^.^V^rrrVVVVVVVVVLLVVLLHLLVVVVVVV~~~~~~~~~~~~",
+      "~~~~~~~~~~~TTTTTTTT^^^^^^^^TTT===TT^^^^^^^T^TT..rrTT^^^TTT^^TTTT^^^^^T^^^^s.s~~~~~~~~~~~~~~~~~~~~~r.......^^....==...........^.^.r....^^rrrrrrV^VVVVVVVVLLLLLaPaLLLVVVV~~~~~~~~~~~~~",
+      "~~~~~~~~~~~^TT.TT^T^^^TT^^^^^^TT===TT^^^T^TTT.TTTr^TT^^T^T^^TTT^^^^^TTT^^TT^.ss~~~~~~~~~~ssss~~~~~~~rrrrrrr......=...........rrrrrrrrrrrrrrVVVVVVVVVVVVVVaaaaaPaVVLLLL~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~^TTTTTTT^TTTT^^^^^^^TTT===TTTTTTTT...Tr^^TTTTTT^^TT^^^^^^TTTT^Ts.sssssssss~ssssssss.s~~~~~~~~rrrrrrrrrvrrrrrrrrrrrrrrrr.......VVVVVVVVVVVgaaaaaaaPPPaaaVVL~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~TTTTTTTTTTTTTTTTT^^TTTTTT====TTTTTTT.Tr^TTTTT.T^TTTTTTT^^^TT^TT.s.sssssssssssssss.....TT.TTT~~~~~~~~~rvrrrrrrrrrrrr..TTT..^VVVVVVVVVVVVVPPPPaaaPPPaaaVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~T...TTTTTTTTTTTTTT..^TT.^..^^T====......rr..TTTTTTTTTTT.^..^TTTTTT...sssssssssss.s..TTT...TT...~~~TT~~~^vrrrrrrrr..T..TTT.TT^.VVVVVVVVVVVVgaaPPPPPaaaaaVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~.....TTTTTTTTTTTTTTT^TTT^TT..T^^^====...rr.=.TTTTTTTTTT.TT^TTTTTTTT.s.ssssssss..TTTTTTTTTTTTTT........T.=........TTTTTTTTT.....VVVVVVVVVVVVVgagPPPaaoaVVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~.......TTTTTTTTTTTTT^TTTTTTT.=.^^^^^====bb===.TT..TTTTTTTTTT.TTTTT..======s..sTTTTTTTTTTTTTTTTTT........=.......TTTTTTTTTTT..TVVVVVVVVVVVVVVVaaaPPaaaVVVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~........T.TTTTTTTTTTTTTTTTTT.=.^^^^==..==rr====T...TTTTTTTTTTTTTTT..=====....TTTTTTTTTTTTTTTTTTT..TT...==...TT.TTTTTTTTTTTTT.^VVVVVVVVVVVVcVagagaPPaaaVVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~ss..T...TT..TTTTTTTTTT.........T^===.....rr.=====....T.TTTT.TTTT..TTT.==....TTTTTTTTTTTTTTTTTTTTT......==.......TTTTTT^TTTTTT^^^^^^V^VVVVVMVagagoaPaVVVVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~.^..TTT.....TTTTTTTT......=..===.......rr..=========...T...TTT..TTT.......TTTTTTTTTTTTTTTTTTTTTT.....==............TTTTTTTTT^^^^^^V^^VVVMVgaagaaPaVVVVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~s..........TTTTTT........=====.........rr........T.........TTT.TT...T....TTTTTTTTTTTTTTTTTTTTTTT....==............TTTTTTTTT^^^^^^^VVVVVLLLgawaaPaaVVVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~.........TTTT.TTT........==..T..^...T.rr.......TTTT..===...TTT...........TTTTTTTTTTTTTTTTTTTTT....===............TTTTTTTT^^^^^^^V^VVggLLLLVVwLHLLLVVVVVV~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~..........TTT.....T...........T..T....rr........TTT...====.............TT.TTTTTTTTTTTTTTTTTTT....====.....TT......TTTTTTTT^^^^^^VVVaaPgLLLLLLLPRRLLLVLVV~~~~~i~~~~~~~~~",
+      "~~~~~~~~~~~~..^^........TT.....TT..T..........^....rr.........TT....=======..=.....TTTTTTTTTTTTTTTTTTTTTT..=======.....TT........TTTT^^^^^^^VVVVaaPaVVVVVRRpwRRVLLLLL~~~~iii~~~~~~~~",
+      "~~~~~~~~~~~..TT^....^^.T......TTT..............^...rr............TTTT...=======....TTTT.TTTTTTTTTTTTTTT....=======......TT.......TTTTT^^^^^^VVVVaPwwVwoawwRppwwVVVVV~~~~~iii~~~~~~~~",
+      "~~~~~~~~~T...TTT.^.^TT^.........T............T.....rrr..........TTTTTT...=========.......TTTTTTTTTTTT...=....====................TTTT^^^^^^^^mVVwpaRawwawwppppRmVVmm~~~~iiiii~~~~~~~",
+      "~~~~~~~~T...TTT.TTTTTTT^T..........................rrr........TTTTTTTTTT.===..============TTTTTTTT=.....=....=...TTTT...........TTTT^^^^^^^^^VmVRwpPpppppppRwpwwVVVV~~~iiiiii~~~~~~~",
+      "~~~~~~~~^...TTTT.TTTTTT.....T.^^TT==..........^...^rrr........TTTT.TTTTT.===..=====================.....====....TTTTTTTTTTTTTTTTTTTT^^^^^^^^^VmwwwpppwRwwwwwRwpwwVVV~~~iiiiiii~~~~~~",
+      "~~~~~~~~^^...TTT..TTTTT..^..^^^TTT==.........^TT...rrrTTTTTT.....TTT.TT.=======.TT..TTTTT======..=...........TT......TTTTTTTTTTTTTTT^^^^^^^^VVRRRppRRRRRwRwRwRwpRmmV~~~iiiiiii~~~~~~",
+      "~~~~~~~~~s....T........T....TTTT.===........^......rrrTTTTTTT.....^TT..======TTT..TTTTTTTT...=..............TTT......TTTTTTTTTTTTTT^^^^^^^^^VmwwppRRRwRVmRwwwwwpwVVV~~~~iiii~~~~~~~~",
+      "~~~~~~~~~~.............TT.TTTTT..=..........T....T.rrrTTTTTTTT..T^TTssddTT==.TT...TTTTT.TTTT..s.dds..s.....TTTTTTs.ss.TTTTTTTT..TT^^^^^^^^^^VVwRpRRRRmVmVVwwwwwp~~~~~~~~~iii~~~~~~~~",
+      "~~~~~~~~~...................TT====........^^T......rrr..TTTTTT..TTT.s.sds.TTT.....TT.TT..TTT..ss.dd.sss...sT.TT.ddd...TTTTTTTTTTTT^^^^^^^^^^VVVwpRRRRVmVmmVmwmwp~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~s..TT.................===.........^T......T.rr^..TTTTTT.....TTss..TTT..s..Ts...ss.TT.s.s.Tsdds.s.TTsTdddddd.TsssTTTTTTTTT^^^^^^^^^^^VVVRppwRRRmVmmm^mmww~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~s..TT..................=.......T............rrr...TTTT.....T.ssss..T.T..s.ssss..ddssss..s.sdds....TTdddddddddddddTTTTTT..^^^^^^^^^^^^mmwRpwRRwwwwVmm^mVm^~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~ss.....................=..T.T.TTTTTTT....TT..rrr...........==sdTT.....TTTsTTdddddddssssss..sdsssTsssss.dddd^d^^ddssTTTT^.^^^^^^^^^^^^mVRRppRwRwRmmmVm^m^mV~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~........................TTTTTTTTTTTTTT......^rr.^.......s.==ddT.......dddssdddddddddddddsssddss.sdds^^s.^^^^^ddddddsT^^^^^^^^^^F^^^^VVVRRppppwkVmmVm^mmVmm~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~sss.........TTT.......TTTTTTTTTTTTTTTT......rrr.....TTssssddss.....ssddddddddddddddddddddddddddddd^^^^^^^^^^^^sddd^^^^^^^^^^^^F^^^^VmmRRRwRpppm^mmmmVmmmVm~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~s........T...TTT......TTTTTTTTTTTTTTTTT......rrr.....ssddd.ss....s...s.ddddddddddddddddddddddddd.s^^^^^^^^^^^^ddd.TT^^^^^^^^^^rV^^VVm^mVmRRwwppmwmVmmVmmVV~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~sssss....^........=...TTTTTTTTTTTTTTTTTT......rrr...=ddd.ss.s.s.s..s...dddddddddddddddddddddddddddsss..^^^^^^^dsTTTT^^^^^^^^^rrVVVVmVmV^^VmVmmppwwmmVmmVmm~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~sssssTT.^^T.......=.TTTTTTTTTTTTTTTTTTTT......rrr====d.......s.ddddddsssddddddsdddddddddddddddddddddssss^^^^^d^T^^T^^^^^^^^^^rr^^^^^^^TTTTwwwwwppwwwwwww^^~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~sssss..T...........TTTTTTTTTTTTTTT^TTTT.....==bbb^........s.ddddddddsdddddddddddddddddddddddddddddddddd.^^d^ddsTTT^^T^^^^^^rr^^^^^^^TwTTTTwwwwwpwwTwwww^~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~sssss.TT...........TTTTTTTTTTTTTTTT.TT....===.^rrr....TTTssddddddddddddddddddddddddddddddddddddddddd.dddd^d^dsTTTTTT..^^^^^rr^^^^^^^^TTTTTTTwwwwwTwTww^^~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~sssss.............TTTTTTTTTTTTTTT.TTT...===....rrrs..TTTT.ssssddddddddddddddddddsddddddd^d.dddddddddssddsddddsTTTTTTT..^^^^rr^^^^^^^^TTTTTTwwwwwwTwT.w^~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~ssss....T.....=..TTTTTTTTTTTTTTTTTTTT===......Trrr..TTTs.ssd.ddddddddddddssddddddddddd.^^^^dddddddddddd.s.ddTTTTTTTT.^^^^rrr^^^^^^TwwTTTTTTTTT..TTw..~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~ssss....TTTT..=..TTTTTTTTTT...T.TT====.........srr..TT.ssddddddddddddddddd.ddddddddddd^^^^sddddddddddddssssdsTTTTTTTTTTT.rr..T^^^^TTTTTTTTTTTTTTw.TT..~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~sssss....TTT..==.TTTTTTTTT.=..T====TT..........srrr...TTddddddddddddddddddsddddddddss.^^^ssdTTddddddddds.ss.dsTTTTTTTTTT.rr^T^^^^TTTTTTTTTTTTTTTTT..T..T~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~sssss=..T....T.=...TTTTTTT=.T====TTTTT...........rrrs.ss.dddddddddddddddddsddddddddsss..^.ddddsddddddddddd.sssdsTTTTTTTT.rrr..^^^TTTT^TTTTTTTTTTTTT......~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~sssss....TTT..==.TTTTTTTTT.==.T====TT..........srrr...TTddddddddddddddddddsddddddddss.^^^ssdTTddddddddds.ss.dsTTTTTTTTTT.rr^T^^^^TTTTTTTTTTTTTTTTT..T..T~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~sssss...T....T.=...TTTTTTT=======TTTTT...........rrrs.ss.dddddddddddddddddsddddddddsss..^.ddddsddddddddddd.sssdsTTTTTTTT.rrr..^^^TTTT^TTTTTTTTTTTTT......~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~sss.TT..TTTT...=.....TTTT...TTTTTTTT.........TT..Trrrssddddddddddddddddsdddddddddddds.ssddddsddddTTdddddddd.dsdsTTTTTTT^^rrT.^^TTTTT^T^TTTTTTTTTTTTTT....~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~ssssTTT....T...==......T=T=.TTTTTTT...s.s..........Trrrddddddsdddddddddddddddddddddddd.sddddd.ddsdddddddddddd.TTTTTTTTTT^^rr..TTTTTTT^T^^TTTTTTTTTTTTTT.T.~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~ssss..T........T==T....=...=.TT.TT....ssssssss.......rrrdddddddsddddddddddddddddddddddssddddsds.^.ddsdddddddsTTTTTTTTTTT^.rrrTTTTTTTTT^TTTTTTTTTTTTTTTTTT.^~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~ss...............=....=...==..T.sss..ssssssss........rrrddddddddddddddddddddddddddddddssdddTTTrrrrs.dddddddd.TTTTTTTTTT...rrTTT.TT^T^T^TTTTTTTTTTTTTTTTT.^~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~..........T......=...==.......sssssssssssssssssss....rrrdddddddddddddddddddddddddddddddddddd.TrrrrssdddddddddTTTTTTTTTTT.rrrTTTTTT^TT^TTTTTTTTTTTTTTTTTTT^~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~T...TTT...........=..=..TT.....sssssssssssssssssss.T..srrdddddddddddddddddddddddddddddddddddd.d.^.sddddddddddTTTTTTTTTTT..rrTTTTTTTT^^^TTTTTTTTT^^TTTTTTTTT~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~T..TTTTT..........=.==........sssssss~~~~~~~sssssss...srrrddddddddddddddddddddddddddddddddddddsddddddddddddddssTTTTTTTT.^rrrTTTTT^TT^TTTTTTTTTTT^TTTTTTTTTTT~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~ssssTTT....T...==......T===.TTTTTTT...s.s..........Trrrddddddsdddddddddddddddddddddddd.sddddd.ddsdddddddddddd.TTTTTTTTTT^^rr..TTTTTTT^T^^TTTTTTTTTTTTTT.T.~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~ssss..T........T==T...==..==.TT.TT....ssssssss.......rrrdddddddsddddddddddddddddddddddssddddsds.^.ddsdddddddsTTTTTTTTTTT^.rrrTTTTTTTTT^TTTTTTTTTTTTTTTTTT.^~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~ss...............=....==..==..T.sss..ssssssss........rrrddddddddddddddddddddddddddddddssdddTTTrrrrs.dddddddd.TTTTTTTTTT...rrTTT.TT^T^T^TTTTTTTTTTTTTTTTT.^~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~..........T......=..===.......sssssssssssssssssss....rrrdddddddddddddddddddddddddddddddddddd.TrrrrssdddddddddTTTTTTTTTTT.rrrTTTTTT^TT^TTTTTTTTTTTTTTTTTTT^~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~T...TTT...........=..==.TT.....sssssssssssssssssss.T..srrdddddddddddddddddddddddddddddddddddd.d.^.sddddddddddTTTTTTTTTTT..rrTTTTTTTT^^^TTTTTTTTT^^TTTTTTTTT~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~T..TTTTT..........====........sssssss~~~~~~~sssssss...srrrddddddddddddddddddddddddddddddddddddsddddddddddddddssTTTTTTTT.^rrrTTTTT^TT^TTTTTTTTTTT^TTTTTTTTTTT~~~~~~~~~~~~~~~~",
       "~~~~~~~~s...TTT...........===........sssss~~~~~~~~~~~~~ssssss..rrrddddddssddddddddddddddddddddddddddddddddddddddddds.ddd.TTTTTTT.rr^TTTTTT^^TTTTTTTTTTTT^TTTTTTTTTT.~~~~~~~~~~~~~~~~",
       "~~~~~~~~~s^....TT.........==.........sT~~~~~~~~~~~~~~~~~~ssss..rrrddddddssdd^ddddd^dd^dd.ddddddddddddddddd.ddddddddTTTsddsTTTT.^rrrTTTTTTT^^TTTTTTTTTT^^^TTTTTTTTT..~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~s.....TTT........=...........~~~~~~~~~~~~~~~~~~~sss...srrddssddssd.sd^ddddd^^^^.dddddddddddddddddddddddTTTTTTTsddTTTT^^rrTTTTTTTTTTTTTTTT^TTT^^^TTTTTTTTTTT~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~s.....TTT........==..........~~~~~~~~~~~~~~~~~~~sss...srrddssddssd.sd^ddddd^^^^.dddddddddddddddddddddddTTTTTTTsddTTTT^^rrTTTTTTTTTTTTTTTT^TTT^^^TTTTTTTTTTT~~~~~~~~~~~~~~~~",
       "~~~~~~~~~sss.....T........==........~~~~~~~~~~~~~~~~~~~~~~ss..srrrrddd.s.^s.ss^^dd^^^^^^ssddddddddddddddddddddddTTTTTTTTsd==TT^^rrTTTTT.TTT.TTTT^T^TTT^TTTTTTTTTTTT.~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~ssss...T.........=.....~~...T~~~~~~~~~~~~~~~~~~sss..s~rrrddddss..s..^^^^^d^^d^s.dddddddddddddddddd.TTTTTTTTTTTTsdsss^^rr^TT.==TTTTTTT^^^^^^TTTTTTTTTTTTTT^~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~ss..............=.....~~..~~~~~~~~~~~~~~~~~~~~ss...s~rrsdddddds.d.sd^^^dddddddddddddddddddddddsTTTTTTTTTTTTTTTTsdds==bb=====TTTTTTTTT^^^^TTTTTTTTTTTTTT^^~~~~~~~~~~~~~~~~",
@@ -1367,11 +1654,11 @@
       "~~~~~~~~~~~~~~sss...............~~~...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ssssssdddddddsssssddddddddddddTsTTTTTTTTTTTTTTTT.ss~~~~~~~~~~..T.TTTTTTTTTTTTTTTTTTTTTT.^~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~s.ss.T.....T........~~....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ss~sssddddddddsddddddddddddsddssTTTTTTTTTTTs..~~~~~~~~~~~~~s.^.TTTTTTTTTTTTTTTTTT^..^^~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~s.sss....TTTTT.......~~...ssss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~sssssdsdsdddddddddddddddddddssTTTTT...s~~~~~~~~~~~~~~~~~~~..^^..TTTTTTTTT.T^^^.^^~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~ssssssssssTTTT..==..=....s...^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ssssssssddsddsssdddssssdddss......ss~~~~~~~~~~~~~~~~~~~~~s^^....^.TT....^^~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~sssssssss=.=........=.==T...^^^^~~^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~s~s~ssssss^sssssssssssssssss.s~~~~~~~~~~~~~~~~~~~~~~~~~~~~..^^^.^^^^.^~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~~ssssssss====T...TTT.TT.=s.^^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ss~ss~~~sss~~~~sss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~~~~ssss~s..=.=..=.=..ss.sss^^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-      "~~~~~~~~~~~~~~~~~~~~~~ss..===.=.=s~sssssss^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ii~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~ssssssssssTTTT..==..==...s...^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ssssssssddsddsssdddssssdddss......ss~~~~~~~~~~~~~~~~~~~~~s^^....^.TT....^^~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~sssssssss===.......======...^^^^~~^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~s~s~ssssss^sssssssssssssssss.s~~~~~~~~~~~~~~~~~~~~~~~~~~~~..^^^.^^^^.^~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~ssssssss=====...TTT.TT==s.^^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ss~ss~~~sss~~~~sss~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~ssss~s..===..===..ss.sss^^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~ss.========s~sssssss^^^^^^^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ii~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~~~~~~~~~~ssss...ss~~~~~ss~ss^~~~~~^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~iii~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~~~~~~~~~~~~ssss~~~~~~~~~s~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
       "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -1557,12 +1844,13 @@
         "x": 82,
         "y": 64,
         "tile": [
-          3,
-          1
+          0,
+          8
         ],
         "name": "大陸中央・草原の転送陣",
         "unlockedByDefault": false,
-        "unlockToast": "転送ポイント「大陸中央・草原」が解放された！"
+        "unlockToast": "転送ポイント「大陸中央・草原」が解放された！",
+        "tileset": "overworld_autotile"
       }
     ],
     "children": [
@@ -1571,10 +1859,11 @@
           "x": 26,
           "y": 94,
           "tile": [
-            1,
-            1
+            7,
+            7
           ],
-          "label": "港町アストリア（人間の町）"
+          "label": "港町アストリア（人間の町）",
+          "tileset": "overworld_autotile"
         },
         "returnToParent": {
           "x": 26,
@@ -3673,10 +3962,11 @@
           "x": 41,
           "y": 24,
           "tile": [
-            0,
-            3
+            8,
+            7
           ],
-          "label": "ドワーフのダンジョン町"
+          "label": "ドワーフのダンジョン町",
+          "tileset": "overworld_autotile"
         },
         "returnToParent": {
           "x": 41,
@@ -7009,10 +7299,11 @@
           "x": 107,
           "y": 26,
           "tile": [
-            2,
-            3
+            9,
+            7
           ],
-          "label": "獣人の谷"
+          "label": "獣人の谷",
+          "tileset": "overworld_autotile"
         },
         "returnToParent": {
           "x": 107,
@@ -8681,10 +8972,11 @@
           "x": 146,
           "y": 89,
           "tile": [
-            1,
-            3
+            10,
+            7
           ],
-          "label": "エルフの町"
+          "label": "エルフの町",
+          "tileset": "overworld_autotile"
         },
         "returnToParent": {
           "x": 146,
@@ -10657,10 +10949,11 @@
           "x": 162,
           "y": 41,
           "tile": [
-            2,
-            1
+            11,
+            7
           ],
-          "label": "悪魔城"
+          "label": "悪魔城",
+          "tileset": "overworld_autotile"
         },
         "returnToParent": {
           "x": 162,
@@ -11957,7 +12250,7 @@
         }
       }
     ],
-    "autoBlend": true,
+    "autoBlend": false,
     "autoShadows": true
   },
   "i18n": {
